@@ -747,7 +747,7 @@ private partial def monitorTransferLoop
             modify fun s => {s with numSuccesses := s.numSuccesses + 1}
         | code? =>
           let msg? := res.getAs String "errormsg"
-          logError (mkFailureMsg info code? msg?)
+          logError (mkFailureMsg info code? msg? line)
           if cfg.kind matches .get then
             -- `curl --remove-on-error` can already do this, but only from 7.83 onwards
             removeFileIfExists path
@@ -761,7 +761,7 @@ where
     match res.getAs Nat "urlnum" with
     | .ok i => cfg.infos[i]?
     | _ => none
-  mkFailureMsg info code? msg? : String := Id.run do
+  mkFailureMsg info code? msg? line : String := Id.run do
     let action := match cfg.kind with | .get => "download" | .put => "upload"
     let mut msg := s!"{cfg.scope}: failed to {action} artifact {info.descr.hash}"
     if let .ok code := code? then
@@ -771,6 +771,7 @@ where
     msg := s!"{msg}\
       \n  local path: {info.path}\
       \n  remote URL: {info.url}"
+    msg := msg ++ line.trimAsciiEnd.copy
     return msg
 
 private def monitorTransfer
