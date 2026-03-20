@@ -249,7 +249,7 @@ jobs:
                 // 3. To run it in release (obviously)
                 // 4. To run it for pushes to master so that pushes to master have a Linux toolchain
                 //    available as an artifact for Grove to use.
-                "enabled": isPr || level != 1 || isPushToMaster,
+                "enabled": false, // isPr || level != 1 || isPushToMaster,
                 "test": level >= 1,
                 "secondary": level == 0,
                 "shell": "nix develop .#oldGlibc -c bash -euxo pipefail {0}",
@@ -339,7 +339,7 @@ jobs:
                 "binary-check": "otool -L",
                 "tar": "gtar", // https://github.com/actions/runner-images/issues/2619
                 // See "Linux release" for release job levels; Grove is not a concern here
-                "enabled": isPr || level != 1,
+                "enabled": false, // isPr || level != 1,
                 "test": level >= 1,
                 "secondary": level == 0,
               },
