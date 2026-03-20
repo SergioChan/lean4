@@ -1812,6 +1812,10 @@ _start:
 {
 lean_object* v_res_626_; 
 v_res_626_ = l_Lean_Meta_Sym_Simp_mkTheoremFromDecl(v_declName_620_, v_a_621_, v_a_622_, v_a_623_, v_a_624_);
+lean_dec(v_a_624_);
+lean_dec_ref(v_a_623_);
+lean_dec(v_a_622_);
+lean_dec_ref(v_a_621_);
 return v_res_626_;
 }
 }

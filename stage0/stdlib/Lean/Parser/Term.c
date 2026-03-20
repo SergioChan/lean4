@@ -12898,9 +12898,9 @@ return v___x_17_;
 LEAN_EXPORT lean_object* l_Lean_Parser_Command_versoCommentBodyFn___lam__0___boxed(lean_object* v___x_18_, lean_object* v___y_19_, lean_object* v___y_20_){
 _start:
 {
-uint8_t v___x_691__boxed_21_; lean_object* v_res_22_; 
-v___x_691__boxed_21_ = lean_unbox(v___x_18_);
-v_res_22_ = l_Lean_Parser_Command_versoCommentBodyFn___lam__0(v___x_691__boxed_21_, v___y_19_, v___y_20_);
+uint8_t v___x_693__boxed_21_; lean_object* v_res_22_; 
+v___x_693__boxed_21_ = lean_unbox(v___x_18_);
+v_res_22_ = l_Lean_Parser_Command_versoCommentBodyFn___lam__0(v___x_693__boxed_21_, v___y_19_, v___y_20_);
 return v_res_22_;
 }
 }
@@ -13140,9 +13140,9 @@ goto v___jp_69_;
 v___jp_102_:
 {
 lean_object* v_toInputContext_106_; lean_object* v_pos_107_; uint8_t v___x_108_; 
-v_toInputContext_106_ = lean_ctor_get(v___y_103_, 0);
+v_toInputContext_106_ = lean_ctor_get(v___y_104_, 0);
 lean_inc_ref(v_toInputContext_106_);
-lean_dec_ref(v___y_103_);
+lean_dec_ref(v___y_104_);
 v_pos_107_ = lean_ctor_get(v___y_105_, 2);
 v___x_108_ = l_Lean_Parser_InputContext_atEnd(v_toInputContext_106_, v_pos_107_);
 lean_dec_ref(v_toInputContext_106_);
@@ -13150,7 +13150,7 @@ if (v___x_108_ == 0)
 {
 if (v___x_62_ == 0)
 {
-lean_dec(v___y_104_);
+lean_dec(v___y_103_);
 lean_dec(v_iniSz_73_);
 lean_del_object(v___x_67_);
 lean_dec_ref(v_inputString_64_);
@@ -13160,14 +13160,14 @@ goto v___jp_69_;
 }
 else
 {
-v___y_75_ = v___y_104_;
+v___y_75_ = v___y_103_;
 v___y_76_ = v___y_105_;
 goto v___jp_74_;
 }
 }
 else
 {
-lean_dec(v___y_104_);
+lean_dec(v___y_103_);
 lean_dec(v_iniSz_73_);
 lean_del_object(v___x_67_);
 lean_dec_ref(v_inputString_64_);
@@ -13199,8 +13199,8 @@ if (v___x_118_ == 0)
 {
 if (v___x_62_ == 0)
 {
-v___y_103_ = v_c_x27_111_;
-v___y_104_ = v___y_110_;
+v___y_103_ = v___y_110_;
+v___y_104_ = v_c_x27_111_;
 v___y_105_ = v_s_114_;
 goto v___jp_102_;
 }
@@ -13214,8 +13214,8 @@ goto v___jp_74_;
 }
 else
 {
-v___y_103_ = v_c_x27_111_;
-v___y_104_ = v___y_110_;
+v___y_103_ = v___y_110_;
+v___y_104_ = v_c_x27_111_;
 v___y_105_ = v_s_114_;
 goto v___jp_102_;
 }
@@ -13399,10 +13399,6 @@ LEAN_EXPORT lean_object* l_Lean_Parser_Command_versoCommentBody_formatter___lam_
 _start:
 {
 lean_object* v___x_215_; 
-lean_inc(v___y_213_);
-lean_inc_ref(v___y_212_);
-lean_inc(v___y_211_);
-lean_inc_ref(v___y_210_);
 v___x_215_ = l_Lean_PrettyPrinter_Formatter_visitAtom(v___x_209_, v___y_210_, v___y_211_, v___y_212_, v___y_213_);
 if (lean_obj_tag(v___x_215_) == 0)
 {
@@ -13415,10 +13411,6 @@ return v___x_217_;
 }
 else
 {
-lean_dec(v___y_213_);
-lean_dec_ref(v___y_212_);
-lean_dec(v___y_211_);
-lean_dec_ref(v___y_210_);
 return v___x_215_;
 }
 }
@@ -13428,6 +13420,10 @@ _start:
 {
 lean_object* v_res_224_; 
 v_res_224_ = l_Lean_Parser_Command_versoCommentBody_formatter___lam__0(v___x_218_, v___y_219_, v___y_220_, v___y_221_, v___y_222_);
+lean_dec(v___y_222_);
+lean_dec_ref(v___y_221_);
+lean_dec(v___y_220_);
+lean_dec_ref(v___y_219_);
 return v_res_224_;
 }
 }
@@ -13445,6 +13441,10 @@ _start:
 {
 lean_object* v_res_242_; 
 v_res_242_ = l_Lean_Parser_Command_versoCommentBody_formatter(v_a_237_, v_a_238_, v_a_239_, v_a_240_);
+lean_dec(v_a_240_);
+lean_dec_ref(v_a_239_);
+lean_dec(v_a_238_);
+lean_dec_ref(v_a_237_);
 return v_res_242_;
 }
 }
@@ -13499,6 +13499,10 @@ _start:
 {
 lean_object* v_res_285_; 
 v_res_285_ = l_Lean_Parser_Command_commentBody_formatter(v_a_280_, v_a_281_, v_a_282_, v_a_283_);
+lean_dec(v_a_283_);
+lean_dec_ref(v_a_282_);
+lean_dec(v_a_281_);
+lean_dec_ref(v_a_280_);
 return v_res_285_;
 }
 }
@@ -13609,6 +13613,10 @@ _start:
 {
 lean_object* v_res_346_; 
 v_res_346_ = l_Lean_Parser_Command_docComment_formatter(v_a_341_, v_a_342_, v_a_343_, v_a_344_);
+lean_dec(v_a_344_);
+lean_dec_ref(v_a_343_);
+lean_dec(v_a_342_);
+lean_dec_ref(v_a_341_);
 return v_res_346_;
 }
 }
@@ -13738,6 +13746,10 @@ _start:
 {
 lean_object* v_res_416_; 
 v_res_416_ = l_Lean_Parser_Command_docComment_parenthesizer(v_a_411_, v_a_412_, v_a_413_, v_a_414_);
+lean_dec(v_a_414_);
+lean_dec_ref(v_a_413_);
+lean_dec(v_a_412_);
+lean_dec_ref(v_a_411_);
 return v_res_416_;
 }
 }
@@ -13874,6 +13886,10 @@ _start:
 {
 lean_object* v_res_473_; 
 v_res_473_ = l_Lean_Parser_Command_plainDocComment_formatter(v_a_468_, v_a_469_, v_a_470_, v_a_471_);
+lean_dec(v_a_471_);
+lean_dec_ref(v_a_470_);
+lean_dec(v_a_469_);
+lean_dec_ref(v_a_468_);
 return v_res_473_;
 }
 }
@@ -13890,6 +13906,10 @@ _start:
 {
 lean_object* v_res_485_; 
 v_res_485_ = l_Lean_Parser_Command_plainDocComment_parenthesizer(v_a_480_, v_a_481_, v_a_482_, v_a_483_);
+lean_dec(v_a_483_);
+lean_dec_ref(v_a_482_);
+lean_dec(v_a_481_);
+lean_dec_ref(v_a_480_);
 return v_res_485_;
 }
 }
@@ -14150,6 +14170,10 @@ _start:
 {
 lean_object* v_res_620_; 
 v_res_620_ = l_Lean_Parser_Term_byTactic_formatter(v_a_615_, v_a_616_, v_a_617_, v_a_618_);
+lean_dec(v_a_618_);
+lean_dec_ref(v_a_617_);
+lean_dec(v_a_616_);
+lean_dec_ref(v_a_615_);
 return v_res_620_;
 }
 }
@@ -14202,6 +14226,10 @@ _start:
 {
 lean_object* v_res_669_; 
 v_res_669_ = l_Lean_Parser_Term_byTactic_parenthesizer(v_a_664_, v_a_665_, v_a_666_, v_a_667_);
+lean_dec(v_a_667_);
+lean_dec_ref(v_a_666_);
+lean_dec(v_a_665_);
+lean_dec_ref(v_a_664_);
 return v_res_669_;
 }
 }
@@ -14367,6 +14395,10 @@ _start:
 {
 lean_object* v_res_776_; 
 v_res_776_ = l_Lean_Parser_Term_ident_formatter(v_a_771_, v_a_772_, v_a_773_, v_a_774_);
+lean_dec(v_a_774_);
+lean_dec_ref(v_a_773_);
+lean_dec(v_a_772_);
+lean_dec_ref(v_a_771_);
 return v_res_776_;
 }
 }
@@ -14415,6 +14447,10 @@ _start:
 {
 lean_object* v_res_807_; 
 v_res_807_ = l_Lean_Parser_Term_ident_parenthesizer(v_a_802_, v_a_803_, v_a_804_, v_a_805_);
+lean_dec(v_a_805_);
+lean_dec_ref(v_a_804_);
+lean_dec(v_a_803_);
+lean_dec_ref(v_a_802_);
 return v_res_807_;
 }
 }
@@ -14489,6 +14525,10 @@ _start:
 {
 lean_object* v_res_871_; 
 v_res_871_ = l_Lean_Parser_Term_num_formatter(v_a_866_, v_a_867_, v_a_868_, v_a_869_);
+lean_dec(v_a_869_);
+lean_dec_ref(v_a_868_);
+lean_dec(v_a_867_);
+lean_dec_ref(v_a_866_);
 return v_res_871_;
 }
 }
@@ -14507,6 +14547,10 @@ _start:
 {
 lean_object* v_res_886_; 
 v_res_886_ = l_Lean_Parser_Term_num_parenthesizer(v_a_881_, v_a_882_, v_a_883_, v_a_884_);
+lean_dec(v_a_884_);
+lean_dec_ref(v_a_883_);
+lean_dec(v_a_882_);
+lean_dec_ref(v_a_881_);
 return v_res_886_;
 }
 }
@@ -14581,6 +14625,10 @@ _start:
 {
 lean_object* v_res_950_; 
 v_res_950_ = l_Lean_Parser_Term_scientific_formatter(v_a_945_, v_a_946_, v_a_947_, v_a_948_);
+lean_dec(v_a_948_);
+lean_dec_ref(v_a_947_);
+lean_dec(v_a_946_);
+lean_dec_ref(v_a_945_);
 return v_res_950_;
 }
 }
@@ -14599,6 +14647,10 @@ _start:
 {
 lean_object* v_res_965_; 
 v_res_965_ = l_Lean_Parser_Term_scientific_parenthesizer(v_a_960_, v_a_961_, v_a_962_, v_a_963_);
+lean_dec(v_a_963_);
+lean_dec_ref(v_a_962_);
+lean_dec(v_a_961_);
+lean_dec_ref(v_a_960_);
 return v_res_965_;
 }
 }
@@ -14673,6 +14725,10 @@ _start:
 {
 lean_object* v_res_1029_; 
 v_res_1029_ = l_Lean_Parser_Term_str_formatter(v_a_1024_, v_a_1025_, v_a_1026_, v_a_1027_);
+lean_dec(v_a_1027_);
+lean_dec_ref(v_a_1026_);
+lean_dec(v_a_1025_);
+lean_dec_ref(v_a_1024_);
 return v_res_1029_;
 }
 }
@@ -14691,6 +14747,10 @@ _start:
 {
 lean_object* v_res_1044_; 
 v_res_1044_ = l_Lean_Parser_Term_str_parenthesizer(v_a_1039_, v_a_1040_, v_a_1041_, v_a_1042_);
+lean_dec(v_a_1042_);
+lean_dec_ref(v_a_1041_);
+lean_dec(v_a_1040_);
+lean_dec_ref(v_a_1039_);
 return v_res_1044_;
 }
 }
@@ -14765,6 +14825,10 @@ _start:
 {
 lean_object* v_res_1108_; 
 v_res_1108_ = l_Lean_Parser_Term_char_formatter(v_a_1103_, v_a_1104_, v_a_1105_, v_a_1106_);
+lean_dec(v_a_1106_);
+lean_dec_ref(v_a_1105_);
+lean_dec(v_a_1104_);
+lean_dec_ref(v_a_1103_);
 return v_res_1108_;
 }
 }
@@ -14783,6 +14847,10 @@ _start:
 {
 lean_object* v_res_1123_; 
 v_res_1123_ = l_Lean_Parser_Term_char_parenthesizer(v_a_1118_, v_a_1119_, v_a_1120_, v_a_1121_);
+lean_dec(v_a_1121_);
+lean_dec_ref(v_a_1120_);
+lean_dec(v_a_1119_);
+lean_dec_ref(v_a_1118_);
 return v_res_1123_;
 }
 }
@@ -15085,6 +15153,10 @@ _start:
 {
 lean_object* v_res_1265_; 
 v_res_1265_ = l_Lean_Parser_Term_type_formatter(v_a_1260_, v_a_1261_, v_a_1262_, v_a_1263_);
+lean_dec(v_a_1263_);
+lean_dec_ref(v_a_1262_);
+lean_dec(v_a_1261_);
+lean_dec_ref(v_a_1260_);
 return v_res_1265_;
 }
 }
@@ -15215,6 +15287,10 @@ _start:
 {
 lean_object* v_res_1324_; 
 v_res_1324_ = l_Lean_Parser_Term_type_parenthesizer(v_a_1319_, v_a_1320_, v_a_1321_, v_a_1322_);
+lean_dec(v_a_1322_);
+lean_dec_ref(v_a_1321_);
+lean_dec(v_a_1320_);
+lean_dec_ref(v_a_1319_);
 return v_res_1324_;
 }
 }
@@ -15405,6 +15481,10 @@ _start:
 {
 lean_object* v_res_1442_; 
 v_res_1442_ = l_Lean_Parser_Term_sort_formatter(v_a_1437_, v_a_1438_, v_a_1439_, v_a_1440_);
+lean_dec(v_a_1440_);
+lean_dec_ref(v_a_1439_);
+lean_dec(v_a_1438_);
+lean_dec_ref(v_a_1437_);
 return v_res_1442_;
 }
 }
@@ -15469,6 +15549,10 @@ _start:
 {
 lean_object* v_res_1486_; 
 v_res_1486_ = l_Lean_Parser_Term_sort_parenthesizer(v_a_1481_, v_a_1482_, v_a_1483_, v_a_1484_);
+lean_dec(v_a_1484_);
+lean_dec_ref(v_a_1483_);
+lean_dec(v_a_1482_);
+lean_dec_ref(v_a_1481_);
 return v_res_1486_;
 }
 }
@@ -15623,6 +15707,10 @@ _start:
 {
 lean_object* v_res_1598_; 
 v_res_1598_ = l_Lean_Parser_Term_prop_formatter(v_a_1593_, v_a_1594_, v_a_1595_, v_a_1596_);
+lean_dec(v_a_1596_);
+lean_dec_ref(v_a_1595_);
+lean_dec(v_a_1594_);
+lean_dec_ref(v_a_1593_);
 return v_res_1598_;
 }
 }
@@ -15661,6 +15749,10 @@ _start:
 {
 lean_object* v_res_1639_; 
 v_res_1639_ = l_Lean_Parser_Term_prop_parenthesizer(v_a_1634_, v_a_1635_, v_a_1636_, v_a_1637_);
+lean_dec(v_a_1637_);
+lean_dec_ref(v_a_1636_);
+lean_dec(v_a_1635_);
+lean_dec_ref(v_a_1634_);
 return v_res_1639_;
 }
 }
@@ -15815,6 +15907,10 @@ _start:
 {
 lean_object* v_res_1750_; 
 v_res_1750_ = l_Lean_Parser_Term_sorry_formatter(v_a_1745_, v_a_1746_, v_a_1747_, v_a_1748_);
+lean_dec(v_a_1748_);
+lean_dec_ref(v_a_1747_);
+lean_dec(v_a_1746_);
+lean_dec_ref(v_a_1745_);
 return v_res_1750_;
 }
 }
@@ -15853,6 +15949,10 @@ _start:
 {
 lean_object* v_res_1791_; 
 v_res_1791_ = l_Lean_Parser_Term_sorry_parenthesizer(v_a_1786_, v_a_1787_, v_a_1788_, v_a_1789_);
+lean_dec(v_a_1789_);
+lean_dec_ref(v_a_1788_);
+lean_dec(v_a_1787_);
+lean_dec_ref(v_a_1786_);
 return v_res_1791_;
 }
 }
@@ -16087,6 +16187,10 @@ _start:
 {
 lean_object* v_res_1942_; 
 v_res_1942_ = l_Lean_Parser_Term_cdot_formatter(v_a_1937_, v_a_1938_, v_a_1939_, v_a_1940_);
+lean_dec(v_a_1940_);
+lean_dec_ref(v_a_1939_);
+lean_dec(v_a_1938_);
+lean_dec_ref(v_a_1937_);
 return v_res_1942_;
 }
 }
@@ -16125,6 +16229,10 @@ _start:
 {
 lean_object* v_res_1990_; 
 v_res_1990_ = l_Lean_Parser_Term_cdot_parenthesizer(v_a_1985_, v_a_1986_, v_a_1987_, v_a_1988_);
+lean_dec(v_a_1988_);
+lean_dec_ref(v_a_1987_);
+lean_dec(v_a_1986_);
+lean_dec_ref(v_a_1985_);
 return v_res_1990_;
 }
 }
@@ -16374,6 +16482,10 @@ _start:
 {
 lean_object* v_res_2130_; 
 v_res_2130_ = l_Lean_Parser_Term_hygienicLParen_formatter(v_a_2125_, v_a_2126_, v_a_2127_, v_a_2128_);
+lean_dec(v_a_2128_);
+lean_dec_ref(v_a_2127_);
+lean_dec(v_a_2126_);
+lean_dec_ref(v_a_2125_);
 return v_res_2130_;
 }
 }
@@ -16438,6 +16550,10 @@ _start:
 {
 lean_object* v_res_2196_; 
 v_res_2196_ = l_Lean_Parser_Term_typeAscription_formatter(v_a_2191_, v_a_2192_, v_a_2193_, v_a_2194_);
+lean_dec(v_a_2194_);
+lean_dec_ref(v_a_2193_);
+lean_dec(v_a_2192_);
+lean_dec_ref(v_a_2191_);
 return v_res_2196_;
 }
 }
@@ -16476,6 +16592,10 @@ _start:
 {
 lean_object* v_res_2239_; 
 v_res_2239_ = l_Lean_Parser_Term_hygienicLParen_parenthesizer(v_a_2234_, v_a_2235_, v_a_2236_, v_a_2237_);
+lean_dec(v_a_2237_);
+lean_dec_ref(v_a_2236_);
+lean_dec(v_a_2235_);
+lean_dec_ref(v_a_2234_);
 return v_res_2239_;
 }
 }
@@ -16540,6 +16660,10 @@ _start:
 {
 lean_object* v_res_2305_; 
 v_res_2305_ = l_Lean_Parser_Term_typeAscription_parenthesizer(v_a_2300_, v_a_2301_, v_a_2302_, v_a_2303_);
+lean_dec(v_a_2303_);
+lean_dec_ref(v_a_2302_);
+lean_dec(v_a_2301_);
+lean_dec_ref(v_a_2300_);
 return v_res_2305_;
 }
 }
@@ -16799,6 +16923,10 @@ _start:
 {
 lean_object* v_res_2464_; 
 v_res_2464_ = l_Lean_Parser_Term_tuple_formatter(v_a_2459_, v_a_2460_, v_a_2461_, v_a_2462_);
+lean_dec(v_a_2462_);
+lean_dec_ref(v_a_2461_);
+lean_dec(v_a_2460_);
+lean_dec_ref(v_a_2459_);
 return v_res_2464_;
 }
 }
@@ -16863,6 +16991,10 @@ _start:
 {
 lean_object* v_res_2529_; 
 v_res_2529_ = l_Lean_Parser_Term_tuple_parenthesizer(v_a_2524_, v_a_2525_, v_a_2526_, v_a_2527_);
+lean_dec(v_a_2527_);
+lean_dec_ref(v_a_2526_);
+lean_dec(v_a_2525_);
+lean_dec_ref(v_a_2524_);
 return v_res_2529_;
 }
 }
@@ -17072,6 +17204,10 @@ _start:
 {
 lean_object* v_res_2658_; 
 v_res_2658_ = l_Lean_Parser_Term_paren_formatter(v_a_2653_, v_a_2654_, v_a_2655_, v_a_2656_);
+lean_dec(v_a_2656_);
+lean_dec_ref(v_a_2655_);
+lean_dec(v_a_2654_);
+lean_dec_ref(v_a_2653_);
 return v_res_2658_;
 }
 }
@@ -17136,6 +17272,10 @@ _start:
 {
 lean_object* v_res_2709_; 
 v_res_2709_ = l_Lean_Parser_Term_paren_parenthesizer(v_a_2704_, v_a_2705_, v_a_2706_, v_a_2707_);
+lean_dec(v_a_2707_);
+lean_dec_ref(v_a_2706_);
+lean_dec(v_a_2705_);
+lean_dec_ref(v_a_2704_);
 return v_res_2709_;
 }
 }
@@ -17349,6 +17489,10 @@ _start:
 {
 lean_object* v_res_2857_; 
 v_res_2857_ = l_Lean_Parser_Term_anonymousCtor_formatter(v_a_2852_, v_a_2853_, v_a_2854_, v_a_2855_);
+lean_dec(v_a_2855_);
+lean_dec_ref(v_a_2854_);
+lean_dec(v_a_2853_);
+lean_dec_ref(v_a_2852_);
 return v_res_2857_;
 }
 }
@@ -17387,6 +17531,10 @@ _start:
 {
 lean_object* v_res_2916_; 
 v_res_2916_ = l_Lean_Parser_Term_anonymousCtor_parenthesizer(v_a_2911_, v_a_2912_, v_a_2913_, v_a_2914_);
+lean_dec(v_a_2914_);
+lean_dec_ref(v_a_2913_);
+lean_dec(v_a_2912_);
+lean_dec_ref(v_a_2911_);
 return v_res_2916_;
 }
 }
@@ -17796,6 +17944,10 @@ _start:
 {
 lean_object* v_res_3121_; 
 v_res_3121_ = l_Lean_Parser_Term_fromTerm_formatter(v_a_3116_, v_a_3117_, v_a_3118_, v_a_3119_);
+lean_dec(v_a_3119_);
+lean_dec_ref(v_a_3118_);
+lean_dec(v_a_3117_);
+lean_dec_ref(v_a_3116_);
 return v_res_3121_;
 }
 }
@@ -17834,6 +17986,10 @@ _start:
 {
 lean_object* v_res_3160_; 
 v_res_3160_ = l_Lean_Parser_Term_byTactic_x27_formatter(v_a_3155_, v_a_3156_, v_a_3157_, v_a_3158_);
+lean_dec(v_a_3158_);
+lean_dec_ref(v_a_3157_);
+lean_dec(v_a_3156_);
+lean_dec_ref(v_a_3155_);
 return v_res_3160_;
 }
 }
@@ -17872,6 +18028,10 @@ _start:
 {
 lean_object* v_res_3188_; 
 v_res_3188_ = l_Lean_Parser_Term_showRhs_formatter(v_a_3183_, v_a_3184_, v_a_3185_, v_a_3186_);
+lean_dec(v_a_3186_);
+lean_dec_ref(v_a_3185_);
+lean_dec(v_a_3184_);
+lean_dec_ref(v_a_3183_);
 return v_res_3188_;
 }
 }
@@ -17940,6 +18100,10 @@ _start:
 {
 lean_object* v_res_3235_; 
 v_res_3235_ = l_Lean_Parser_Term_sufficesDecl_formatter(v_a_3230_, v_a_3231_, v_a_3232_, v_a_3233_);
+lean_dec(v_a_3233_);
+lean_dec_ref(v_a_3232_);
+lean_dec(v_a_3231_);
+lean_dec_ref(v_a_3230_);
 return v_res_3235_;
 }
 }
@@ -17990,6 +18154,10 @@ _start:
 {
 lean_object* v_res_3269_; 
 v_res_3269_ = l_Lean_Parser_semicolonOrLinebreak_formatter(v_a_3264_, v_a_3265_, v_a_3266_, v_a_3267_);
+lean_dec(v_a_3267_);
+lean_dec_ref(v_a_3266_);
+lean_dec(v_a_3265_);
+lean_dec_ref(v_a_3264_);
 return v_res_3269_;
 }
 }
@@ -18014,6 +18182,10 @@ _start:
 {
 lean_object* v_res_3287_; 
 v_res_3287_ = l_Lean_Parser_Term_optSemicolon_formatter(v_p_3281_, v_a_3282_, v_a_3283_, v_a_3284_, v_a_3285_);
+lean_dec(v_a_3285_);
+lean_dec_ref(v_a_3284_);
+lean_dec(v_a_3283_);
+lean_dec_ref(v_a_3282_);
 return v_res_3287_;
 }
 }
@@ -18080,6 +18252,10 @@ _start:
 {
 lean_object* v_res_3324_; 
 v_res_3324_ = l_Lean_Parser_Term_suffices_formatter(v_a_3319_, v_a_3320_, v_a_3321_, v_a_3322_);
+lean_dec(v_a_3322_);
+lean_dec_ref(v_a_3321_);
+lean_dec(v_a_3320_);
+lean_dec_ref(v_a_3319_);
 return v_res_3324_;
 }
 }
@@ -18118,6 +18294,10 @@ _start:
 {
 lean_object* v_res_3368_; 
 v_res_3368_ = l_Lean_Parser_Term_fromTerm_parenthesizer(v_a_3363_, v_a_3364_, v_a_3365_, v_a_3366_);
+lean_dec(v_a_3366_);
+lean_dec_ref(v_a_3365_);
+lean_dec(v_a_3364_);
+lean_dec_ref(v_a_3363_);
 return v_res_3368_;
 }
 }
@@ -18156,6 +18336,10 @@ _start:
 {
 lean_object* v_res_3407_; 
 v_res_3407_ = l_Lean_Parser_Term_byTactic_x27_parenthesizer(v_a_3402_, v_a_3403_, v_a_3404_, v_a_3405_);
+lean_dec(v_a_3405_);
+lean_dec_ref(v_a_3404_);
+lean_dec(v_a_3403_);
+lean_dec_ref(v_a_3402_);
 return v_res_3407_;
 }
 }
@@ -18194,6 +18378,10 @@ _start:
 {
 lean_object* v_res_3435_; 
 v_res_3435_ = l_Lean_Parser_Term_showRhs_parenthesizer(v_a_3430_, v_a_3431_, v_a_3432_, v_a_3433_);
+lean_dec(v_a_3433_);
+lean_dec_ref(v_a_3432_);
+lean_dec(v_a_3431_);
+lean_dec_ref(v_a_3430_);
 return v_res_3435_;
 }
 }
@@ -18210,6 +18398,10 @@ _start:
 {
 lean_object* v_res_3449_; 
 v_res_3449_ = l_Lean_Parser_Term_sufficesDecl_parenthesizer___lam__0(v___x_3443_, v___y_3444_, v___y_3445_, v___y_3446_, v___y_3447_);
+lean_dec(v___y_3447_);
+lean_dec_ref(v___y_3446_);
+lean_dec(v___y_3445_);
+lean_dec_ref(v___y_3444_);
 return v_res_3449_;
 }
 }
@@ -18278,6 +18470,10 @@ _start:
 {
 lean_object* v_res_3494_; 
 v_res_3494_ = l_Lean_Parser_Term_sufficesDecl_parenthesizer(v_a_3489_, v_a_3490_, v_a_3491_, v_a_3492_);
+lean_dec(v_a_3492_);
+lean_dec_ref(v_a_3491_);
+lean_dec(v_a_3490_);
+lean_dec_ref(v_a_3489_);
 return v_res_3494_;
 }
 }
@@ -18328,6 +18524,10 @@ _start:
 {
 lean_object* v_res_3528_; 
 v_res_3528_ = l_Lean_Parser_semicolonOrLinebreak_parenthesizer(v_a_3523_, v_a_3524_, v_a_3525_, v_a_3526_);
+lean_dec(v_a_3526_);
+lean_dec_ref(v_a_3525_);
+lean_dec(v_a_3524_);
+lean_dec_ref(v_a_3523_);
 return v_res_3528_;
 }
 }
@@ -18352,6 +18552,10 @@ _start:
 {
 lean_object* v_res_3546_; 
 v_res_3546_ = l_Lean_Parser_Term_optSemicolon_parenthesizer(v_p_3540_, v_a_3541_, v_a_3542_, v_a_3543_, v_a_3544_);
+lean_dec(v_a_3544_);
+lean_dec_ref(v_a_3543_);
+lean_dec(v_a_3542_);
+lean_dec_ref(v_a_3541_);
 return v_res_3546_;
 }
 }
@@ -18418,6 +18622,10 @@ _start:
 {
 lean_object* v_res_3583_; 
 v_res_3583_ = l_Lean_Parser_Term_suffices_parenthesizer(v_a_3578_, v_a_3579_, v_a_3580_, v_a_3581_);
+lean_dec(v_a_3581_);
+lean_dec_ref(v_a_3580_);
+lean_dec(v_a_3579_);
+lean_dec_ref(v_a_3578_);
 return v_res_3583_;
 }
 }
@@ -18590,6 +18798,10 @@ _start:
 {
 lean_object* v_res_3694_; 
 v_res_3694_ = l_Lean_Parser_Term_show_formatter(v_a_3689_, v_a_3690_, v_a_3691_, v_a_3692_);
+lean_dec(v_a_3692_);
+lean_dec_ref(v_a_3691_);
+lean_dec(v_a_3690_);
+lean_dec_ref(v_a_3689_);
 return v_res_3694_;
 }
 }
@@ -18654,6 +18866,10 @@ _start:
 {
 lean_object* v_res_3738_; 
 v_res_3738_ = l_Lean_Parser_Term_show_parenthesizer(v_a_3733_, v_a_3734_, v_a_3735_, v_a_3736_);
+lean_dec(v_a_3736_);
+lean_dec_ref(v_a_3735_);
+lean_dec(v_a_3734_);
+lean_dec_ref(v_a_3733_);
 return v_res_3738_;
 }
 }
@@ -18863,6 +19079,10 @@ _start:
 {
 lean_object* v_res_3860_; 
 v_res_3860_ = l_Lean_Parser_Term_explicit_formatter(v_a_3855_, v_a_3856_, v_a_3857_, v_a_3858_);
+lean_dec(v_a_3858_);
+lean_dec_ref(v_a_3857_);
+lean_dec(v_a_3856_);
+lean_dec_ref(v_a_3855_);
 return v_res_3860_;
 }
 }
@@ -18937,6 +19157,10 @@ _start:
 {
 lean_object* v_res_3906_; 
 v_res_3906_ = l_Lean_Parser_Term_explicit_parenthesizer(v_a_3901_, v_a_3902_, v_a_3903_, v_a_3904_);
+lean_dec(v_a_3904_);
+lean_dec_ref(v_a_3903_);
+lean_dec(v_a_3902_);
+lean_dec_ref(v_a_3901_);
 return v_res_3906_;
 }
 }
@@ -19120,6 +19344,10 @@ _start:
 {
 lean_object* v_res_4034_; 
 v_res_4034_ = l_Lean_Parser_Term_inaccessible_formatter(v_a_4029_, v_a_4030_, v_a_4031_, v_a_4032_);
+lean_dec(v_a_4032_);
+lean_dec_ref(v_a_4031_);
+lean_dec(v_a_4030_);
+lean_dec_ref(v_a_4029_);
 return v_res_4034_;
 }
 }
@@ -19158,6 +19386,10 @@ _start:
 {
 lean_object* v_res_4083_; 
 v_res_4083_ = l_Lean_Parser_Term_inaccessible_parenthesizer(v_a_4078_, v_a_4079_, v_a_4080_, v_a_4081_);
+lean_dec(v_a_4081_);
+lean_dec_ref(v_a_4080_);
+lean_dec(v_a_4079_);
+lean_dec_ref(v_a_4078_);
 return v_res_4083_;
 }
 }
@@ -19324,6 +19556,10 @@ _start:
 {
 lean_object* v_res_4210_; 
 v_res_4210_ = l_Lean_Parser_Term_depArrow_formatter(v_a_4205_, v_a_4206_, v_a_4207_, v_a_4208_);
+lean_dec(v_a_4208_);
+lean_dec_ref(v_a_4207_);
+lean_dec(v_a_4206_);
+lean_dec_ref(v_a_4205_);
 return v_res_4210_;
 }
 }
@@ -19362,6 +19598,10 @@ _start:
 {
 lean_object* v_res_4263_; 
 v_res_4263_ = l_Lean_Parser_Term_depArrow_parenthesizer(v_a_4258_, v_a_4259_, v_a_4260_, v_a_4261_);
+lean_dec(v_a_4261_);
+lean_dec_ref(v_a_4260_);
+lean_dec(v_a_4259_);
+lean_dec_ref(v_a_4258_);
 return v_res_4263_;
 }
 }
@@ -19591,6 +19831,10 @@ _start:
 {
 lean_object* v_res_4418_; 
 v_res_4418_ = l_Lean_Parser_Term_forall_formatter(v_a_4413_, v_a_4414_, v_a_4415_, v_a_4416_);
+lean_dec(v_a_4416_);
+lean_dec_ref(v_a_4415_);
+lean_dec(v_a_4414_);
+lean_dec_ref(v_a_4413_);
 return v_res_4418_;
 }
 }
@@ -19643,6 +19887,10 @@ _start:
 {
 lean_object* v_res_4486_; 
 v_res_4486_ = l_Lean_Parser_Term_forall_parenthesizer(v_a_4481_, v_a_4482_, v_a_4483_, v_a_4484_);
+lean_dec(v_a_4484_);
+lean_dec_ref(v_a_4483_);
+lean_dec(v_a_4482_);
+lean_dec_ref(v_a_4481_);
 return v_res_4486_;
 }
 }
@@ -20519,6 +20767,10 @@ _start:
 {
 lean_object* v_res_4884_; 
 v_res_4884_ = l_Lean_Parser_Term_trueVal_formatter(v_a_4879_, v_a_4880_, v_a_4881_, v_a_4882_);
+lean_dec(v_a_4882_);
+lean_dec_ref(v_a_4881_);
+lean_dec(v_a_4880_);
+lean_dec_ref(v_a_4879_);
 return v_res_4884_;
 }
 }
@@ -20557,6 +20809,10 @@ _start:
 {
 lean_object* v_res_4927_; 
 v_res_4927_ = l_Lean_Parser_Term_falseVal_formatter(v_a_4922_, v_a_4923_, v_a_4924_, v_a_4925_);
+lean_dec(v_a_4925_);
+lean_dec_ref(v_a_4924_);
+lean_dec(v_a_4923_);
+lean_dec_ref(v_a_4922_);
 return v_res_4927_;
 }
 }
@@ -20657,6 +20913,10 @@ _start:
 {
 lean_object* v_res_4992_; 
 v_res_4992_ = l_Lean_Parser_Term_generalizingParam_formatter(v_a_4987_, v_a_4988_, v_a_4989_, v_a_4990_);
+lean_dec(v_a_4990_);
+lean_dec_ref(v_a_4989_);
+lean_dec(v_a_4988_);
+lean_dec_ref(v_a_4987_);
 return v_res_4992_;
 }
 }
@@ -20695,6 +20955,10 @@ _start:
 {
 lean_object* v_res_5049_; 
 v_res_5049_ = l_Lean_Parser_Term_motive_formatter(v_a_5044_, v_a_5045_, v_a_5046_, v_a_5047_);
+lean_dec(v_a_5047_);
+lean_dec_ref(v_a_5046_);
+lean_dec(v_a_5045_);
+lean_dec_ref(v_a_5044_);
 return v_res_5049_;
 }
 }
@@ -20733,6 +20997,10 @@ _start:
 {
 lean_object* v_res_5095_; 
 v_res_5095_ = l_Lean_Parser_Term_matchDiscr_formatter(v_a_5090_, v_a_5091_, v_a_5092_, v_a_5093_);
+lean_dec(v_a_5093_);
+lean_dec_ref(v_a_5092_);
+lean_dec(v_a_5091_);
+lean_dec_ref(v_a_5090_);
 return v_res_5095_;
 }
 }
@@ -20770,6 +21038,10 @@ _start:
 {
 lean_object* v_res_5122_; 
 v_res_5122_ = l_Lean_Parser_darrow_formatter(v_a_5117_, v_a_5118_, v_a_5119_, v_a_5120_);
+lean_dec(v_a_5120_);
+lean_dec_ref(v_a_5119_);
+lean_dec(v_a_5118_);
+lean_dec_ref(v_a_5117_);
 return v_res_5122_;
 }
 }
@@ -20811,6 +21083,10 @@ _start:
 {
 lean_object* v_res_5171_; 
 v_res_5171_ = l_Lean_Parser_Term_matchAlt_formatter(v_rhsParser_5165_, v_a_5166_, v_a_5167_, v_a_5168_, v_a_5169_);
+lean_dec(v_a_5169_);
+lean_dec_ref(v_a_5168_);
+lean_dec(v_a_5167_);
+lean_dec_ref(v_a_5166_);
 return v_res_5171_;
 }
 }
@@ -20844,6 +21120,10 @@ _start:
 {
 lean_object* v_res_5201_; 
 v_res_5201_ = l_Lean_Parser_Term_matchAlts_formatter(v_rhsParser_5195_, v_a_5196_, v_a_5197_, v_a_5198_, v_a_5199_);
+lean_dec(v_a_5199_);
+lean_dec_ref(v_a_5198_);
+lean_dec(v_a_5197_);
+lean_dec_ref(v_a_5196_);
 return v_res_5201_;
 }
 }
@@ -20961,6 +21241,10 @@ _start:
 {
 lean_object* v_res_5259_; 
 v_res_5259_ = l_Lean_Parser_Term_match_formatter(v_a_5254_, v_a_5255_, v_a_5256_, v_a_5257_);
+lean_dec(v_a_5257_);
+lean_dec_ref(v_a_5256_);
+lean_dec(v_a_5255_);
+lean_dec_ref(v_a_5254_);
 return v_res_5259_;
 }
 }
@@ -20999,6 +21283,10 @@ _start:
 {
 lean_object* v_res_5302_; 
 v_res_5302_ = l_Lean_Parser_Term_trueVal_parenthesizer(v_a_5297_, v_a_5298_, v_a_5299_, v_a_5300_);
+lean_dec(v_a_5300_);
+lean_dec_ref(v_a_5299_);
+lean_dec(v_a_5298_);
+lean_dec_ref(v_a_5297_);
 return v_res_5302_;
 }
 }
@@ -21037,6 +21325,10 @@ _start:
 {
 lean_object* v_res_5345_; 
 v_res_5345_ = l_Lean_Parser_Term_falseVal_parenthesizer(v_a_5340_, v_a_5341_, v_a_5342_, v_a_5343_);
+lean_dec(v_a_5343_);
+lean_dec_ref(v_a_5342_);
+lean_dec(v_a_5341_);
+lean_dec_ref(v_a_5340_);
 return v_res_5345_;
 }
 }
@@ -21073,6 +21365,10 @@ _start:
 {
 lean_object* v_res_5375_; 
 v_res_5375_ = l_Lean_Parser_Term_generalizingParam_parenthesizer___lam__0(v___x_5368_, v___x_5369_, v___y_5370_, v___y_5371_, v___y_5372_, v___y_5373_);
+lean_dec(v___y_5373_);
+lean_dec_ref(v___y_5372_);
+lean_dec(v___y_5371_);
+lean_dec_ref(v___y_5370_);
 return v_res_5375_;
 }
 }
@@ -21153,6 +21449,10 @@ _start:
 {
 lean_object* v_res_5424_; 
 v_res_5424_ = l_Lean_Parser_Term_generalizingParam_parenthesizer(v_a_5419_, v_a_5420_, v_a_5421_, v_a_5422_);
+lean_dec(v_a_5422_);
+lean_dec_ref(v_a_5421_);
+lean_dec(v_a_5420_);
+lean_dec_ref(v_a_5419_);
 return v_res_5424_;
 }
 }
@@ -21191,6 +21491,10 @@ _start:
 {
 lean_object* v_res_5479_; 
 v_res_5479_ = l_Lean_Parser_Term_motive_parenthesizer(v_a_5474_, v_a_5475_, v_a_5476_, v_a_5477_);
+lean_dec(v_a_5477_);
+lean_dec_ref(v_a_5476_);
+lean_dec(v_a_5475_);
+lean_dec_ref(v_a_5474_);
 return v_res_5479_;
 }
 }
@@ -21229,6 +21533,10 @@ _start:
 {
 lean_object* v_res_5526_; 
 v_res_5526_ = l_Lean_Parser_Term_matchDiscr_parenthesizer(v_a_5521_, v_a_5522_, v_a_5523_, v_a_5524_);
+lean_dec(v_a_5524_);
+lean_dec_ref(v_a_5523_);
+lean_dec(v_a_5522_);
+lean_dec_ref(v_a_5521_);
 return v_res_5526_;
 }
 }
@@ -21266,6 +21574,10 @@ _start:
 {
 lean_object* v_res_5553_; 
 v_res_5553_ = l_Lean_Parser_darrow_parenthesizer(v_a_5548_, v_a_5549_, v_a_5550_, v_a_5551_);
+lean_dec(v_a_5551_);
+lean_dec_ref(v_a_5550_);
+lean_dec(v_a_5549_);
+lean_dec_ref(v_a_5548_);
 return v_res_5553_;
 }
 }
@@ -21307,6 +21619,10 @@ _start:
 {
 lean_object* v_res_5602_; 
 v_res_5602_ = l_Lean_Parser_Term_matchAlt_parenthesizer(v_rhsParser_5596_, v_a_5597_, v_a_5598_, v_a_5599_, v_a_5600_);
+lean_dec(v_a_5600_);
+lean_dec_ref(v_a_5599_);
+lean_dec(v_a_5598_);
+lean_dec_ref(v_a_5597_);
 return v_res_5602_;
 }
 }
@@ -21340,6 +21656,10 @@ _start:
 {
 lean_object* v_res_5632_; 
 v_res_5632_ = l_Lean_Parser_Term_matchAlts_parenthesizer(v_rhsParser_5626_, v_a_5627_, v_a_5628_, v_a_5629_, v_a_5630_);
+lean_dec(v_a_5630_);
+lean_dec_ref(v_a_5629_);
+lean_dec(v_a_5628_);
+lean_dec_ref(v_a_5627_);
 return v_res_5632_;
 }
 }
@@ -21457,6 +21777,10 @@ _start:
 {
 lean_object* v_res_5690_; 
 v_res_5690_ = l_Lean_Parser_Term_match_parenthesizer(v_a_5685_, v_a_5686_, v_a_5687_, v_a_5688_);
+lean_dec(v_a_5688_);
+lean_dec_ref(v_a_5687_);
+lean_dec(v_a_5686_);
+lean_dec_ref(v_a_5685_);
 return v_res_5690_;
 }
 }
@@ -21635,6 +21959,10 @@ _start:
 {
 lean_object* v_res_5808_; 
 v_res_5808_ = l_Lean_Parser_Term_nomatch_formatter(v_a_5803_, v_a_5804_, v_a_5805_, v_a_5806_);
+lean_dec(v_a_5806_);
+lean_dec_ref(v_a_5805_);
+lean_dec(v_a_5804_);
+lean_dec_ref(v_a_5803_);
 return v_res_5808_;
 }
 }
@@ -21687,6 +22015,10 @@ _start:
 {
 lean_object* v_res_5852_; 
 v_res_5852_ = l_Lean_Parser_Term_nomatch_parenthesizer(v_a_5847_, v_a_5848_, v_a_5849_, v_a_5850_);
+lean_dec(v_a_5850_);
+lean_dec_ref(v_a_5849_);
+lean_dec(v_a_5848_);
+lean_dec_ref(v_a_5847_);
 return v_res_5852_;
 }
 }
@@ -21823,6 +22155,10 @@ _start:
 {
 lean_object* v_res_5956_; 
 v_res_5956_ = l_Lean_Parser_Term_nofun_formatter(v_a_5951_, v_a_5952_, v_a_5953_, v_a_5954_);
+lean_dec(v_a_5954_);
+lean_dec_ref(v_a_5953_);
+lean_dec(v_a_5952_);
+lean_dec_ref(v_a_5951_);
 return v_res_5956_;
 }
 }
@@ -21861,6 +22197,10 @@ _start:
 {
 lean_object* v_res_5997_; 
 v_res_5997_ = l_Lean_Parser_Term_nofun_parenthesizer(v_a_5992_, v_a_5993_, v_a_5994_, v_a_5995_);
+lean_dec(v_a_5995_);
+lean_dec_ref(v_a_5994_);
+lean_dec(v_a_5993_);
+lean_dec_ref(v_a_5992_);
 return v_res_5997_;
 }
 }
@@ -22228,6 +22568,10 @@ _start:
 {
 lean_object* v_res_6215_; 
 v_res_6215_ = l_Lean_Parser_Term_structInst_formatter(v_a_6210_, v_a_6211_, v_a_6212_, v_a_6213_);
+lean_dec(v_a_6213_);
+lean_dec_ref(v_a_6212_);
+lean_dec(v_a_6211_);
+lean_dec_ref(v_a_6210_);
 return v_res_6215_;
 }
 }
@@ -22266,6 +22610,10 @@ _start:
 {
 lean_object* v_res_6297_; 
 v_res_6297_ = l_Lean_Parser_Term_structInst_parenthesizer(v_a_6292_, v_a_6293_, v_a_6294_, v_a_6295_);
+lean_dec(v_a_6295_);
+lean_dec_ref(v_a_6294_);
+lean_dec(v_a_6293_);
+lean_dec_ref(v_a_6292_);
 return v_res_6297_;
 }
 }
@@ -22413,6 +22761,10 @@ _start:
 {
 lean_object* v_res_6390_; 
 v_res_6390_ = l_Lean_Parser_Term_structInstFieldDef_formatter(v_a_6385_, v_a_6386_, v_a_6387_, v_a_6388_);
+lean_dec(v_a_6388_);
+lean_dec_ref(v_a_6387_);
+lean_dec(v_a_6386_);
+lean_dec_ref(v_a_6385_);
 return v_res_6390_;
 }
 }
@@ -22451,6 +22803,10 @@ _start:
 {
 lean_object* v_res_6439_; 
 v_res_6439_ = l_Lean_Parser_Term_structInstFieldDef_parenthesizer(v_a_6434_, v_a_6435_, v_a_6436_, v_a_6437_);
+lean_dec(v_a_6437_);
+lean_dec_ref(v_a_6436_);
+lean_dec(v_a_6435_);
+lean_dec_ref(v_a_6434_);
 return v_res_6439_;
 }
 }
@@ -22570,6 +22926,10 @@ _start:
 {
 lean_object* v_res_6514_; 
 v_res_6514_ = l_Lean_Parser_Term_structInstFieldEqns_formatter(v_a_6509_, v_a_6510_, v_a_6511_, v_a_6512_);
+lean_dec(v_a_6512_);
+lean_dec_ref(v_a_6511_);
+lean_dec(v_a_6510_);
+lean_dec_ref(v_a_6509_);
 return v_res_6514_;
 }
 }
@@ -22608,6 +22968,10 @@ _start:
 {
 lean_object* v_res_6556_; 
 v_res_6556_ = l_Lean_Parser_Term_structInstFieldEqns_parenthesizer(v_a_6551_, v_a_6552_, v_a_6553_, v_a_6554_);
+lean_dec(v_a_6554_);
+lean_dec_ref(v_a_6553_);
+lean_dec(v_a_6552_);
+lean_dec_ref(v_a_6551_);
 return v_res_6556_;
 }
 }
@@ -23142,6 +23506,10 @@ _start:
 {
 lean_object* v_res_6801_; 
 v_res_6801_ = l_Lean_Parser_Term_funStrictImplicitBinder_formatter(v_a_6796_, v_a_6797_, v_a_6798_, v_a_6799_);
+lean_dec(v_a_6799_);
+lean_dec_ref(v_a_6798_);
+lean_dec(v_a_6797_);
+lean_dec_ref(v_a_6796_);
 return v_res_6801_;
 }
 }
@@ -23160,6 +23528,10 @@ _start:
 {
 lean_object* v_res_6845_; 
 v_res_6845_ = l_Lean_Parser_Term_funImplicitBinder_formatter(v_a_6840_, v_a_6841_, v_a_6842_, v_a_6843_);
+lean_dec(v_a_6843_);
+lean_dec_ref(v_a_6842_);
+lean_dec(v_a_6841_);
+lean_dec_ref(v_a_6840_);
 return v_res_6845_;
 }
 }
@@ -23214,6 +23586,10 @@ _start:
 {
 lean_object* v_res_6875_; 
 v_res_6875_ = l_Lean_Parser_Term_funBinder_formatter(v_a_6870_, v_a_6871_, v_a_6872_, v_a_6873_);
+lean_dec(v_a_6873_);
+lean_dec_ref(v_a_6872_);
+lean_dec(v_a_6871_);
+lean_dec_ref(v_a_6870_);
 return v_res_6875_;
 }
 }
@@ -23302,6 +23678,10 @@ _start:
 {
 lean_object* v_res_6920_; 
 v_res_6920_ = l_Lean_Parser_Term_basicFun_formatter(v_a_6915_, v_a_6916_, v_a_6917_, v_a_6918_);
+lean_dec(v_a_6918_);
+lean_dec_ref(v_a_6917_);
+lean_dec(v_a_6916_);
+lean_dec_ref(v_a_6915_);
 return v_res_6920_;
 }
 }
@@ -23390,6 +23770,10 @@ _start:
 {
 lean_object* v_res_6973_; 
 v_res_6973_ = l_Lean_Parser_Term_fun_formatter(v_a_6968_, v_a_6969_, v_a_6970_, v_a_6971_);
+lean_dec(v_a_6971_);
+lean_dec_ref(v_a_6970_);
+lean_dec(v_a_6969_);
+lean_dec_ref(v_a_6968_);
 return v_res_6973_;
 }
 }
@@ -23448,6 +23832,10 @@ _start:
 {
 lean_object* v_res_7017_; 
 v_res_7017_ = l_Lean_Parser_Term_funStrictImplicitBinder_parenthesizer(v_a_7012_, v_a_7013_, v_a_7014_, v_a_7015_);
+lean_dec(v_a_7015_);
+lean_dec_ref(v_a_7014_);
+lean_dec(v_a_7013_);
+lean_dec_ref(v_a_7012_);
 return v_res_7017_;
 }
 }
@@ -23466,6 +23854,10 @@ _start:
 {
 lean_object* v_res_7044_; 
 v_res_7044_ = l_Lean_Parser_Term_funImplicitBinder_parenthesizer(v_a_7039_, v_a_7040_, v_a_7041_, v_a_7042_);
+lean_dec(v_a_7042_);
+lean_dec_ref(v_a_7041_);
+lean_dec(v_a_7040_);
+lean_dec_ref(v_a_7039_);
 return v_res_7044_;
 }
 }
@@ -23520,6 +23912,10 @@ _start:
 {
 lean_object* v_res_7074_; 
 v_res_7074_ = l_Lean_Parser_Term_funBinder_parenthesizer(v_a_7069_, v_a_7070_, v_a_7071_, v_a_7072_);
+lean_dec(v_a_7072_);
+lean_dec_ref(v_a_7071_);
+lean_dec(v_a_7070_);
+lean_dec_ref(v_a_7069_);
 return v_res_7074_;
 }
 }
@@ -23608,6 +24004,10 @@ _start:
 {
 lean_object* v_res_7119_; 
 v_res_7119_ = l_Lean_Parser_Term_basicFun_parenthesizer(v_a_7114_, v_a_7115_, v_a_7116_, v_a_7117_);
+lean_dec(v_a_7117_);
+lean_dec_ref(v_a_7116_);
+lean_dec(v_a_7115_);
+lean_dec_ref(v_a_7114_);
 return v_res_7119_;
 }
 }
@@ -23696,6 +24096,10 @@ _start:
 {
 lean_object* v_res_7172_; 
 v_res_7172_ = l_Lean_Parser_Term_fun_parenthesizer(v_a_7167_, v_a_7168_, v_a_7169_, v_a_7170_);
+lean_dec(v_a_7170_);
+lean_dec_ref(v_a_7169_);
+lean_dec(v_a_7168_);
+lean_dec_ref(v_a_7167_);
 return v_res_7172_;
 }
 }
@@ -24046,6 +24450,10 @@ _start:
 {
 lean_object* v_res_7333_; 
 v_res_7333_ = l_Lean_Parser_Term_optExprPrecedence_formatter(v_a_7328_, v_a_7329_, v_a_7330_, v_a_7331_);
+lean_dec(v_a_7331_);
+lean_dec_ref(v_a_7330_);
+lean_dec(v_a_7329_);
+lean_dec_ref(v_a_7328_);
 return v_res_7333_;
 }
 }
@@ -24102,6 +24510,10 @@ _start:
 {
 lean_object* v_res_7378_; 
 v_res_7378_ = l_Lean_Parser_Term_withAnonymousAntiquot_formatter(v_a_7373_, v_a_7374_, v_a_7375_, v_a_7376_);
+lean_dec(v_a_7376_);
+lean_dec_ref(v_a_7375_);
+lean_dec(v_a_7374_);
+lean_dec_ref(v_a_7373_);
 return v_res_7378_;
 }
 }
@@ -24200,6 +24612,10 @@ _start:
 {
 lean_object* v_res_7430_; 
 v_res_7430_ = l_Lean_Parser_Term_leading__parser_formatter(v_a_7425_, v_a_7426_, v_a_7427_, v_a_7428_);
+lean_dec(v_a_7428_);
+lean_dec_ref(v_a_7427_);
+lean_dec(v_a_7426_);
+lean_dec_ref(v_a_7425_);
 return v_res_7430_;
 }
 }
@@ -24236,6 +24652,10 @@ _start:
 {
 lean_object* v_res_7458_; 
 v_res_7458_ = l_Lean_Parser_Term_optExprPrecedence_parenthesizer___lam__0(v___x_7452_, v___y_7453_, v___y_7454_, v___y_7455_, v___y_7456_);
+lean_dec(v___y_7456_);
+lean_dec_ref(v___y_7455_);
+lean_dec(v___y_7454_);
+lean_dec_ref(v___y_7453_);
 return v_res_7458_;
 }
 }
@@ -24265,6 +24685,10 @@ _start:
 {
 lean_object* v_res_7476_; 
 v_res_7476_ = l_Lean_Parser_Term_optExprPrecedence_parenthesizer(v_a_7471_, v_a_7472_, v_a_7473_, v_a_7474_);
+lean_dec(v_a_7474_);
+lean_dec_ref(v_a_7473_);
+lean_dec(v_a_7472_);
+lean_dec_ref(v_a_7471_);
 return v_res_7476_;
 }
 }
@@ -24321,6 +24745,10 @@ _start:
 {
 lean_object* v_res_7519_; 
 v_res_7519_ = l_Lean_Parser_Term_withAnonymousAntiquot_parenthesizer(v_a_7514_, v_a_7515_, v_a_7516_, v_a_7517_);
+lean_dec(v_a_7517_);
+lean_dec_ref(v_a_7516_);
+lean_dec(v_a_7515_);
+lean_dec_ref(v_a_7514_);
 return v_res_7519_;
 }
 }
@@ -24419,6 +24847,10 @@ _start:
 {
 lean_object* v_res_7571_; 
 v_res_7571_ = l_Lean_Parser_Term_leading__parser_parenthesizer(v_a_7566_, v_a_7567_, v_a_7568_, v_a_7569_);
+lean_dec(v_a_7569_);
+lean_dec_ref(v_a_7568_);
+lean_dec(v_a_7567_);
+lean_dec_ref(v_a_7566_);
 return v_res_7571_;
 }
 }
@@ -24635,6 +25067,10 @@ _start:
 {
 lean_object* v_res_7693_; 
 v_res_7693_ = l_Lean_Parser_Term_trailing__parser_formatter(v_a_7688_, v_a_7689_, v_a_7690_, v_a_7691_);
+lean_dec(v_a_7691_);
+lean_dec_ref(v_a_7690_);
+lean_dec(v_a_7689_);
+lean_dec_ref(v_a_7688_);
 return v_res_7693_;
 }
 }
@@ -24723,6 +25159,10 @@ _start:
 {
 lean_object* v_res_7743_; 
 v_res_7743_ = l_Lean_Parser_Term_trailing__parser_parenthesizer(v_a_7738_, v_a_7739_, v_a_7740_, v_a_7741_);
+lean_dec(v_a_7741_);
+lean_dec_ref(v_a_7740_);
+lean_dec(v_a_7739_);
+lean_dec_ref(v_a_7738_);
 return v_res_7743_;
 }
 }
@@ -24932,6 +25372,10 @@ _start:
 {
 lean_object* v_res_7865_; 
 v_res_7865_ = l_Lean_Parser_Term_borrowed_formatter(v_a_7860_, v_a_7861_, v_a_7862_, v_a_7863_);
+lean_dec(v_a_7863_);
+lean_dec_ref(v_a_7862_);
+lean_dec(v_a_7861_);
+lean_dec_ref(v_a_7860_);
 return v_res_7865_;
 }
 }
@@ -25006,6 +25450,10 @@ _start:
 {
 lean_object* v_res_7911_; 
 v_res_7911_ = l_Lean_Parser_Term_borrowed_parenthesizer(v_a_7906_, v_a_7907_, v_a_7908_, v_a_7909_);
+lean_dec(v_a_7909_);
+lean_dec_ref(v_a_7908_);
+lean_dec(v_a_7907_);
+lean_dec_ref(v_a_7906_);
 return v_res_7911_;
 }
 }
@@ -25151,6 +25599,10 @@ _start:
 {
 lean_object* v_res_8019_; 
 v_res_8019_ = l_Lean_Parser_Term_quotedName_formatter(v_a_8014_, v_a_8015_, v_a_8016_, v_a_8017_);
+lean_dec(v_a_8017_);
+lean_dec_ref(v_a_8016_);
+lean_dec(v_a_8015_);
+lean_dec_ref(v_a_8014_);
 return v_res_8019_;
 }
 }
@@ -25189,6 +25641,10 @@ _start:
 {
 lean_object* v_res_8059_; 
 v_res_8059_ = l_Lean_Parser_Term_quotedName_parenthesizer(v_a_8054_, v_a_8055_, v_a_8056_, v_a_8057_);
+lean_dec(v_a_8057_);
+lean_dec_ref(v_a_8056_);
+lean_dec(v_a_8055_);
+lean_dec_ref(v_a_8054_);
 return v_res_8059_;
 }
 }
@@ -25484,6 +25940,10 @@ _start:
 {
 lean_object* v_res_8214_; 
 v_res_8214_ = l_Lean_Parser_Term_doubleQuotedName_formatter(v_a_8209_, v_a_8210_, v_a_8211_, v_a_8212_);
+lean_dec(v_a_8212_);
+lean_dec_ref(v_a_8211_);
+lean_dec(v_a_8210_);
+lean_dec_ref(v_a_8209_);
 return v_res_8214_;
 }
 }
@@ -25572,6 +26032,10 @@ _start:
 {
 lean_object* v_res_8264_; 
 v_res_8264_ = l_Lean_Parser_Term_doubleQuotedName_parenthesizer(v_a_8259_, v_a_8260_, v_a_8261_, v_a_8262_);
+lean_dec(v_a_8262_);
+lean_dec_ref(v_a_8261_);
+lean_dec(v_a_8260_);
+lean_dec_ref(v_a_8259_);
 return v_res_8264_;
 }
 }
@@ -27198,6 +27662,10 @@ _start:
 {
 lean_object* v_res_8936_; 
 v_res_8936_ = l_Lean_Parser_Term_letOptNondep_formatter(v_a_8931_, v_a_8932_, v_a_8933_, v_a_8934_);
+lean_dec(v_a_8934_);
+lean_dec_ref(v_a_8933_);
+lean_dec(v_a_8932_);
+lean_dec_ref(v_a_8931_);
 return v_res_8936_;
 }
 }
@@ -27236,6 +27704,10 @@ _start:
 {
 lean_object* v_res_8979_; 
 v_res_8979_ = l_Lean_Parser_Term_letOptPostponeValue_formatter(v_a_8974_, v_a_8975_, v_a_8976_, v_a_8977_);
+lean_dec(v_a_8977_);
+lean_dec_ref(v_a_8976_);
+lean_dec(v_a_8975_);
+lean_dec_ref(v_a_8974_);
 return v_res_8979_;
 }
 }
@@ -27274,6 +27746,10 @@ _start:
 {
 lean_object* v_res_9022_; 
 v_res_9022_ = l_Lean_Parser_Term_letOptUsedOnly_formatter(v_a_9017_, v_a_9018_, v_a_9019_, v_a_9020_);
+lean_dec(v_a_9020_);
+lean_dec_ref(v_a_9019_);
+lean_dec(v_a_9018_);
+lean_dec_ref(v_a_9017_);
 return v_res_9022_;
 }
 }
@@ -27312,6 +27788,10 @@ _start:
 {
 lean_object* v_res_9065_; 
 v_res_9065_ = l_Lean_Parser_Term_letOptZeta_formatter(v_a_9060_, v_a_9061_, v_a_9062_, v_a_9063_);
+lean_dec(v_a_9063_);
+lean_dec_ref(v_a_9062_);
+lean_dec(v_a_9061_);
+lean_dec_ref(v_a_9060_);
 return v_res_9065_;
 }
 }
@@ -27350,6 +27830,10 @@ _start:
 {
 lean_object* v_res_9108_; 
 v_res_9108_ = l_Lean_Parser_Term_letOptGeneralize_formatter(v_a_9103_, v_a_9104_, v_a_9105_, v_a_9106_);
+lean_dec(v_a_9106_);
+lean_dec_ref(v_a_9105_);
+lean_dec(v_a_9104_);
+lean_dec_ref(v_a_9103_);
 return v_res_9108_;
 }
 }
@@ -27450,6 +27934,10 @@ _start:
 {
 lean_object* v_res_9159_; 
 v_res_9159_ = l_Lean_Parser_Term_letOpts_formatter(v_a_9154_, v_a_9155_, v_a_9156_, v_a_9157_);
+lean_dec(v_a_9157_);
+lean_dec_ref(v_a_9156_);
+lean_dec(v_a_9155_);
+lean_dec_ref(v_a_9154_);
 return v_res_9159_;
 }
 }
@@ -27526,6 +28014,10 @@ _start:
 {
 lean_object* v_res_9205_; 
 v_res_9205_ = l_Lean_Parser_Term_letPosOpt_formatter(v_a_9200_, v_a_9201_, v_a_9202_, v_a_9203_);
+lean_dec(v_a_9203_);
+lean_dec_ref(v_a_9202_);
+lean_dec(v_a_9201_);
+lean_dec_ref(v_a_9200_);
 return v_res_9205_;
 }
 }
@@ -27590,6 +28082,10 @@ _start:
 {
 lean_object* v_res_9248_; 
 v_res_9248_ = l_Lean_Parser_Term_letNegOpt_formatter(v_a_9243_, v_a_9244_, v_a_9245_, v_a_9246_);
+lean_dec(v_a_9246_);
+lean_dec_ref(v_a_9245_);
+lean_dec(v_a_9244_);
+lean_dec_ref(v_a_9243_);
 return v_res_9248_;
 }
 }
@@ -27628,6 +28124,10 @@ _start:
 {
 lean_object* v_res_9304_; 
 v_res_9304_ = l_Lean_Parser_Term_letOptEq_formatter(v_a_9299_, v_a_9300_, v_a_9301_, v_a_9302_);
+lean_dec(v_a_9302_);
+lean_dec_ref(v_a_9301_);
+lean_dec(v_a_9300_);
+lean_dec_ref(v_a_9299_);
 return v_res_9304_;
 }
 }
@@ -27678,6 +28178,10 @@ _start:
 {
 lean_object* v_res_9335_; 
 v_res_9335_ = l_Lean_Parser_Term_letConfigItem_formatter(v_a_9330_, v_a_9331_, v_a_9332_, v_a_9333_);
+lean_dec(v_a_9333_);
+lean_dec_ref(v_a_9332_);
+lean_dec(v_a_9331_);
+lean_dec_ref(v_a_9330_);
 return v_res_9335_;
 }
 }
@@ -27720,6 +28224,10 @@ _start:
 {
 lean_object* v_res_9361_; 
 v_res_9361_ = l_Lean_Parser_Term_letConfig_formatter(v_a_9356_, v_a_9357_, v_a_9358_, v_a_9359_);
+lean_dec(v_a_9359_);
+lean_dec_ref(v_a_9358_);
+lean_dec(v_a_9357_);
+lean_dec_ref(v_a_9356_);
 return v_res_9361_;
 }
 }
@@ -27768,6 +28276,10 @@ _start:
 uint8_t v_requireParens_boxed_9394_; lean_object* v_res_9395_; 
 v_requireParens_boxed_9394_ = lean_unbox(v_requireParens_9388_);
 v_res_9395_ = l_Lean_Parser_Term_letPatDecl_formatter___lam__1(v_requireParens_boxed_9394_, v___y_9389_, v___y_9390_, v___y_9391_, v___y_9392_);
+lean_dec(v___y_9392_);
+lean_dec_ref(v___y_9391_);
+lean_dec(v___y_9390_);
+lean_dec_ref(v___y_9389_);
 return v_res_9395_;
 }
 }
@@ -27809,6 +28321,10 @@ _start:
 uint8_t v_requireParens_boxed_9434_; lean_object* v_res_9435_; 
 v_requireParens_boxed_9434_ = lean_unbox(v_requireParens_9428_);
 v_res_9435_ = l_Lean_Parser_Term_letPatDecl_formatter(v_requireParens_boxed_9434_, v_a_9429_, v_a_9430_, v_a_9431_, v_a_9432_);
+lean_dec(v_a_9432_);
+lean_dec_ref(v_a_9431_);
+lean_dec(v_a_9430_);
+lean_dec_ref(v_a_9429_);
 return v_res_9435_;
 }
 }
@@ -27827,6 +28343,10 @@ _start:
 {
 lean_object* v_res_9475_; 
 v_res_9475_ = l_Lean_Parser_Term_letId_formatter(v_a_9470_, v_a_9471_, v_a_9472_, v_a_9473_);
+lean_dec(v_a_9473_);
+lean_dec_ref(v_a_9472_);
+lean_dec(v_a_9471_);
+lean_dec_ref(v_a_9470_);
 return v_res_9475_;
 }
 }
@@ -27865,6 +28385,10 @@ _start:
 {
 lean_object* v_res_9509_; 
 v_res_9509_ = l_Lean_Parser_Term_letIdBinder_formatter(v_a_9504_, v_a_9505_, v_a_9506_, v_a_9507_);
+lean_dec(v_a_9507_);
+lean_dec_ref(v_a_9506_);
+lean_dec(v_a_9505_);
+lean_dec_ref(v_a_9504_);
 return v_res_9509_;
 }
 }
@@ -27917,6 +28441,10 @@ _start:
 {
 lean_object* v_res_9531_; 
 v_res_9531_ = l_Lean_Parser_Term_letIdLhs_formatter(v_a_9526_, v_a_9527_, v_a_9528_, v_a_9529_);
+lean_dec(v_a_9529_);
+lean_dec_ref(v_a_9528_);
+lean_dec(v_a_9527_);
+lean_dec_ref(v_a_9526_);
 return v_res_9531_;
 }
 }
@@ -27983,6 +28511,10 @@ _start:
 {
 lean_object* v_res_9563_; 
 v_res_9563_ = l_Lean_Parser_Term_letIdDecl_formatter(v_a_9558_, v_a_9559_, v_a_9560_, v_a_9561_);
+lean_dec(v_a_9561_);
+lean_dec_ref(v_a_9560_);
+lean_dec(v_a_9559_);
+lean_dec_ref(v_a_9558_);
 return v_res_9563_;
 }
 }
@@ -28047,6 +28579,10 @@ _start:
 {
 lean_object* v_res_9607_; 
 v_res_9607_ = l_Lean_Parser_Term_letEqnsDecl_formatter(v_a_9602_, v_a_9603_, v_a_9604_, v_a_9605_);
+lean_dec(v_a_9605_);
+lean_dec_ref(v_a_9604_);
+lean_dec(v_a_9603_);
+lean_dec_ref(v_a_9602_);
 return v_res_9607_;
 }
 }
@@ -28147,6 +28683,10 @@ _start:
 {
 lean_object* v_res_9669_; 
 v_res_9669_ = l_Lean_Parser_Term_letDecl_formatter(v_a_9664_, v_a_9665_, v_a_9666_, v_a_9667_);
+lean_dec(v_a_9667_);
+lean_dec_ref(v_a_9666_);
+lean_dec(v_a_9665_);
+lean_dec_ref(v_a_9664_);
 return v_res_9669_;
 }
 }
@@ -28245,6 +28785,10 @@ _start:
 {
 lean_object* v_res_9721_; 
 v_res_9721_ = l_Lean_Parser_Term_let_formatter(v_a_9716_, v_a_9717_, v_a_9718_, v_a_9719_);
+lean_dec(v_a_9719_);
+lean_dec_ref(v_a_9718_);
+lean_dec(v_a_9717_);
+lean_dec_ref(v_a_9716_);
 return v_res_9721_;
 }
 }
@@ -28283,6 +28827,10 @@ _start:
 {
 lean_object* v_res_9764_; 
 v_res_9764_ = l_Lean_Parser_Term_letOptNondep_parenthesizer(v_a_9759_, v_a_9760_, v_a_9761_, v_a_9762_);
+lean_dec(v_a_9762_);
+lean_dec_ref(v_a_9761_);
+lean_dec(v_a_9760_);
+lean_dec_ref(v_a_9759_);
 return v_res_9764_;
 }
 }
@@ -28321,6 +28869,10 @@ _start:
 {
 lean_object* v_res_9807_; 
 v_res_9807_ = l_Lean_Parser_Term_letOptPostponeValue_parenthesizer(v_a_9802_, v_a_9803_, v_a_9804_, v_a_9805_);
+lean_dec(v_a_9805_);
+lean_dec_ref(v_a_9804_);
+lean_dec(v_a_9803_);
+lean_dec_ref(v_a_9802_);
 return v_res_9807_;
 }
 }
@@ -28359,6 +28911,10 @@ _start:
 {
 lean_object* v_res_9850_; 
 v_res_9850_ = l_Lean_Parser_Term_letOptUsedOnly_parenthesizer(v_a_9845_, v_a_9846_, v_a_9847_, v_a_9848_);
+lean_dec(v_a_9848_);
+lean_dec_ref(v_a_9847_);
+lean_dec(v_a_9846_);
+lean_dec_ref(v_a_9845_);
 return v_res_9850_;
 }
 }
@@ -28397,6 +28953,10 @@ _start:
 {
 lean_object* v_res_9893_; 
 v_res_9893_ = l_Lean_Parser_Term_letOptZeta_parenthesizer(v_a_9888_, v_a_9889_, v_a_9890_, v_a_9891_);
+lean_dec(v_a_9891_);
+lean_dec_ref(v_a_9890_);
+lean_dec(v_a_9889_);
+lean_dec_ref(v_a_9888_);
 return v_res_9893_;
 }
 }
@@ -28435,6 +28995,10 @@ _start:
 {
 lean_object* v_res_9936_; 
 v_res_9936_ = l_Lean_Parser_Term_letOptGeneralize_parenthesizer(v_a_9931_, v_a_9932_, v_a_9933_, v_a_9934_);
+lean_dec(v_a_9934_);
+lean_dec_ref(v_a_9933_);
+lean_dec(v_a_9932_);
+lean_dec_ref(v_a_9931_);
 return v_res_9936_;
 }
 }
@@ -28535,6 +29099,10 @@ _start:
 {
 lean_object* v_res_9987_; 
 v_res_9987_ = l_Lean_Parser_Term_letOpts_parenthesizer(v_a_9982_, v_a_9983_, v_a_9984_, v_a_9985_);
+lean_dec(v_a_9985_);
+lean_dec_ref(v_a_9984_);
+lean_dec(v_a_9983_);
+lean_dec_ref(v_a_9982_);
 return v_res_9987_;
 }
 }
@@ -28611,6 +29179,10 @@ _start:
 {
 lean_object* v_res_10033_; 
 v_res_10033_ = l_Lean_Parser_Term_letPosOpt_parenthesizer(v_a_10028_, v_a_10029_, v_a_10030_, v_a_10031_);
+lean_dec(v_a_10031_);
+lean_dec_ref(v_a_10030_);
+lean_dec(v_a_10029_);
+lean_dec_ref(v_a_10028_);
 return v_res_10033_;
 }
 }
@@ -28675,6 +29247,10 @@ _start:
 {
 lean_object* v_res_10076_; 
 v_res_10076_ = l_Lean_Parser_Term_letNegOpt_parenthesizer(v_a_10071_, v_a_10072_, v_a_10073_, v_a_10074_);
+lean_dec(v_a_10074_);
+lean_dec_ref(v_a_10073_);
+lean_dec(v_a_10072_);
+lean_dec_ref(v_a_10071_);
 return v_res_10076_;
 }
 }
@@ -28713,6 +29289,10 @@ _start:
 {
 lean_object* v_res_10130_; 
 v_res_10130_ = l_Lean_Parser_Term_letOptEq_parenthesizer(v_a_10125_, v_a_10126_, v_a_10127_, v_a_10128_);
+lean_dec(v_a_10128_);
+lean_dec_ref(v_a_10127_);
+lean_dec(v_a_10126_);
+lean_dec_ref(v_a_10125_);
 return v_res_10130_;
 }
 }
@@ -28763,6 +29343,10 @@ _start:
 {
 lean_object* v_res_10161_; 
 v_res_10161_ = l_Lean_Parser_Term_letConfigItem_parenthesizer(v_a_10156_, v_a_10157_, v_a_10158_, v_a_10159_);
+lean_dec(v_a_10159_);
+lean_dec_ref(v_a_10158_);
+lean_dec(v_a_10157_);
+lean_dec_ref(v_a_10156_);
 return v_res_10161_;
 }
 }
@@ -28805,6 +29389,10 @@ _start:
 {
 lean_object* v_res_10187_; 
 v_res_10187_ = l_Lean_Parser_Term_letConfig_parenthesizer(v_a_10182_, v_a_10183_, v_a_10184_, v_a_10185_);
+lean_dec(v_a_10185_);
+lean_dec_ref(v_a_10184_);
+lean_dec(v_a_10183_);
+lean_dec_ref(v_a_10182_);
 return v_res_10187_;
 }
 }
@@ -28854,6 +29442,10 @@ _start:
 uint8_t v_requireParens_boxed_10221_; lean_object* v_res_10222_; 
 v_requireParens_boxed_10221_ = lean_unbox(v_requireParens_10215_);
 v_res_10222_ = l_Lean_Parser_Term_letPatDecl_parenthesizer___lam__0(v_requireParens_boxed_10221_, v___y_10216_, v___y_10217_, v___y_10218_, v___y_10219_);
+lean_dec(v___y_10219_);
+lean_dec_ref(v___y_10218_);
+lean_dec(v___y_10217_);
+lean_dec_ref(v___y_10216_);
 return v_res_10222_;
 }
 }
@@ -28893,6 +29485,10 @@ _start:
 uint8_t v_requireParens_boxed_10260_; lean_object* v_res_10261_; 
 v_requireParens_boxed_10260_ = lean_unbox(v_requireParens_10254_);
 v_res_10261_ = l_Lean_Parser_Term_letPatDecl_parenthesizer(v_requireParens_boxed_10260_, v_a_10255_, v_a_10256_, v_a_10257_, v_a_10258_);
+lean_dec(v_a_10258_);
+lean_dec_ref(v_a_10257_);
+lean_dec(v_a_10256_);
+lean_dec_ref(v_a_10255_);
 return v_res_10261_;
 }
 }
@@ -28983,6 +29579,10 @@ _start:
 {
 lean_object* v_res_10301_; 
 v_res_10301_ = l_Lean_Parser_Term_letId_parenthesizer(v_a_10296_, v_a_10297_, v_a_10298_, v_a_10299_);
+lean_dec(v_a_10299_);
+lean_dec_ref(v_a_10298_);
+lean_dec(v_a_10297_);
+lean_dec_ref(v_a_10296_);
 return v_res_10301_;
 }
 }
@@ -29021,6 +29621,10 @@ _start:
 {
 lean_object* v_res_10335_; 
 v_res_10335_ = l_Lean_Parser_Term_letIdBinder_parenthesizer(v_a_10330_, v_a_10331_, v_a_10332_, v_a_10333_);
+lean_dec(v_a_10333_);
+lean_dec_ref(v_a_10332_);
+lean_dec(v_a_10331_);
+lean_dec_ref(v_a_10330_);
 return v_res_10335_;
 }
 }
@@ -29073,6 +29677,10 @@ _start:
 {
 lean_object* v_res_10357_; 
 v_res_10357_ = l_Lean_Parser_Term_letIdLhs_parenthesizer(v_a_10352_, v_a_10353_, v_a_10354_, v_a_10355_);
+lean_dec(v_a_10355_);
+lean_dec_ref(v_a_10354_);
+lean_dec(v_a_10353_);
+lean_dec_ref(v_a_10352_);
 return v_res_10357_;
 }
 }
@@ -29129,6 +29737,10 @@ _start:
 {
 lean_object* v_res_10387_; 
 v_res_10387_ = l_Lean_Parser_Term_letIdDecl_parenthesizer(v_a_10382_, v_a_10383_, v_a_10384_, v_a_10385_);
+lean_dec(v_a_10385_);
+lean_dec_ref(v_a_10384_);
+lean_dec(v_a_10383_);
+lean_dec_ref(v_a_10382_);
 return v_res_10387_;
 }
 }
@@ -29193,6 +29805,10 @@ _start:
 {
 lean_object* v_res_10431_; 
 v_res_10431_ = l_Lean_Parser_Term_letEqnsDecl_parenthesizer(v_a_10426_, v_a_10427_, v_a_10428_, v_a_10429_);
+lean_dec(v_a_10429_);
+lean_dec_ref(v_a_10428_);
+lean_dec(v_a_10427_);
+lean_dec_ref(v_a_10426_);
 return v_res_10431_;
 }
 }
@@ -29293,6 +29909,10 @@ _start:
 {
 lean_object* v_res_10493_; 
 v_res_10493_ = l_Lean_Parser_Term_letDecl_parenthesizer(v_a_10488_, v_a_10489_, v_a_10490_, v_a_10491_);
+lean_dec(v_a_10491_);
+lean_dec_ref(v_a_10490_);
+lean_dec(v_a_10489_);
+lean_dec_ref(v_a_10488_);
 return v_res_10493_;
 }
 }
@@ -29391,6 +30011,10 @@ _start:
 {
 lean_object* v_res_10545_; 
 v_res_10545_ = l_Lean_Parser_Term_let_parenthesizer(v_a_10540_, v_a_10541_, v_a_10542_, v_a_10543_);
+lean_dec(v_a_10543_);
+lean_dec_ref(v_a_10542_);
+lean_dec(v_a_10541_);
+lean_dec_ref(v_a_10540_);
 return v_res_10545_;
 }
 }
@@ -29622,6 +30246,10 @@ _start:
 {
 lean_object* v_res_10672_; 
 v_res_10672_ = l_Lean_Parser_Term_have_formatter(v_a_10667_, v_a_10668_, v_a_10669_, v_a_10670_);
+lean_dec(v_a_10670_);
+lean_dec_ref(v_a_10669_);
+lean_dec(v_a_10668_);
+lean_dec_ref(v_a_10667_);
 return v_res_10672_;
 }
 }
@@ -29708,6 +30336,10 @@ _start:
 {
 lean_object* v_res_10721_; 
 v_res_10721_ = l_Lean_Parser_Term_have_parenthesizer(v_a_10716_, v_a_10717_, v_a_10718_, v_a_10719_);
+lean_dec(v_a_10719_);
+lean_dec_ref(v_a_10718_);
+lean_dec(v_a_10717_);
+lean_dec_ref(v_a_10716_);
 return v_res_10721_;
 }
 }
@@ -29958,6 +30590,10 @@ _start:
 {
 lean_object* v_res_10860_; 
 v_res_10860_ = l_Lean_Parser_Term_let__fun_formatter(v_a_10855_, v_a_10856_, v_a_10857_, v_a_10858_);
+lean_dec(v_a_10858_);
+lean_dec_ref(v_a_10857_);
+lean_dec(v_a_10856_);
+lean_dec_ref(v_a_10855_);
 return v_res_10860_;
 }
 }
@@ -30044,6 +30680,10 @@ _start:
 {
 lean_object* v_res_10914_; 
 v_res_10914_ = l_Lean_Parser_Term_let__fun_parenthesizer(v_a_10909_, v_a_10910_, v_a_10911_, v_a_10912_);
+lean_dec(v_a_10912_);
+lean_dec_ref(v_a_10911_);
+lean_dec(v_a_10910_);
+lean_dec_ref(v_a_10909_);
 return v_res_10914_;
 }
 }
@@ -30275,6 +30915,10 @@ _start:
 {
 lean_object* v_res_11042_; 
 v_res_11042_ = l_Lean_Parser_Term_let__delayed_formatter(v_a_11037_, v_a_11038_, v_a_11039_, v_a_11040_);
+lean_dec(v_a_11040_);
+lean_dec_ref(v_a_11039_);
+lean_dec(v_a_11038_);
+lean_dec_ref(v_a_11037_);
 return v_res_11042_;
 }
 }
@@ -30361,6 +31005,10 @@ _start:
 {
 lean_object* v_res_11091_; 
 v_res_11091_ = l_Lean_Parser_Term_let__delayed_parenthesizer(v_a_11086_, v_a_11087_, v_a_11088_, v_a_11089_);
+lean_dec(v_a_11089_);
+lean_dec_ref(v_a_11088_);
+lean_dec(v_a_11087_);
+lean_dec_ref(v_a_11086_);
 return v_res_11091_;
 }
 }
@@ -30592,6 +31240,10 @@ _start:
 {
 lean_object* v_res_11219_; 
 v_res_11219_ = l_Lean_Parser_Term_let__tmp_formatter(v_a_11214_, v_a_11215_, v_a_11216_, v_a_11217_);
+lean_dec(v_a_11217_);
+lean_dec_ref(v_a_11216_);
+lean_dec(v_a_11215_);
+lean_dec_ref(v_a_11214_);
 return v_res_11219_;
 }
 }
@@ -30678,6 +31330,10 @@ _start:
 {
 lean_object* v_res_11268_; 
 v_res_11268_ = l_Lean_Parser_Term_let__tmp_parenthesizer(v_a_11263_, v_a_11264_, v_a_11265_, v_a_11266_);
+lean_dec(v_a_11266_);
+lean_dec_ref(v_a_11265_);
+lean_dec(v_a_11264_);
+lean_dec_ref(v_a_11263_);
 return v_res_11268_;
 }
 }
@@ -30909,6 +31565,10 @@ _start:
 {
 lean_object* v_res_11396_; 
 v_res_11396_ = l_Lean_Parser_Term_haveI_formatter(v_a_11391_, v_a_11392_, v_a_11393_, v_a_11394_);
+lean_dec(v_a_11394_);
+lean_dec_ref(v_a_11393_);
+lean_dec(v_a_11392_);
+lean_dec_ref(v_a_11391_);
 return v_res_11396_;
 }
 }
@@ -30995,6 +31655,10 @@ _start:
 {
 lean_object* v_res_11445_; 
 v_res_11445_ = l_Lean_Parser_Term_haveI_parenthesizer(v_a_11440_, v_a_11441_, v_a_11442_, v_a_11443_);
+lean_dec(v_a_11443_);
+lean_dec_ref(v_a_11442_);
+lean_dec(v_a_11441_);
+lean_dec_ref(v_a_11440_);
 return v_res_11445_;
 }
 }
@@ -31226,6 +31890,10 @@ _start:
 {
 lean_object* v_res_11573_; 
 v_res_11573_ = l_Lean_Parser_Term_letI_formatter(v_a_11568_, v_a_11569_, v_a_11570_, v_a_11571_);
+lean_dec(v_a_11571_);
+lean_dec_ref(v_a_11570_);
+lean_dec(v_a_11569_);
+lean_dec_ref(v_a_11568_);
 return v_res_11573_;
 }
 }
@@ -31312,6 +31980,10 @@ _start:
 {
 lean_object* v_res_11622_; 
 v_res_11622_ = l_Lean_Parser_Term_letI_parenthesizer(v_a_11617_, v_a_11618_, v_a_11619_, v_a_11620_);
+lean_dec(v_a_11620_);
+lean_dec_ref(v_a_11619_);
+lean_dec(v_a_11618_);
+lean_dec_ref(v_a_11617_);
 return v_res_11622_;
 }
 }
@@ -32895,6 +33567,10 @@ _start:
 {
 lean_object* v_res_12268_; 
 v_res_12268_ = l_Lean_Parser_Term_scoped_formatter(v_a_12263_, v_a_12264_, v_a_12265_, v_a_12266_);
+lean_dec(v_a_12266_);
+lean_dec_ref(v_a_12265_);
+lean_dec(v_a_12264_);
+lean_dec_ref(v_a_12263_);
 return v_res_12268_;
 }
 }
@@ -32933,6 +33609,10 @@ _start:
 {
 lean_object* v_res_12309_; 
 v_res_12309_ = l_Lean_Parser_Term_local_formatter(v_a_12304_, v_a_12305_, v_a_12306_, v_a_12307_);
+lean_dec(v_a_12307_);
+lean_dec_ref(v_a_12306_);
+lean_dec(v_a_12305_);
+lean_dec_ref(v_a_12304_);
 return v_res_12309_;
 }
 }
@@ -33007,6 +33687,10 @@ _start:
 {
 lean_object* v_res_12353_; 
 v_res_12353_ = l_Lean_Parser_Term_attrKind_formatter(v_a_12348_, v_a_12349_, v_a_12350_, v_a_12351_);
+lean_dec(v_a_12351_);
+lean_dec_ref(v_a_12350_);
+lean_dec(v_a_12349_);
+lean_dec_ref(v_a_12348_);
 return v_res_12353_;
 }
 }
@@ -33043,6 +33727,10 @@ _start:
 {
 lean_object* v_res_12383_; 
 v_res_12383_ = l_Lean_Parser_Term_attrInstance_formatter___lam__0(v___x_12376_, v___x_12377_, v___y_12378_, v___y_12379_, v___y_12380_, v___y_12381_);
+lean_dec(v___y_12381_);
+lean_dec_ref(v___y_12380_);
+lean_dec(v___y_12379_);
+lean_dec_ref(v___y_12378_);
 return v_res_12383_;
 }
 }
@@ -33110,6 +33798,10 @@ _start:
 {
 lean_object* v_res_12418_; 
 v_res_12418_ = l_Lean_Parser_Term_attrInstance_formatter(v_a_12413_, v_a_12414_, v_a_12415_, v_a_12416_);
+lean_dec(v_a_12416_);
+lean_dec_ref(v_a_12415_);
+lean_dec(v_a_12414_);
+lean_dec_ref(v_a_12413_);
 return v_res_12418_;
 }
 }
@@ -33213,6 +33905,10 @@ _start:
 {
 lean_object* v_res_12475_; 
 v_res_12475_ = l_Lean_Parser_Term_attributes_formatter(v_a_12470_, v_a_12471_, v_a_12472_, v_a_12473_);
+lean_dec(v_a_12473_);
+lean_dec_ref(v_a_12472_);
+lean_dec(v_a_12471_);
+lean_dec_ref(v_a_12470_);
 return v_res_12475_;
 }
 }
@@ -33251,6 +33947,10 @@ _start:
 {
 lean_object* v_res_12516_; 
 v_res_12516_ = l_Lean_Parser_Termination_terminationBy_x3f_formatter(v_a_12511_, v_a_12512_, v_a_12513_, v_a_12514_);
+lean_dec(v_a_12514_);
+lean_dec_ref(v_a_12513_);
+lean_dec(v_a_12512_);
+lean_dec_ref(v_a_12511_);
 return v_res_12516_;
 }
 }
@@ -33289,6 +33989,10 @@ _start:
 {
 lean_object* v_res_12586_; 
 v_res_12586_ = l_Lean_Parser_Termination_terminationBy_formatter(v_a_12581_, v_a_12582_, v_a_12583_, v_a_12584_);
+lean_dec(v_a_12584_);
+lean_dec_ref(v_a_12583_);
+lean_dec(v_a_12582_);
+lean_dec_ref(v_a_12581_);
 return v_res_12586_;
 }
 }
@@ -33409,6 +34113,10 @@ _start:
 {
 lean_object* v_res_12647_; 
 v_res_12647_ = l_Lean_Parser_Termination_partialFixpoint_formatter(v_a_12642_, v_a_12643_, v_a_12644_, v_a_12645_);
+lean_dec(v_a_12645_);
+lean_dec_ref(v_a_12644_);
+lean_dec(v_a_12643_);
+lean_dec_ref(v_a_12642_);
 return v_res_12647_;
 }
 }
@@ -33483,6 +34191,10 @@ _start:
 {
 lean_object* v_res_12693_; 
 v_res_12693_ = l_Lean_Parser_Termination_coinductiveFixpoint_formatter(v_a_12688_, v_a_12689_, v_a_12690_, v_a_12691_);
+lean_dec(v_a_12691_);
+lean_dec_ref(v_a_12690_);
+lean_dec(v_a_12689_);
+lean_dec_ref(v_a_12688_);
 return v_res_12693_;
 }
 }
@@ -33557,6 +34269,10 @@ _start:
 {
 lean_object* v_res_12739_; 
 v_res_12739_ = l_Lean_Parser_Termination_inductiveFixpoint_formatter(v_a_12734_, v_a_12735_, v_a_12736_, v_a_12737_);
+lean_dec(v_a_12737_);
+lean_dec_ref(v_a_12736_);
+lean_dec(v_a_12735_);
+lean_dec_ref(v_a_12734_);
 return v_res_12739_;
 }
 }
@@ -33631,6 +34347,10 @@ _start:
 {
 lean_object* v_res_12788_; 
 v_res_12788_ = l_Lean_Parser_Termination_decreasingBy_formatter(v_a_12783_, v_a_12784_, v_a_12785_, v_a_12786_);
+lean_dec(v_a_12786_);
+lean_dec_ref(v_a_12785_);
+lean_dec(v_a_12784_);
+lean_dec_ref(v_a_12783_);
 return v_res_12788_;
 }
 }
@@ -33775,6 +34495,10 @@ _start:
 {
 lean_object* v_res_12849_; 
 v_res_12849_ = l_Lean_Parser_Termination_suffix_formatter(v_a_12844_, v_a_12845_, v_a_12846_, v_a_12847_);
+lean_dec(v_a_12847_);
+lean_dec_ref(v_a_12846_);
+lean_dec(v_a_12845_);
+lean_dec_ref(v_a_12844_);
 return v_res_12849_;
 }
 }
@@ -33883,6 +34607,10 @@ _start:
 {
 lean_object* v_res_12901_; 
 v_res_12901_ = l_Lean_Parser_Term_letRecDecl_formatter(v_a_12896_, v_a_12897_, v_a_12898_, v_a_12899_);
+lean_dec(v_a_12899_);
+lean_dec_ref(v_a_12898_);
+lean_dec(v_a_12897_);
+lean_dec_ref(v_a_12896_);
 return v_res_12901_;
 }
 }
@@ -33952,6 +34680,10 @@ _start:
 {
 lean_object* v_res_12946_; 
 v_res_12946_ = l_Lean_Parser_Term_letRecDecls_formatter(v_a_12941_, v_a_12942_, v_a_12943_, v_a_12944_);
+lean_dec(v_a_12944_);
+lean_dec_ref(v_a_12943_);
+lean_dec(v_a_12942_);
+lean_dec_ref(v_a_12941_);
 return v_res_12946_;
 }
 }
@@ -34038,6 +34770,10 @@ _start:
 {
 lean_object* v_res_13004_; 
 v_res_13004_ = l_Lean_Parser_Term_letrec_formatter(v_a_12999_, v_a_13000_, v_a_13001_, v_a_13002_);
+lean_dec(v_a_13002_);
+lean_dec_ref(v_a_13001_);
+lean_dec(v_a_13000_);
+lean_dec_ref(v_a_12999_);
 return v_res_13004_;
 }
 }
@@ -34076,6 +34812,10 @@ _start:
 {
 lean_object* v_res_13045_; 
 v_res_13045_ = l_Lean_Parser_Term_scoped_parenthesizer(v_a_13040_, v_a_13041_, v_a_13042_, v_a_13043_);
+lean_dec(v_a_13043_);
+lean_dec_ref(v_a_13042_);
+lean_dec(v_a_13041_);
+lean_dec_ref(v_a_13040_);
 return v_res_13045_;
 }
 }
@@ -34114,6 +34854,10 @@ _start:
 {
 lean_object* v_res_13086_; 
 v_res_13086_ = l_Lean_Parser_Term_local_parenthesizer(v_a_13081_, v_a_13082_, v_a_13083_, v_a_13084_);
+lean_dec(v_a_13084_);
+lean_dec_ref(v_a_13083_);
+lean_dec(v_a_13082_);
+lean_dec_ref(v_a_13081_);
 return v_res_13086_;
 }
 }
@@ -34188,6 +34932,10 @@ _start:
 {
 lean_object* v_res_13130_; 
 v_res_13130_ = l_Lean_Parser_Term_attrKind_parenthesizer(v_a_13125_, v_a_13126_, v_a_13127_, v_a_13128_);
+lean_dec(v_a_13128_);
+lean_dec_ref(v_a_13127_);
+lean_dec(v_a_13126_);
+lean_dec_ref(v_a_13125_);
 return v_res_13130_;
 }
 }
@@ -34275,6 +35023,10 @@ _start:
 {
 lean_object* v_res_13179_; 
 v_res_13179_ = l_Lean_Parser_Term_attrInstance_parenthesizer(v_a_13174_, v_a_13175_, v_a_13176_, v_a_13177_);
+lean_dec(v_a_13177_);
+lean_dec_ref(v_a_13176_);
+lean_dec(v_a_13175_);
+lean_dec_ref(v_a_13174_);
 return v_res_13179_;
 }
 }
@@ -34378,6 +35130,10 @@ _start:
 {
 lean_object* v_res_13236_; 
 v_res_13236_ = l_Lean_Parser_Term_attributes_parenthesizer(v_a_13231_, v_a_13232_, v_a_13233_, v_a_13234_);
+lean_dec(v_a_13234_);
+lean_dec_ref(v_a_13233_);
+lean_dec(v_a_13232_);
+lean_dec_ref(v_a_13231_);
 return v_res_13236_;
 }
 }
@@ -34416,6 +35172,10 @@ _start:
 {
 lean_object* v_res_13277_; 
 v_res_13277_ = l_Lean_Parser_Termination_terminationBy_x3f_parenthesizer(v_a_13272_, v_a_13273_, v_a_13274_, v_a_13275_);
+lean_dec(v_a_13275_);
+lean_dec_ref(v_a_13274_);
+lean_dec(v_a_13273_);
+lean_dec_ref(v_a_13272_);
 return v_res_13277_;
 }
 }
@@ -34454,6 +35214,10 @@ _start:
 {
 lean_object* v_res_13345_; 
 v_res_13345_ = l_Lean_Parser_Termination_terminationBy_parenthesizer(v_a_13340_, v_a_13341_, v_a_13342_, v_a_13343_);
+lean_dec(v_a_13343_);
+lean_dec_ref(v_a_13342_);
+lean_dec(v_a_13341_);
+lean_dec_ref(v_a_13340_);
 return v_res_13345_;
 }
 }
@@ -34574,6 +35338,10 @@ _start:
 {
 lean_object* v_res_13406_; 
 v_res_13406_ = l_Lean_Parser_Termination_partialFixpoint_parenthesizer(v_a_13401_, v_a_13402_, v_a_13403_, v_a_13404_);
+lean_dec(v_a_13404_);
+lean_dec_ref(v_a_13403_);
+lean_dec(v_a_13402_);
+lean_dec_ref(v_a_13401_);
 return v_res_13406_;
 }
 }
@@ -34648,6 +35416,10 @@ _start:
 {
 lean_object* v_res_13452_; 
 v_res_13452_ = l_Lean_Parser_Termination_coinductiveFixpoint_parenthesizer(v_a_13447_, v_a_13448_, v_a_13449_, v_a_13450_);
+lean_dec(v_a_13450_);
+lean_dec_ref(v_a_13449_);
+lean_dec(v_a_13448_);
+lean_dec_ref(v_a_13447_);
 return v_res_13452_;
 }
 }
@@ -34722,6 +35494,10 @@ _start:
 {
 lean_object* v_res_13498_; 
 v_res_13498_ = l_Lean_Parser_Termination_inductiveFixpoint_parenthesizer(v_a_13493_, v_a_13494_, v_a_13495_, v_a_13496_);
+lean_dec(v_a_13496_);
+lean_dec_ref(v_a_13495_);
+lean_dec(v_a_13494_);
+lean_dec_ref(v_a_13493_);
 return v_res_13498_;
 }
 }
@@ -34760,6 +35536,10 @@ _start:
 {
 lean_object* v_res_13547_; 
 v_res_13547_ = l_Lean_Parser_Termination_decreasingBy_parenthesizer(v_a_13542_, v_a_13543_, v_a_13544_, v_a_13545_);
+lean_dec(v_a_13545_);
+lean_dec_ref(v_a_13544_);
+lean_dec(v_a_13543_);
+lean_dec_ref(v_a_13542_);
 return v_res_13547_;
 }
 }
@@ -34904,6 +35684,10 @@ _start:
 {
 lean_object* v_res_13608_; 
 v_res_13608_ = l_Lean_Parser_Termination_suffix_parenthesizer(v_a_13603_, v_a_13604_, v_a_13605_, v_a_13606_);
+lean_dec(v_a_13606_);
+lean_dec_ref(v_a_13605_);
+lean_dec(v_a_13604_);
+lean_dec_ref(v_a_13603_);
 return v_res_13608_;
 }
 }
@@ -35012,6 +35796,10 @@ _start:
 {
 lean_object* v_res_13660_; 
 v_res_13660_ = l_Lean_Parser_Term_letRecDecl_parenthesizer(v_a_13655_, v_a_13656_, v_a_13657_, v_a_13658_);
+lean_dec(v_a_13658_);
+lean_dec_ref(v_a_13657_);
+lean_dec(v_a_13656_);
+lean_dec_ref(v_a_13655_);
 return v_res_13660_;
 }
 }
@@ -35081,6 +35869,10 @@ _start:
 {
 lean_object* v_res_13705_; 
 v_res_13705_ = l_Lean_Parser_Term_letRecDecls_parenthesizer(v_a_13700_, v_a_13701_, v_a_13702_, v_a_13703_);
+lean_dec(v_a_13703_);
+lean_dec_ref(v_a_13702_);
+lean_dec(v_a_13701_);
+lean_dec_ref(v_a_13700_);
 return v_res_13705_;
 }
 }
@@ -35167,6 +35959,10 @@ _start:
 {
 lean_object* v_res_13763_; 
 v_res_13763_ = l_Lean_Parser_Term_letrec_parenthesizer(v_a_13758_, v_a_13759_, v_a_13760_, v_a_13761_);
+lean_dec(v_a_13761_);
+lean_dec_ref(v_a_13760_);
+lean_dec(v_a_13759_);
+lean_dec_ref(v_a_13758_);
 return v_res_13763_;
 }
 }
@@ -35503,6 +36299,10 @@ _start:
 {
 lean_object* v_res_13899_; 
 v_res_13899_ = l_Lean_Parser_Term_whereFinallySubsection_formatter(v_a_13894_, v_a_13895_, v_a_13896_, v_a_13897_);
+lean_dec(v_a_13897_);
+lean_dec_ref(v_a_13896_);
+lean_dec(v_a_13895_);
+lean_dec_ref(v_a_13894_);
 return v_res_13899_;
 }
 }
@@ -35601,6 +36401,10 @@ _start:
 {
 lean_object* v_res_13953_; 
 v_res_13953_ = l_Lean_Parser_Term_whereFinally_formatter(v_a_13948_, v_a_13949_, v_a_13950_, v_a_13951_);
+lean_dec(v_a_13951_);
+lean_dec_ref(v_a_13950_);
+lean_dec(v_a_13949_);
+lean_dec_ref(v_a_13948_);
 return v_res_13953_;
 }
 }
@@ -35723,6 +36527,10 @@ _start:
 {
 lean_object* v_res_14021_; 
 v_res_14021_ = l_Lean_Parser_Term_whereDecls_formatter(v_a_14016_, v_a_14017_, v_a_14018_, v_a_14019_);
+lean_dec(v_a_14019_);
+lean_dec_ref(v_a_14018_);
+lean_dec(v_a_14017_);
+lean_dec_ref(v_a_14016_);
 return v_res_14021_;
 }
 }
@@ -35823,6 +36631,10 @@ _start:
 {
 lean_object* v_res_14073_; 
 v_res_14073_ = l_Lean_Parser_Term_whereFinallySubsection_parenthesizer(v_a_14068_, v_a_14069_, v_a_14070_, v_a_14071_);
+lean_dec(v_a_14071_);
+lean_dec_ref(v_a_14070_);
+lean_dec(v_a_14069_);
+lean_dec_ref(v_a_14068_);
 return v_res_14073_;
 }
 }
@@ -35921,6 +36733,10 @@ _start:
 {
 lean_object* v_res_14127_; 
 v_res_14127_ = l_Lean_Parser_Term_whereFinally_parenthesizer(v_a_14122_, v_a_14123_, v_a_14124_, v_a_14125_);
+lean_dec(v_a_14125_);
+lean_dec_ref(v_a_14124_);
+lean_dec(v_a_14123_);
+lean_dec_ref(v_a_14122_);
 return v_res_14127_;
 }
 }
@@ -36046,6 +36862,10 @@ _start:
 {
 lean_object* v_res_14189_; 
 v_res_14189_ = l_Lean_Parser_Term_whereDecls_parenthesizer(v_a_14184_, v_a_14185_, v_a_14186_, v_a_14187_);
+lean_dec(v_a_14187_);
+lean_dec_ref(v_a_14186_);
+lean_dec(v_a_14185_);
+lean_dec_ref(v_a_14184_);
 return v_res_14189_;
 }
 }
@@ -36292,6 +37112,10 @@ _start:
 {
 lean_object* v_res_14290_; 
 v_res_14290_ = l_Lean_Parser_Term_matchAltsWhereDecls_formatter(v_a_14285_, v_a_14286_, v_a_14287_, v_a_14288_);
+lean_dec(v_a_14288_);
+lean_dec_ref(v_a_14287_);
+lean_dec(v_a_14286_);
+lean_dec_ref(v_a_14285_);
 return v_res_14290_;
 }
 }
@@ -36378,6 +37202,10 @@ _start:
 {
 lean_object* v_res_14337_; 
 v_res_14337_ = l_Lean_Parser_Term_matchAltsWhereDecls_parenthesizer(v_a_14332_, v_a_14333_, v_a_14334_, v_a_14335_);
+lean_dec(v_a_14335_);
+lean_dec_ref(v_a_14334_);
+lean_dec(v_a_14333_);
+lean_dec_ref(v_a_14332_);
 return v_res_14337_;
 }
 }
@@ -36630,6 +37458,10 @@ _start:
 {
 lean_object* v_res_14472_; 
 v_res_14472_ = l_Lean_Parser_Term_noindex_formatter(v_a_14467_, v_a_14468_, v_a_14469_, v_a_14470_);
+lean_dec(v_a_14470_);
+lean_dec_ref(v_a_14469_);
+lean_dec(v_a_14468_);
+lean_dec_ref(v_a_14467_);
 return v_res_14472_;
 }
 }
@@ -36694,6 +37526,10 @@ _start:
 {
 lean_object* v_res_14516_; 
 v_res_14516_ = l_Lean_Parser_Term_noindex_parenthesizer(v_a_14511_, v_a_14512_, v_a_14513_, v_a_14514_);
+lean_dec(v_a_14514_);
+lean_dec_ref(v_a_14513_);
+lean_dec(v_a_14512_);
+lean_dec_ref(v_a_14511_);
 return v_res_14516_;
 }
 }
@@ -36872,6 +37708,10 @@ _start:
 {
 lean_object* v_res_14634_; 
 v_res_14634_ = l_Lean_Parser_Term_unsafe_formatter(v_a_14629_, v_a_14630_, v_a_14631_, v_a_14632_);
+lean_dec(v_a_14632_);
+lean_dec_ref(v_a_14631_);
+lean_dec(v_a_14630_);
+lean_dec_ref(v_a_14629_);
 return v_res_14634_;
 }
 }
@@ -36924,6 +37764,10 @@ _start:
 {
 lean_object* v_res_14678_; 
 v_res_14678_ = l_Lean_Parser_Term_unsafe_parenthesizer(v_a_14673_, v_a_14674_, v_a_14675_, v_a_14676_);
+lean_dec(v_a_14676_);
+lean_dec_ref(v_a_14675_);
+lean_dec(v_a_14674_);
+lean_dec_ref(v_a_14673_);
 return v_res_14678_;
 }
 }
@@ -37202,6 +38046,10 @@ _start:
 {
 lean_object* v_res_14820_; 
 v_res_14820_ = l_Lean_Parser_Term_binrel_formatter(v_a_14815_, v_a_14816_, v_a_14817_, v_a_14818_);
+lean_dec(v_a_14818_);
+lean_dec_ref(v_a_14817_);
+lean_dec(v_a_14816_);
+lean_dec_ref(v_a_14815_);
 return v_res_14820_;
 }
 }
@@ -37314,6 +38162,10 @@ _start:
 {
 lean_object* v_res_14876_; 
 v_res_14876_ = l_Lean_Parser_Term_binrel_parenthesizer(v_a_14871_, v_a_14872_, v_a_14873_, v_a_14874_);
+lean_dec(v_a_14874_);
+lean_dec_ref(v_a_14873_);
+lean_dec(v_a_14872_);
+lean_dec_ref(v_a_14871_);
 return v_res_14876_;
 }
 }
@@ -37504,6 +38356,10 @@ _start:
 {
 lean_object* v_res_14994_; 
 v_res_14994_ = l_Lean_Parser_Term_binrel__no__prop_formatter(v_a_14989_, v_a_14990_, v_a_14991_, v_a_14992_);
+lean_dec(v_a_14992_);
+lean_dec_ref(v_a_14991_);
+lean_dec(v_a_14990_);
+lean_dec_ref(v_a_14989_);
 return v_res_14994_;
 }
 }
@@ -37568,6 +38424,10 @@ _start:
 {
 lean_object* v_res_15038_; 
 v_res_15038_ = l_Lean_Parser_Term_binrel__no__prop_parenthesizer(v_a_15033_, v_a_15034_, v_a_15035_, v_a_15036_);
+lean_dec(v_a_15036_);
+lean_dec_ref(v_a_15035_);
+lean_dec(v_a_15034_);
+lean_dec_ref(v_a_15033_);
 return v_res_15038_;
 }
 }
@@ -37758,6 +38618,10 @@ _start:
 {
 lean_object* v_res_15156_; 
 v_res_15156_ = l_Lean_Parser_Term_binop_formatter(v_a_15151_, v_a_15152_, v_a_15153_, v_a_15154_);
+lean_dec(v_a_15154_);
+lean_dec_ref(v_a_15153_);
+lean_dec(v_a_15152_);
+lean_dec_ref(v_a_15151_);
 return v_res_15156_;
 }
 }
@@ -37822,6 +38686,10 @@ _start:
 {
 lean_object* v_res_15200_; 
 v_res_15200_ = l_Lean_Parser_Term_binop_parenthesizer(v_a_15195_, v_a_15196_, v_a_15197_, v_a_15198_);
+lean_dec(v_a_15198_);
+lean_dec_ref(v_a_15197_);
+lean_dec(v_a_15196_);
+lean_dec_ref(v_a_15195_);
 return v_res_15200_;
 }
 }
@@ -38012,6 +38880,10 @@ _start:
 {
 lean_object* v_res_15318_; 
 v_res_15318_ = l_Lean_Parser_Term_binop__lazy_formatter(v_a_15313_, v_a_15314_, v_a_15315_, v_a_15316_);
+lean_dec(v_a_15316_);
+lean_dec_ref(v_a_15315_);
+lean_dec(v_a_15314_);
+lean_dec_ref(v_a_15313_);
 return v_res_15318_;
 }
 }
@@ -38076,6 +38948,10 @@ _start:
 {
 lean_object* v_res_15362_; 
 v_res_15362_ = l_Lean_Parser_Term_binop__lazy_parenthesizer(v_a_15357_, v_a_15358_, v_a_15359_, v_a_15360_);
+lean_dec(v_a_15360_);
+lean_dec_ref(v_a_15359_);
+lean_dec(v_a_15358_);
+lean_dec_ref(v_a_15357_);
 return v_res_15362_;
 }
 }
@@ -38266,6 +39142,10 @@ _start:
 {
 lean_object* v_res_15480_; 
 v_res_15480_ = l_Lean_Parser_Term_leftact_formatter(v_a_15475_, v_a_15476_, v_a_15477_, v_a_15478_);
+lean_dec(v_a_15478_);
+lean_dec_ref(v_a_15477_);
+lean_dec(v_a_15476_);
+lean_dec_ref(v_a_15475_);
 return v_res_15480_;
 }
 }
@@ -38330,6 +39210,10 @@ _start:
 {
 lean_object* v_res_15524_; 
 v_res_15524_ = l_Lean_Parser_Term_leftact_parenthesizer(v_a_15519_, v_a_15520_, v_a_15521_, v_a_15522_);
+lean_dec(v_a_15522_);
+lean_dec_ref(v_a_15521_);
+lean_dec(v_a_15520_);
+lean_dec_ref(v_a_15519_);
 return v_res_15524_;
 }
 }
@@ -38520,6 +39404,10 @@ _start:
 {
 lean_object* v_res_15642_; 
 v_res_15642_ = l_Lean_Parser_Term_rightact_formatter(v_a_15637_, v_a_15638_, v_a_15639_, v_a_15640_);
+lean_dec(v_a_15640_);
+lean_dec_ref(v_a_15639_);
+lean_dec(v_a_15638_);
+lean_dec_ref(v_a_15637_);
 return v_res_15642_;
 }
 }
@@ -38584,6 +39472,10 @@ _start:
 {
 lean_object* v_res_15686_; 
 v_res_15686_ = l_Lean_Parser_Term_rightact_parenthesizer(v_a_15681_, v_a_15682_, v_a_15683_, v_a_15684_);
+lean_dec(v_a_15684_);
+lean_dec_ref(v_a_15683_);
+lean_dec(v_a_15682_);
+lean_dec_ref(v_a_15681_);
 return v_res_15686_;
 }
 }
@@ -38796,6 +39688,10 @@ _start:
 {
 lean_object* v_res_15810_; 
 v_res_15810_ = l_Lean_Parser_Term_unop_formatter(v_a_15805_, v_a_15806_, v_a_15807_, v_a_15808_);
+lean_dec(v_a_15808_);
+lean_dec_ref(v_a_15807_);
+lean_dec(v_a_15806_);
+lean_dec_ref(v_a_15805_);
 return v_res_15810_;
 }
 }
@@ -38872,6 +39768,10 @@ _start:
 {
 lean_object* v_res_15857_; 
 v_res_15857_ = l_Lean_Parser_Term_unop_parenthesizer(v_a_15852_, v_a_15853_, v_a_15854_, v_a_15855_);
+lean_dec(v_a_15855_);
+lean_dec_ref(v_a_15854_);
+lean_dec(v_a_15853_);
+lean_dec_ref(v_a_15852_);
 return v_res_15857_;
 }
 }
@@ -39066,6 +39966,10 @@ _start:
 {
 lean_object* v_res_15974_; 
 v_res_15974_ = l_Lean_Parser_Term_forInMacro_formatter(v_a_15969_, v_a_15970_, v_a_15971_, v_a_15972_);
+lean_dec(v_a_15972_);
+lean_dec_ref(v_a_15971_);
+lean_dec(v_a_15970_);
+lean_dec_ref(v_a_15969_);
 return v_res_15974_;
 }
 }
@@ -39142,6 +40046,10 @@ _start:
 {
 lean_object* v_res_16021_; 
 v_res_16021_ = l_Lean_Parser_Term_forInMacro_parenthesizer(v_a_16016_, v_a_16017_, v_a_16018_, v_a_16019_);
+lean_dec(v_a_16019_);
+lean_dec_ref(v_a_16018_);
+lean_dec(v_a_16017_);
+lean_dec_ref(v_a_16016_);
 return v_res_16021_;
 }
 }
@@ -39314,6 +40222,10 @@ _start:
 {
 lean_object* v_res_16132_; 
 v_res_16132_ = l_Lean_Parser_Term_forInMacro_x27_formatter(v_a_16127_, v_a_16128_, v_a_16129_, v_a_16130_);
+lean_dec(v_a_16130_);
+lean_dec_ref(v_a_16129_);
+lean_dec(v_a_16128_);
+lean_dec_ref(v_a_16127_);
 return v_res_16132_;
 }
 }
@@ -39378,6 +40290,10 @@ _start:
 {
 lean_object* v_res_16176_; 
 v_res_16176_ = l_Lean_Parser_Term_forInMacro_x27_parenthesizer(v_a_16171_, v_a_16172_, v_a_16173_, v_a_16174_);
+lean_dec(v_a_16174_);
+lean_dec_ref(v_a_16173_);
+lean_dec(v_a_16172_);
+lean_dec_ref(v_a_16171_);
 return v_res_16176_;
 }
 }
@@ -39532,6 +40448,10 @@ _start:
 {
 lean_object* v_res_16288_; 
 v_res_16288_ = l_Lean_Parser_Term_declName_formatter(v_a_16283_, v_a_16284_, v_a_16285_, v_a_16286_);
+lean_dec(v_a_16286_);
+lean_dec_ref(v_a_16285_);
+lean_dec(v_a_16284_);
+lean_dec_ref(v_a_16283_);
 return v_res_16288_;
 }
 }
@@ -39570,6 +40490,10 @@ _start:
 {
 lean_object* v_res_16329_; 
 v_res_16329_ = l_Lean_Parser_Term_declName_parenthesizer(v_a_16324_, v_a_16325_, v_a_16326_, v_a_16327_);
+lean_dec(v_a_16327_);
+lean_dec_ref(v_a_16326_);
+lean_dec(v_a_16325_);
+lean_dec_ref(v_a_16324_);
 return v_res_16329_;
 }
 }
@@ -39742,6 +40666,10 @@ _start:
 {
 lean_object* v_res_16416_; 
 v_res_16416_ = l_Lean_Parser_Term_privateDecl_formatter(v_a_16411_, v_a_16412_, v_a_16413_, v_a_16414_);
+lean_dec(v_a_16414_);
+lean_dec_ref(v_a_16413_);
+lean_dec(v_a_16412_);
+lean_dec_ref(v_a_16411_);
 return v_res_16416_;
 }
 }
@@ -39806,6 +40734,10 @@ _start:
 {
 lean_object* v_res_16460_; 
 v_res_16460_ = l_Lean_Parser_Term_privateDecl_parenthesizer(v_a_16455_, v_a_16456_, v_a_16457_, v_a_16458_);
+lean_dec(v_a_16458_);
+lean_dec_ref(v_a_16457_);
+lean_dec(v_a_16456_);
+lean_dec_ref(v_a_16455_);
 return v_res_16460_;
 }
 }
@@ -40058,6 +40990,10 @@ _start:
 {
 lean_object* v_res_16599_; 
 v_res_16599_ = l_Lean_Parser_Term_withDeclName_formatter(v_a_16594_, v_a_16595_, v_a_16596_, v_a_16597_);
+lean_dec(v_a_16597_);
+lean_dec_ref(v_a_16596_);
+lean_dec(v_a_16595_);
+lean_dec_ref(v_a_16594_);
 return v_res_16599_;
 }
 }
@@ -40146,6 +41082,10 @@ _start:
 {
 lean_object* v_res_16653_; 
 v_res_16653_ = l_Lean_Parser_Term_withDeclName_parenthesizer(v_a_16648_, v_a_16649_, v_a_16650_, v_a_16651_);
+lean_dec(v_a_16651_);
+lean_dec_ref(v_a_16650_);
+lean_dec(v_a_16649_);
+lean_dec_ref(v_a_16648_);
 return v_res_16653_;
 }
 }
@@ -40318,6 +41258,10 @@ _start:
 {
 lean_object* v_res_16764_; 
 v_res_16764_ = l_Lean_Parser_Term_typeOf_formatter(v_a_16759_, v_a_16760_, v_a_16761_, v_a_16762_);
+lean_dec(v_a_16762_);
+lean_dec_ref(v_a_16761_);
+lean_dec(v_a_16760_);
+lean_dec_ref(v_a_16759_);
 return v_res_16764_;
 }
 }
@@ -40382,6 +41326,10 @@ _start:
 {
 lean_object* v_res_16808_; 
 v_res_16808_ = l_Lean_Parser_Term_typeOf_parenthesizer(v_a_16803_, v_a_16804_, v_a_16805_, v_a_16806_);
+lean_dec(v_a_16806_);
+lean_dec_ref(v_a_16805_);
+lean_dec(v_a_16804_);
+lean_dec_ref(v_a_16803_);
 return v_res_16808_;
 }
 }
@@ -40586,6 +41534,10 @@ _start:
 {
 lean_object* v_res_16931_; 
 v_res_16931_ = l_Lean_Parser_Term_ensureTypeOf_formatter(v_a_16926_, v_a_16927_, v_a_16928_, v_a_16929_);
+lean_dec(v_a_16929_);
+lean_dec_ref(v_a_16928_);
+lean_dec(v_a_16927_);
+lean_dec_ref(v_a_16926_);
 return v_res_16931_;
 }
 }
@@ -40662,6 +41614,10 @@ _start:
 {
 lean_object* v_res_16981_; 
 v_res_16981_ = l_Lean_Parser_Term_ensureTypeOf_parenthesizer(v_a_16976_, v_a_16977_, v_a_16978_, v_a_16979_);
+lean_dec(v_a_16979_);
+lean_dec_ref(v_a_16978_);
+lean_dec(v_a_16977_);
+lean_dec_ref(v_a_16976_);
 return v_res_16981_;
 }
 }
@@ -40856,6 +41812,10 @@ _start:
 {
 lean_object* v_res_17098_; 
 v_res_17098_ = l_Lean_Parser_Term_ensureExpectedType_formatter(v_a_17093_, v_a_17094_, v_a_17095_, v_a_17096_);
+lean_dec(v_a_17096_);
+lean_dec_ref(v_a_17095_);
+lean_dec(v_a_17094_);
+lean_dec_ref(v_a_17093_);
 return v_res_17098_;
 }
 }
@@ -40932,6 +41892,10 @@ _start:
 {
 lean_object* v_res_17145_; 
 v_res_17145_ = l_Lean_Parser_Term_ensureExpectedType_parenthesizer(v_a_17140_, v_a_17141_, v_a_17142_, v_a_17143_);
+lean_dec(v_a_17143_);
+lean_dec_ref(v_a_17142_);
+lean_dec(v_a_17141_);
+lean_dec_ref(v_a_17140_);
 return v_res_17145_;
 }
 }
@@ -41104,6 +42068,10 @@ _start:
 {
 lean_object* v_res_17256_; 
 v_res_17256_ = l_Lean_Parser_Term_noImplicitLambda_formatter(v_a_17251_, v_a_17252_, v_a_17253_, v_a_17254_);
+lean_dec(v_a_17254_);
+lean_dec_ref(v_a_17253_);
+lean_dec(v_a_17252_);
+lean_dec_ref(v_a_17251_);
 return v_res_17256_;
 }
 }
@@ -41168,6 +42136,10 @@ _start:
 {
 lean_object* v_res_17300_; 
 v_res_17300_ = l_Lean_Parser_Term_noImplicitLambda_parenthesizer(v_a_17295_, v_a_17296_, v_a_17297_, v_a_17298_);
+lean_dec(v_a_17298_);
+lean_dec_ref(v_a_17297_);
+lean_dec(v_a_17296_);
+lean_dec_ref(v_a_17295_);
 return v_res_17300_;
 }
 }
@@ -41340,6 +42312,10 @@ _start:
 {
 lean_object* v_res_17387_; 
 v_res_17387_ = l_Lean_Parser_Term_valueOf_formatter(v_a_17382_, v_a_17383_, v_a_17384_, v_a_17385_);
+lean_dec(v_a_17385_);
+lean_dec_ref(v_a_17384_);
+lean_dec(v_a_17383_);
+lean_dec_ref(v_a_17382_);
 return v_res_17387_;
 }
 }
@@ -41404,6 +42380,10 @@ _start:
 {
 lean_object* v_res_17431_; 
 v_res_17431_ = l_Lean_Parser_Term_valueOf_parenthesizer(v_a_17426_, v_a_17427_, v_a_17428_, v_a_17429_);
+lean_dec(v_a_17429_);
+lean_dec_ref(v_a_17428_);
+lean_dec(v_a_17427_);
+lean_dec_ref(v_a_17426_);
 return v_res_17431_;
 }
 }
@@ -41650,6 +42630,10 @@ _start:
 {
 lean_object* v_res_17564_; 
 v_res_17564_ = l_Lean_Parser_Term_clear_formatter(v_a_17559_, v_a_17560_, v_a_17561_, v_a_17562_);
+lean_dec(v_a_17562_);
+lean_dec_ref(v_a_17561_);
+lean_dec(v_a_17560_);
+lean_dec_ref(v_a_17559_);
 return v_res_17564_;
 }
 }
@@ -41738,6 +42722,10 @@ _start:
 {
 lean_object* v_res_17617_; 
 v_res_17617_ = l_Lean_Parser_Term_clear_parenthesizer(v_a_17612_, v_a_17613_, v_a_17614_, v_a_17615_);
+lean_dec(v_a_17615_);
+lean_dec_ref(v_a_17614_);
+lean_dec(v_a_17613_);
+lean_dec_ref(v_a_17612_);
 return v_res_17617_;
 }
 }
@@ -41984,6 +42972,10 @@ _start:
 {
 lean_object* v_res_17758_; 
 v_res_17758_ = l_Lean_Parser_Term_letMVar_formatter(v_a_17753_, v_a_17754_, v_a_17755_, v_a_17756_);
+lean_dec(v_a_17756_);
+lean_dec_ref(v_a_17755_);
+lean_dec(v_a_17754_);
+lean_dec_ref(v_a_17753_);
 return v_res_17758_;
 }
 }
@@ -42072,6 +43064,10 @@ _start:
 {
 lean_object* v_res_17817_; 
 v_res_17817_ = l_Lean_Parser_Term_letMVar_parenthesizer(v_a_17812_, v_a_17813_, v_a_17814_, v_a_17815_);
+lean_dec(v_a_17815_);
+lean_dec_ref(v_a_17814_);
+lean_dec(v_a_17813_);
+lean_dec_ref(v_a_17812_);
 return v_res_17817_;
 }
 }
@@ -42288,6 +43284,10 @@ _start:
 {
 lean_object* v_res_17940_; 
 v_res_17940_ = l_Lean_Parser_Term_waitIfTypeMVar_formatter(v_a_17935_, v_a_17936_, v_a_17937_, v_a_17938_);
+lean_dec(v_a_17938_);
+lean_dec_ref(v_a_17937_);
+lean_dec(v_a_17936_);
+lean_dec_ref(v_a_17935_);
 return v_res_17940_;
 }
 }
@@ -42376,6 +43376,10 @@ _start:
 {
 lean_object* v_res_17990_; 
 v_res_17990_ = l_Lean_Parser_Term_waitIfTypeMVar_parenthesizer(v_a_17985_, v_a_17986_, v_a_17987_, v_a_17988_);
+lean_dec(v_a_17988_);
+lean_dec_ref(v_a_17987_);
+lean_dec(v_a_17986_);
+lean_dec_ref(v_a_17985_);
 return v_res_17990_;
 }
 }
@@ -42548,6 +43552,10 @@ _start:
 {
 lean_object* v_res_18101_; 
 v_res_18101_ = l_Lean_Parser_Term_waitIfTypeContainsMVar_formatter(v_a_18096_, v_a_18097_, v_a_18098_, v_a_18099_);
+lean_dec(v_a_18099_);
+lean_dec_ref(v_a_18098_);
+lean_dec(v_a_18097_);
+lean_dec_ref(v_a_18096_);
 return v_res_18101_;
 }
 }
@@ -42612,6 +43620,10 @@ _start:
 {
 lean_object* v_res_18145_; 
 v_res_18145_ = l_Lean_Parser_Term_waitIfTypeContainsMVar_parenthesizer(v_a_18140_, v_a_18141_, v_a_18142_, v_a_18143_);
+lean_dec(v_a_18143_);
+lean_dec_ref(v_a_18142_);
+lean_dec(v_a_18141_);
+lean_dec_ref(v_a_18140_);
 return v_res_18145_;
 }
 }
@@ -42784,6 +43796,10 @@ _start:
 {
 lean_object* v_res_18256_; 
 v_res_18256_ = l_Lean_Parser_Term_waitIfContainsMVar_formatter(v_a_18251_, v_a_18252_, v_a_18253_, v_a_18254_);
+lean_dec(v_a_18254_);
+lean_dec_ref(v_a_18253_);
+lean_dec(v_a_18252_);
+lean_dec_ref(v_a_18251_);
 return v_res_18256_;
 }
 }
@@ -42848,6 +43864,10 @@ _start:
 {
 lean_object* v_res_18300_; 
 v_res_18300_ = l_Lean_Parser_Term_waitIfContainsMVar_parenthesizer(v_a_18295_, v_a_18296_, v_a_18297_, v_a_18298_);
+lean_dec(v_a_18298_);
+lean_dec_ref(v_a_18297_);
+lean_dec(v_a_18296_);
+lean_dec_ref(v_a_18295_);
 return v_res_18300_;
 }
 }
@@ -43012,6 +44032,10 @@ _start:
 {
 lean_object* v_res_18419_; 
 v_res_18419_ = l_Lean_Parser_Term_defaultOrOfNonempty_formatter(v_a_18414_, v_a_18415_, v_a_18416_, v_a_18417_);
+lean_dec(v_a_18417_);
+lean_dec_ref(v_a_18416_);
+lean_dec(v_a_18415_);
+lean_dec_ref(v_a_18414_);
 return v_res_18419_;
 }
 }
@@ -43050,6 +44074,10 @@ _start:
 {
 lean_object* v_res_18467_; 
 v_res_18467_ = l_Lean_Parser_Term_defaultOrOfNonempty_parenthesizer(v_a_18462_, v_a_18463_, v_a_18464_, v_a_18465_);
+lean_dec(v_a_18465_);
+lean_dec_ref(v_a_18464_);
+lean_dec(v_a_18463_);
+lean_dec_ref(v_a_18462_);
 return v_res_18467_;
 }
 }
@@ -43214,6 +44242,10 @@ _start:
 {
 lean_object* v_res_18585_; 
 v_res_18585_ = l_Lean_Parser_Term_noErrorIfUnused_formatter(v_a_18580_, v_a_18581_, v_a_18582_, v_a_18583_);
+lean_dec(v_a_18583_);
+lean_dec_ref(v_a_18582_);
+lean_dec(v_a_18581_);
+lean_dec_ref(v_a_18580_);
 return v_res_18585_;
 }
 }
@@ -43252,6 +44284,10 @@ _start:
 {
 lean_object* v_res_18629_; 
 v_res_18629_ = l_Lean_Parser_Term_noErrorIfUnused_parenthesizer(v_a_18624_, v_a_18625_, v_a_18626_, v_a_18627_);
+lean_dec(v_a_18627_);
+lean_dec_ref(v_a_18626_);
+lean_dec(v_a_18625_);
+lean_dec_ref(v_a_18624_);
 return v_res_18629_;
 }
 }
@@ -43679,6 +44715,10 @@ _start:
 {
 lean_object* v_res_18820_; 
 v_res_18820_ = l_Lean_Parser_Term_namedArgument_formatter(v_a_18815_, v_a_18816_, v_a_18817_, v_a_18818_);
+lean_dec(v_a_18818_);
+lean_dec_ref(v_a_18817_);
+lean_dec(v_a_18816_);
+lean_dec_ref(v_a_18815_);
 return v_res_18820_;
 }
 }
@@ -43717,6 +44757,10 @@ _start:
 {
 lean_object* v_res_18870_; 
 v_res_18870_ = l_Lean_Parser_Term_ellipsis_formatter(v_a_18865_, v_a_18866_, v_a_18867_, v_a_18868_);
+lean_dec(v_a_18868_);
+lean_dec_ref(v_a_18867_);
+lean_dec(v_a_18866_);
+lean_dec_ref(v_a_18865_);
 return v_res_18870_;
 }
 }
@@ -43801,6 +44845,10 @@ _start:
 {
 lean_object* v_res_18909_; 
 v_res_18909_ = l_Lean_Parser_Term_argument_formatter(v_a_18904_, v_a_18905_, v_a_18906_, v_a_18907_);
+lean_dec(v_a_18907_);
+lean_dec_ref(v_a_18906_);
+lean_dec(v_a_18905_);
+lean_dec_ref(v_a_18904_);
 return v_res_18909_;
 }
 }
@@ -43829,6 +44877,10 @@ _start:
 {
 lean_object* v_res_18925_; 
 v_res_18925_ = l_Lean_Parser_Term_app_formatter(v_a_18920_, v_a_18921_, v_a_18922_, v_a_18923_);
+lean_dec(v_a_18923_);
+lean_dec_ref(v_a_18922_);
+lean_dec(v_a_18921_);
+lean_dec_ref(v_a_18920_);
 return v_res_18925_;
 }
 }
@@ -43917,6 +44969,10 @@ _start:
 {
 lean_object* v_res_18972_; 
 v_res_18972_ = l_Lean_Parser_Term_namedArgument_parenthesizer(v_a_18967_, v_a_18968_, v_a_18969_, v_a_18970_);
+lean_dec(v_a_18970_);
+lean_dec_ref(v_a_18969_);
+lean_dec(v_a_18968_);
+lean_dec_ref(v_a_18967_);
 return v_res_18972_;
 }
 }
@@ -44003,6 +45059,10 @@ _start:
 {
 lean_object* v_res_19022_; 
 v_res_19022_ = l_Lean_Parser_Term_ellipsis_parenthesizer(v_a_19017_, v_a_19018_, v_a_19019_, v_a_19020_);
+lean_dec(v_a_19020_);
+lean_dec_ref(v_a_19019_);
+lean_dec(v_a_19018_);
+lean_dec_ref(v_a_19017_);
 return v_res_19022_;
 }
 }
@@ -44087,6 +45147,10 @@ _start:
 {
 lean_object* v_res_19061_; 
 v_res_19061_ = l_Lean_Parser_Term_argument_parenthesizer(v_a_19056_, v_a_19057_, v_a_19058_, v_a_19059_);
+lean_dec(v_a_19059_);
+lean_dec_ref(v_a_19058_);
+lean_dec(v_a_19057_);
+lean_dec_ref(v_a_19056_);
 return v_res_19061_;
 }
 }
@@ -44117,6 +45181,10 @@ _start:
 {
 lean_object* v_res_19079_; 
 v_res_19079_ = l_Lean_Parser_Term_app_parenthesizer(v_a_19074_, v_a_19075_, v_a_19076_, v_a_19077_);
+lean_dec(v_a_19077_);
+lean_dec_ref(v_a_19076_);
+lean_dec(v_a_19075_);
+lean_dec_ref(v_a_19074_);
 return v_res_19079_;
 }
 }
@@ -44319,6 +45387,10 @@ _start:
 {
 lean_object* v_res_19190_; 
 v_res_19190_ = l_Lean_Parser_Term_proj_formatter(v_a_19185_, v_a_19186_, v_a_19187_, v_a_19188_);
+lean_dec(v_a_19188_);
+lean_dec_ref(v_a_19187_);
+lean_dec(v_a_19186_);
+lean_dec_ref(v_a_19185_);
 return v_res_19190_;
 }
 }
@@ -44395,6 +45467,10 @@ _start:
 {
 lean_object* v_res_19233_; 
 v_res_19233_ = l_Lean_Parser_Term_proj_parenthesizer(v_a_19228_, v_a_19229_, v_a_19230_, v_a_19231_);
+lean_dec(v_a_19231_);
+lean_dec_ref(v_a_19230_);
+lean_dec(v_a_19229_);
+lean_dec_ref(v_a_19228_);
 return v_res_19233_;
 }
 }
@@ -44491,6 +45567,10 @@ _start:
 {
 lean_object* v_res_19312_; 
 v_res_19312_ = l_Lean_Parser_Term_completion_formatter(v_a_19307_, v_a_19308_, v_a_19309_, v_a_19310_);
+lean_dec(v_a_19310_);
+lean_dec_ref(v_a_19309_);
+lean_dec(v_a_19308_);
+lean_dec_ref(v_a_19307_);
 return v_res_19312_;
 }
 }
@@ -44531,6 +45611,10 @@ _start:
 {
 lean_object* v_res_19342_; 
 v_res_19342_ = l_Lean_Parser_Term_completion_parenthesizer(v_a_19337_, v_a_19338_, v_a_19339_, v_a_19340_);
+lean_dec(v_a_19340_);
+lean_dec_ref(v_a_19339_);
+lean_dec(v_a_19338_);
+lean_dec_ref(v_a_19337_);
 return v_res_19342_;
 }
 }
@@ -44677,6 +45761,10 @@ _start:
 {
 lean_object* v_res_19439_; 
 v_res_19439_ = l_Lean_Parser_Term_arrow_formatter(v_a_19434_, v_a_19435_, v_a_19436_, v_a_19437_);
+lean_dec(v_a_19437_);
+lean_dec_ref(v_a_19436_);
+lean_dec(v_a_19435_);
+lean_dec_ref(v_a_19434_);
 return v_res_19439_;
 }
 }
@@ -44717,6 +45805,10 @@ _start:
 {
 lean_object* v_res_19479_; 
 v_res_19479_ = l_Lean_Parser_Term_arrow_parenthesizer(v_a_19474_, v_a_19475_, v_a_19476_, v_a_19477_);
+lean_dec(v_a_19477_);
+lean_dec_ref(v_a_19476_);
+lean_dec(v_a_19475_);
+lean_dec_ref(v_a_19474_);
 return v_res_19479_;
 }
 }
@@ -44960,6 +46052,10 @@ _start:
 {
 lean_object* v_res_19631_; 
 v_res_19631_ = l_Lean_Parser_Term_explicitUniv_formatter(v_a_19626_, v_a_19627_, v_a_19628_, v_a_19629_);
+lean_dec(v_a_19629_);
+lean_dec_ref(v_a_19628_);
+lean_dec(v_a_19627_);
+lean_dec_ref(v_a_19626_);
 return v_res_19631_;
 }
 }
@@ -45024,6 +46120,10 @@ _start:
 {
 lean_object* v_res_19685_; 
 v_res_19685_ = l_Lean_Parser_Term_explicitUniv_parenthesizer(v_a_19680_, v_a_19681_, v_a_19682_, v_a_19683_);
+lean_dec(v_a_19683_);
+lean_dec_ref(v_a_19682_);
+lean_dec(v_a_19681_);
+lean_dec_ref(v_a_19680_);
 return v_res_19685_;
 }
 }
@@ -45295,6 +46395,10 @@ _start:
 {
 lean_object* v_res_19812_; 
 v_res_19812_ = l_Lean_Parser_Term_namedPattern_formatter(v_a_19807_, v_a_19808_, v_a_19809_, v_a_19810_);
+lean_dec(v_a_19810_);
+lean_dec_ref(v_a_19809_);
+lean_dec(v_a_19808_);
+lean_dec_ref(v_a_19807_);
 return v_res_19812_;
 }
 }
@@ -45405,6 +46509,10 @@ _start:
 {
 lean_object* v_res_19861_; 
 v_res_19861_ = l_Lean_Parser_Term_namedPattern_parenthesizer(v_a_19856_, v_a_19857_, v_a_19858_, v_a_19859_);
+lean_dec(v_a_19859_);
+lean_dec_ref(v_a_19858_);
+lean_dec(v_a_19857_);
+lean_dec_ref(v_a_19856_);
 return v_res_19861_;
 }
 }
@@ -45613,6 +46721,10 @@ _start:
 {
 lean_object* v_res_19974_; 
 v_res_19974_ = l_Lean_Parser_Term_pipeProj_formatter(v_a_19969_, v_a_19970_, v_a_19971_, v_a_19972_);
+lean_dec(v_a_19972_);
+lean_dec_ref(v_a_19971_);
+lean_dec(v_a_19970_);
+lean_dec_ref(v_a_19969_);
 return v_res_19974_;
 }
 }
@@ -45699,6 +46811,10 @@ _start:
 {
 lean_object* v_res_20017_; 
 v_res_20017_ = l_Lean_Parser_Term_pipeProj_parenthesizer(v_a_20012_, v_a_20013_, v_a_20014_, v_a_20015_);
+lean_dec(v_a_20015_);
+lean_dec_ref(v_a_20014_);
+lean_dec(v_a_20013_);
+lean_dec_ref(v_a_20012_);
 return v_res_20017_;
 }
 }
@@ -45795,6 +46911,10 @@ _start:
 {
 lean_object* v_res_20096_; 
 v_res_20096_ = l_Lean_Parser_Term_pipeCompletion_formatter(v_a_20091_, v_a_20092_, v_a_20093_, v_a_20094_);
+lean_dec(v_a_20094_);
+lean_dec_ref(v_a_20093_);
+lean_dec(v_a_20092_);
+lean_dec_ref(v_a_20091_);
 return v_res_20096_;
 }
 }
@@ -45835,6 +46955,10 @@ _start:
 {
 lean_object* v_res_20126_; 
 v_res_20126_ = l_Lean_Parser_Term_pipeCompletion_parenthesizer(v_a_20121_, v_a_20122_, v_a_20123_, v_a_20124_);
+lean_dec(v_a_20124_);
+lean_dec_ref(v_a_20123_);
+lean_dec(v_a_20122_);
+lean_dec_ref(v_a_20121_);
 return v_res_20126_;
 }
 }
@@ -45989,6 +47113,10 @@ _start:
 {
 lean_object* v_res_20238_; 
 v_res_20238_ = l_Lean_Parser_Term_subst_formatter(v_a_20233_, v_a_20234_, v_a_20235_, v_a_20236_);
+lean_dec(v_a_20236_);
+lean_dec_ref(v_a_20235_);
+lean_dec(v_a_20234_);
+lean_dec_ref(v_a_20233_);
 return v_res_20238_;
 }
 }
@@ -46029,6 +47157,10 @@ _start:
 {
 lean_object* v_res_20281_; 
 v_res_20281_ = l_Lean_Parser_Term_subst_parenthesizer(v_a_20276_, v_a_20277_, v_a_20278_, v_a_20279_);
+lean_dec(v_a_20279_);
+lean_dec_ref(v_a_20278_);
+lean_dec(v_a_20277_);
+lean_dec_ref(v_a_20276_);
 return v_res_20281_;
 }
 }
@@ -46231,6 +47363,10 @@ _start:
 {
 lean_object* v_res_20405_; 
 v_res_20405_ = l_Lean_Parser_Term_panic_formatter(v_a_20400_, v_a_20401_, v_a_20402_, v_a_20403_);
+lean_dec(v_a_20403_);
+lean_dec_ref(v_a_20402_);
+lean_dec(v_a_20401_);
+lean_dec_ref(v_a_20400_);
 return v_res_20405_;
 }
 }
@@ -46283,6 +47419,10 @@ _start:
 {
 lean_object* v_res_20449_; 
 v_res_20449_ = l_Lean_Parser_Term_panic_parenthesizer(v_a_20444_, v_a_20445_, v_a_20446_, v_a_20447_);
+lean_dec(v_a_20447_);
+lean_dec_ref(v_a_20446_);
+lean_dec(v_a_20445_);
+lean_dec_ref(v_a_20444_);
 return v_res_20449_;
 }
 }
@@ -46451,6 +47591,10 @@ _start:
 {
 lean_object* v_res_20561_; 
 v_res_20561_ = l_Lean_Parser_Term_unreachable_formatter(v_a_20556_, v_a_20557_, v_a_20558_, v_a_20559_);
+lean_dec(v_a_20559_);
+lean_dec_ref(v_a_20558_);
+lean_dec(v_a_20557_);
+lean_dec_ref(v_a_20556_);
 return v_res_20561_;
 }
 }
@@ -46503,6 +47647,10 @@ _start:
 {
 lean_object* v_res_20602_; 
 v_res_20602_ = l_Lean_Parser_Term_unreachable_parenthesizer(v_a_20597_, v_a_20598_, v_a_20599_, v_a_20600_);
+lean_dec(v_a_20600_);
+lean_dec_ref(v_a_20599_);
+lean_dec(v_a_20598_);
+lean_dec_ref(v_a_20597_);
 return v_res_20602_;
 }
 }
@@ -46719,6 +47867,10 @@ _start:
 {
 lean_object* v_res_20740_; 
 v_res_20740_ = l_Lean_Parser_Term_dbgTrace_formatter(v_a_20735_, v_a_20736_, v_a_20737_, v_a_20738_);
+lean_dec(v_a_20738_);
+lean_dec_ref(v_a_20737_);
+lean_dec(v_a_20736_);
+lean_dec_ref(v_a_20735_);
 return v_res_20740_;
 }
 }
@@ -46771,6 +47923,10 @@ _start:
 {
 lean_object* v_res_20794_; 
 v_res_20794_ = l_Lean_Parser_Term_dbgTrace_parenthesizer(v_a_20789_, v_a_20790_, v_a_20791_, v_a_20792_);
+lean_dec(v_a_20792_);
+lean_dec_ref(v_a_20791_);
+lean_dec(v_a_20790_);
+lean_dec_ref(v_a_20789_);
 return v_res_20794_;
 }
 }
@@ -46994,6 +48150,10 @@ _start:
 {
 lean_object* v_res_20894_; 
 v_res_20894_ = l_Lean_Parser_Term_idbg_formatter(v_a_20889_, v_a_20890_, v_a_20891_, v_a_20892_);
+lean_dec(v_a_20892_);
+lean_dec_ref(v_a_20891_);
+lean_dec(v_a_20890_);
+lean_dec_ref(v_a_20889_);
 return v_res_20894_;
 }
 }
@@ -47080,6 +48240,10 @@ _start:
 {
 lean_object* v_res_20943_; 
 v_res_20943_ = l_Lean_Parser_Term_idbg_parenthesizer(v_a_20938_, v_a_20939_, v_a_20940_, v_a_20941_);
+lean_dec(v_a_20941_);
+lean_dec_ref(v_a_20940_);
+lean_dec(v_a_20939_);
+lean_dec_ref(v_a_20938_);
 return v_res_20943_;
 }
 }
@@ -47277,6 +48441,10 @@ _start:
 {
 lean_object* v_res_21071_; 
 v_res_21071_ = l_Lean_Parser_Term_assert_formatter(v_a_21066_, v_a_21067_, v_a_21068_, v_a_21069_);
+lean_dec(v_a_21069_);
+lean_dec_ref(v_a_21068_);
+lean_dec(v_a_21067_);
+lean_dec_ref(v_a_21066_);
 return v_res_21071_;
 }
 }
@@ -47329,6 +48497,10 @@ _start:
 {
 lean_object* v_res_21120_; 
 v_res_21120_ = l_Lean_Parser_Term_assert_parenthesizer(v_a_21115_, v_a_21116_, v_a_21117_, v_a_21118_);
+lean_dec(v_a_21118_);
+lean_dec_ref(v_a_21117_);
+lean_dec(v_a_21116_);
+lean_dec_ref(v_a_21115_);
 return v_res_21120_;
 }
 }
@@ -47508,6 +48680,10 @@ _start:
 {
 lean_object* v_res_21217_; 
 v_res_21217_ = l_Lean_Parser_Term_debugAssert_formatter(v_a_21212_, v_a_21213_, v_a_21214_, v_a_21215_);
+lean_dec(v_a_21215_);
+lean_dec_ref(v_a_21214_);
+lean_dec(v_a_21213_);
+lean_dec_ref(v_a_21212_);
 return v_res_21217_;
 }
 }
@@ -47560,6 +48736,10 @@ _start:
 {
 lean_object* v_res_21266_; 
 v_res_21266_ = l_Lean_Parser_Term_debugAssert_parenthesizer(v_a_21261_, v_a_21262_, v_a_21263_, v_a_21264_);
+lean_dec(v_a_21264_);
+lean_dec_ref(v_a_21263_);
+lean_dec(v_a_21262_);
+lean_dec_ref(v_a_21261_);
 return v_res_21266_;
 }
 }
@@ -47847,6 +49027,10 @@ _start:
 {
 lean_object* v_res_21407_; 
 v_res_21407_ = l_Lean_Parser_Term_macroArg_formatter(v_a_21402_, v_a_21403_, v_a_21404_, v_a_21405_);
+lean_dec(v_a_21405_);
+lean_dec_ref(v_a_21404_);
+lean_dec(v_a_21403_);
+lean_dec_ref(v_a_21402_);
 return v_res_21407_;
 }
 }
@@ -47865,6 +49049,10 @@ _start:
 {
 lean_object* v_res_21439_; 
 v_res_21439_ = l_Lean_Parser_Term_macroDollarArg_formatter(v_a_21434_, v_a_21435_, v_a_21436_, v_a_21437_);
+lean_dec(v_a_21437_);
+lean_dec_ref(v_a_21436_);
+lean_dec(v_a_21435_);
+lean_dec_ref(v_a_21434_);
 return v_res_21439_;
 }
 }
@@ -47903,6 +49091,10 @@ _start:
 {
 lean_object* v_res_21467_; 
 v_res_21467_ = l_Lean_Parser_Term_macroLastArg_formatter(v_a_21462_, v_a_21463_, v_a_21464_, v_a_21465_);
+lean_dec(v_a_21465_);
+lean_dec_ref(v_a_21464_);
+lean_dec(v_a_21463_);
+lean_dec_ref(v_a_21462_);
 return v_res_21467_;
 }
 }
@@ -47971,6 +49163,10 @@ _start:
 {
 lean_object* v_res_21503_; 
 v_res_21503_ = l_Lean_Parser_Term_stateRefT_formatter(v_a_21498_, v_a_21499_, v_a_21500_, v_a_21501_);
+lean_dec(v_a_21501_);
+lean_dec_ref(v_a_21500_);
+lean_dec(v_a_21499_);
+lean_dec_ref(v_a_21498_);
 return v_res_21503_;
 }
 }
@@ -48008,6 +49204,10 @@ _start:
 {
 lean_object* v_res_21530_; 
 v_res_21530_ = l_Lean_Parser_Term_macroArg_parenthesizer(v_a_21525_, v_a_21526_, v_a_21527_, v_a_21528_);
+lean_dec(v_a_21528_);
+lean_dec_ref(v_a_21527_);
+lean_dec(v_a_21526_);
+lean_dec_ref(v_a_21525_);
 return v_res_21530_;
 }
 }
@@ -48026,6 +49226,10 @@ _start:
 {
 lean_object* v_res_21562_; 
 v_res_21562_ = l_Lean_Parser_Term_macroDollarArg_parenthesizer(v_a_21557_, v_a_21558_, v_a_21559_, v_a_21560_);
+lean_dec(v_a_21560_);
+lean_dec_ref(v_a_21559_);
+lean_dec(v_a_21558_);
+lean_dec_ref(v_a_21557_);
 return v_res_21562_;
 }
 }
@@ -48064,6 +49268,10 @@ _start:
 {
 lean_object* v_res_21590_; 
 v_res_21590_ = l_Lean_Parser_Term_macroLastArg_parenthesizer(v_a_21585_, v_a_21586_, v_a_21587_, v_a_21588_);
+lean_dec(v_a_21588_);
+lean_dec_ref(v_a_21587_);
+lean_dec(v_a_21586_);
+lean_dec_ref(v_a_21585_);
 return v_res_21590_;
 }
 }
@@ -48132,6 +49340,10 @@ _start:
 {
 lean_object* v_res_21626_; 
 v_res_21626_ = l_Lean_Parser_Term_stateRefT_parenthesizer(v_a_21621_, v_a_21622_, v_a_21623_, v_a_21624_);
+lean_dec(v_a_21624_);
+lean_dec_ref(v_a_21623_);
+lean_dec(v_a_21622_);
+lean_dec_ref(v_a_21621_);
 return v_res_21626_;
 }
 }
@@ -48397,6 +49609,10 @@ _start:
 {
 lean_object* v_res_21772_; 
 v_res_21772_ = l_Lean_Parser_Term_dynamicQuot_formatter(v_a_21767_, v_a_21768_, v_a_21769_, v_a_21770_);
+lean_dec(v_a_21770_);
+lean_dec_ref(v_a_21769_);
+lean_dec(v_a_21768_);
+lean_dec_ref(v_a_21767_);
 return v_res_21772_;
 }
 }
@@ -48496,6 +49712,10 @@ _start:
 {
 lean_object* v_res_21835_; 
 v_res_21835_ = l_Lean_Parser_Term_dynamicQuot_parenthesizer(v_a_21830_, v_a_21831_, v_a_21832_, v_a_21833_);
+lean_dec(v_a_21833_);
+lean_dec_ref(v_a_21832_);
+lean_dec(v_a_21831_);
+lean_dec_ref(v_a_21830_);
 return v_res_21835_;
 }
 }
@@ -48643,6 +49863,10 @@ _start:
 {
 lean_object* v_res_21947_; 
 v_res_21947_ = l_Lean_Parser_Term_dotIdent_formatter(v_a_21942_, v_a_21943_, v_a_21944_, v_a_21945_);
+lean_dec(v_a_21945_);
+lean_dec_ref(v_a_21944_);
+lean_dec(v_a_21943_);
+lean_dec_ref(v_a_21942_);
 return v_res_21947_;
 }
 }
@@ -48719,6 +49943,10 @@ _start:
 {
 lean_object* v_res_21992_; 
 v_res_21992_ = l_Lean_Parser_Term_dotIdent_parenthesizer(v_a_21987_, v_a_21988_, v_a_21989_, v_a_21990_);
+lean_dec(v_a_21990_);
+lean_dec_ref(v_a_21989_);
+lean_dec(v_a_21988_);
+lean_dec_ref(v_a_21987_);
 return v_res_21992_;
 }
 }
@@ -48897,6 +50125,10 @@ _start:
 {
 lean_object* v_res_22110_; 
 v_res_22110_ = l_Lean_Parser_Term_showTermElabImpl_formatter(v_a_22105_, v_a_22106_, v_a_22107_, v_a_22108_);
+lean_dec(v_a_22108_);
+lean_dec_ref(v_a_22107_);
+lean_dec(v_a_22106_);
+lean_dec_ref(v_a_22105_);
 return v_res_22110_;
 }
 }
@@ -48949,6 +50181,10 @@ _start:
 {
 lean_object* v_res_22154_; 
 v_res_22154_ = l_Lean_Parser_Term_showTermElabImpl_parenthesizer(v_a_22149_, v_a_22150_, v_a_22151_, v_a_22152_);
+lean_dec(v_a_22152_);
+lean_dec_ref(v_a_22151_);
+lean_dec(v_a_22150_);
+lean_dec_ref(v_a_22149_);
 return v_res_22154_;
 }
 }
@@ -49456,6 +50692,10 @@ _start:
 {
 lean_object* v_res_22413_; 
 v_res_22413_ = l_Lean_Parser_Term_matchExprPat_formatter(v_a_22408_, v_a_22409_, v_a_22410_, v_a_22411_);
+lean_dec(v_a_22411_);
+lean_dec_ref(v_a_22410_);
+lean_dec(v_a_22409_);
+lean_dec_ref(v_a_22408_);
 return v_res_22413_;
 }
 }
@@ -49513,6 +50753,10 @@ _start:
 {
 lean_object* v_res_22459_; 
 v_res_22459_ = l_Lean_Parser_Term_matchExprAlt_formatter(v_rhsParser_22453_, v_a_22454_, v_a_22455_, v_a_22456_, v_a_22457_);
+lean_dec(v_a_22457_);
+lean_dec_ref(v_a_22456_);
+lean_dec(v_a_22455_);
+lean_dec_ref(v_a_22454_);
 return v_res_22459_;
 }
 }
@@ -49550,6 +50794,10 @@ _start:
 {
 lean_object* v_res_22492_; 
 v_res_22492_ = l_Lean_Parser_Term_matchExprElseAlt_formatter(v_rhsParser_22486_, v_a_22487_, v_a_22488_, v_a_22489_, v_a_22490_);
+lean_dec(v_a_22490_);
+lean_dec_ref(v_a_22489_);
+lean_dec(v_a_22488_);
+lean_dec_ref(v_a_22487_);
 return v_res_22492_;
 }
 }
@@ -49605,6 +50853,10 @@ _start:
 {
 lean_object* v_res_22537_; 
 v_res_22537_ = l_Lean_Parser_Term_matchExprAlts_formatter(v_rhsParser_22531_, v_a_22532_, v_a_22533_, v_a_22534_, v_a_22535_);
+lean_dec(v_a_22535_);
+lean_dec_ref(v_a_22534_);
+lean_dec(v_a_22533_);
+lean_dec_ref(v_a_22532_);
 return v_res_22537_;
 }
 }
@@ -49637,6 +50889,10 @@ _start:
 {
 lean_object* v_res_22577_; 
 v_res_22577_ = l_Lean_Parser_Term_matchExpr_formatter(v_a_22572_, v_a_22573_, v_a_22574_, v_a_22575_);
+lean_dec(v_a_22575_);
+lean_dec_ref(v_a_22574_);
+lean_dec(v_a_22573_);
+lean_dec_ref(v_a_22572_);
 return v_res_22577_;
 }
 }
@@ -49735,6 +50991,10 @@ _start:
 {
 lean_object* v_res_22629_; 
 v_res_22629_ = l_Lean_Parser_Term_matchExprPat_parenthesizer(v_a_22624_, v_a_22625_, v_a_22626_, v_a_22627_);
+lean_dec(v_a_22627_);
+lean_dec_ref(v_a_22626_);
+lean_dec(v_a_22625_);
+lean_dec_ref(v_a_22624_);
 return v_res_22629_;
 }
 }
@@ -49792,6 +51052,10 @@ _start:
 {
 lean_object* v_res_22675_; 
 v_res_22675_ = l_Lean_Parser_Term_matchExprAlt_parenthesizer(v_rhsParser_22669_, v_a_22670_, v_a_22671_, v_a_22672_, v_a_22673_);
+lean_dec(v_a_22673_);
+lean_dec_ref(v_a_22672_);
+lean_dec(v_a_22671_);
+lean_dec_ref(v_a_22670_);
 return v_res_22675_;
 }
 }
@@ -49829,6 +51093,10 @@ _start:
 {
 lean_object* v_res_22708_; 
 v_res_22708_ = l_Lean_Parser_Term_matchExprElseAlt_parenthesizer(v_rhsParser_22702_, v_a_22703_, v_a_22704_, v_a_22705_, v_a_22706_);
+lean_dec(v_a_22706_);
+lean_dec_ref(v_a_22705_);
+lean_dec(v_a_22704_);
+lean_dec_ref(v_a_22703_);
 return v_res_22708_;
 }
 }
@@ -49883,6 +51151,10 @@ _start:
 {
 lean_object* v_res_22753_; 
 v_res_22753_ = l_Lean_Parser_Term_matchExprAlts_parenthesizer(v_rhsParser_22747_, v_a_22748_, v_a_22749_, v_a_22750_, v_a_22751_);
+lean_dec(v_a_22751_);
+lean_dec_ref(v_a_22750_);
+lean_dec(v_a_22749_);
+lean_dec_ref(v_a_22748_);
 return v_res_22753_;
 }
 }
@@ -49915,6 +51187,10 @@ _start:
 {
 lean_object* v_res_22793_; 
 v_res_22793_ = l_Lean_Parser_Term_matchExpr_parenthesizer(v_a_22788_, v_a_22789_, v_a_22790_, v_a_22791_);
+lean_dec(v_a_22791_);
+lean_dec_ref(v_a_22790_);
+lean_dec(v_a_22789_);
+lean_dec_ref(v_a_22788_);
 return v_res_22793_;
 }
 }
@@ -50226,6 +51502,10 @@ _start:
 {
 lean_object* v_res_22944_; 
 v_res_22944_ = l_Lean_Parser_Term_letExpr_formatter(v_a_22939_, v_a_22940_, v_a_22941_, v_a_22942_);
+lean_dec(v_a_22942_);
+lean_dec_ref(v_a_22941_);
+lean_dec(v_a_22940_);
+lean_dec_ref(v_a_22939_);
 return v_res_22944_;
 }
 }
@@ -50360,6 +51640,10 @@ _start:
 {
 lean_object* v_res_23008_; 
 v_res_23008_ = l_Lean_Parser_Term_letExpr_parenthesizer(v_a_23003_, v_a_23004_, v_a_23005_, v_a_23006_);
+lean_dec(v_a_23006_);
+lean_dec_ref(v_a_23005_);
+lean_dec(v_a_23004_);
+lean_dec_ref(v_a_23003_);
 return v_res_23008_;
 }
 }
@@ -50598,6 +51882,10 @@ _start:
 {
 lean_object* v_res_23114_; 
 v_res_23114_ = l_Lean_Parser_Term_throwNamedErrorMacro_formatter(v_a_23109_, v_a_23110_, v_a_23111_, v_a_23112_);
+lean_dec(v_a_23112_);
+lean_dec_ref(v_a_23111_);
+lean_dec(v_a_23110_);
+lean_dec_ref(v_a_23109_);
 return v_res_23114_;
 }
 }
@@ -50698,6 +51986,10 @@ _start:
 {
 lean_object* v_res_23168_; 
 v_res_23168_ = l_Lean_Parser_Term_throwNamedErrorMacro_parenthesizer(v_a_23163_, v_a_23164_, v_a_23165_, v_a_23166_);
+lean_dec(v_a_23166_);
+lean_dec_ref(v_a_23165_);
+lean_dec(v_a_23164_);
+lean_dec_ref(v_a_23163_);
 return v_res_23168_;
 }
 }
@@ -50914,6 +52206,10 @@ _start:
 {
 lean_object* v_res_23267_; 
 v_res_23267_ = l_Lean_Parser_Term_throwNamedErrorAtMacro_formatter(v_a_23262_, v_a_23263_, v_a_23264_, v_a_23265_);
+lean_dec(v_a_23265_);
+lean_dec_ref(v_a_23264_);
+lean_dec(v_a_23263_);
+lean_dec_ref(v_a_23262_);
 return v_res_23267_;
 }
 }
@@ -51002,6 +52298,10 @@ _start:
 {
 lean_object* v_res_23317_; 
 v_res_23317_ = l_Lean_Parser_Term_throwNamedErrorAtMacro_parenthesizer(v_a_23312_, v_a_23313_, v_a_23314_, v_a_23315_);
+lean_dec(v_a_23315_);
+lean_dec_ref(v_a_23314_);
+lean_dec(v_a_23313_);
+lean_dec_ref(v_a_23312_);
 return v_res_23317_;
 }
 }
@@ -51174,6 +52474,10 @@ _start:
 {
 lean_object* v_res_23404_; 
 v_res_23404_ = l_Lean_Parser_Term_logNamedErrorMacro_formatter(v_a_23399_, v_a_23400_, v_a_23401_, v_a_23402_);
+lean_dec(v_a_23402_);
+lean_dec_ref(v_a_23401_);
+lean_dec(v_a_23400_);
+lean_dec_ref(v_a_23399_);
 return v_res_23404_;
 }
 }
@@ -51238,6 +52542,10 @@ _start:
 {
 lean_object* v_res_23448_; 
 v_res_23448_ = l_Lean_Parser_Term_logNamedErrorMacro_parenthesizer(v_a_23443_, v_a_23444_, v_a_23445_, v_a_23446_);
+lean_dec(v_a_23446_);
+lean_dec_ref(v_a_23445_);
+lean_dec(v_a_23444_);
+lean_dec_ref(v_a_23443_);
 return v_res_23448_;
 }
 }
@@ -51410,6 +52718,10 @@ _start:
 {
 lean_object* v_res_23535_; 
 v_res_23535_ = l_Lean_Parser_Term_logNamedErrorAtMacro_formatter(v_a_23530_, v_a_23531_, v_a_23532_, v_a_23533_);
+lean_dec(v_a_23533_);
+lean_dec_ref(v_a_23532_);
+lean_dec(v_a_23531_);
+lean_dec_ref(v_a_23530_);
 return v_res_23535_;
 }
 }
@@ -51474,6 +52786,10 @@ _start:
 {
 lean_object* v_res_23579_; 
 v_res_23579_ = l_Lean_Parser_Term_logNamedErrorAtMacro_parenthesizer(v_a_23574_, v_a_23575_, v_a_23576_, v_a_23577_);
+lean_dec(v_a_23577_);
+lean_dec_ref(v_a_23576_);
+lean_dec(v_a_23575_);
+lean_dec_ref(v_a_23574_);
 return v_res_23579_;
 }
 }
@@ -51646,6 +52962,10 @@ _start:
 {
 lean_object* v_res_23666_; 
 v_res_23666_ = l_Lean_Parser_Term_logNamedWarningMacro_formatter(v_a_23661_, v_a_23662_, v_a_23663_, v_a_23664_);
+lean_dec(v_a_23664_);
+lean_dec_ref(v_a_23663_);
+lean_dec(v_a_23662_);
+lean_dec_ref(v_a_23661_);
 return v_res_23666_;
 }
 }
@@ -51710,6 +53030,10 @@ _start:
 {
 lean_object* v_res_23710_; 
 v_res_23710_ = l_Lean_Parser_Term_logNamedWarningMacro_parenthesizer(v_a_23705_, v_a_23706_, v_a_23707_, v_a_23708_);
+lean_dec(v_a_23708_);
+lean_dec_ref(v_a_23707_);
+lean_dec(v_a_23706_);
+lean_dec_ref(v_a_23705_);
 return v_res_23710_;
 }
 }
@@ -51882,6 +53206,10 @@ _start:
 {
 lean_object* v_res_23797_; 
 v_res_23797_ = l_Lean_Parser_Term_logNamedWarningAtMacro_formatter(v_a_23792_, v_a_23793_, v_a_23794_, v_a_23795_);
+lean_dec(v_a_23795_);
+lean_dec_ref(v_a_23794_);
+lean_dec(v_a_23793_);
+lean_dec_ref(v_a_23792_);
 return v_res_23797_;
 }
 }
@@ -51946,6 +53274,10 @@ _start:
 {
 lean_object* v_res_23841_; 
 v_res_23841_ = l_Lean_Parser_Term_logNamedWarningAtMacro_parenthesizer(v_a_23836_, v_a_23837_, v_a_23838_, v_a_23839_);
+lean_dec(v_a_23839_);
+lean_dec_ref(v_a_23838_);
+lean_dec(v_a_23837_);
+lean_dec_ref(v_a_23836_);
 return v_res_23841_;
 }
 }
@@ -52100,6 +53432,10 @@ _start:
 {
 lean_object* v_res_23921_; 
 v_res_23921_ = l_Lean_Parser_Term_mdataDiagnostic_formatter(v_a_23916_, v_a_23917_, v_a_23918_, v_a_23919_);
+lean_dec(v_a_23919_);
+lean_dec_ref(v_a_23918_);
+lean_dec(v_a_23917_);
+lean_dec_ref(v_a_23916_);
 return v_res_23921_;
 }
 }
@@ -52254,6 +53590,10 @@ _start:
 {
 lean_object* v_res_23993_; 
 v_res_23993_ = l_Lean_Parser_Term_mdataDiagnostic_parenthesizer(v_a_23988_, v_a_23989_, v_a_23990_, v_a_23991_);
+lean_dec(v_a_23991_);
+lean_dec_ref(v_a_23990_);
+lean_dec(v_a_23989_);
+lean_dec_ref(v_a_23988_);
 return v_res_23993_;
 }
 }
@@ -52615,6 +53955,10 @@ _start:
 {
 lean_object* v_res_24178_; 
 v_res_24178_ = l_Lean_Parser_Tactic_quot_formatter(v_a_24173_, v_a_24174_, v_a_24175_, v_a_24176_);
+lean_dec(v_a_24176_);
+lean_dec_ref(v_a_24175_);
+lean_dec(v_a_24174_);
+lean_dec_ref(v_a_24173_);
 return v_res_24178_;
 }
 }
@@ -52653,6 +53997,10 @@ _start:
 {
 lean_object* v_res_24231_; 
 v_res_24231_ = l_Lean_Parser_Tactic_quot_parenthesizer(v_a_24226_, v_a_24227_, v_a_24228_, v_a_24229_);
+lean_dec(v_a_24229_);
+lean_dec_ref(v_a_24228_);
+lean_dec(v_a_24227_);
+lean_dec_ref(v_a_24226_);
 return v_res_24231_;
 }
 }
@@ -52818,6 +54166,10 @@ _start:
 {
 lean_object* v_res_24352_; 
 v_res_24352_ = l_Lean_Parser_Tactic_quotSeq_formatter(v_a_24347_, v_a_24348_, v_a_24349_, v_a_24350_);
+lean_dec(v_a_24350_);
+lean_dec_ref(v_a_24349_);
+lean_dec(v_a_24348_);
+lean_dec_ref(v_a_24347_);
 return v_res_24352_;
 }
 }
@@ -52856,6 +54208,10 @@ _start:
 {
 lean_object* v_res_24402_; 
 v_res_24402_ = l_Lean_Parser_Tactic_quotSeq_parenthesizer(v_a_24397_, v_a_24398_, v_a_24399_, v_a_24400_);
+lean_dec(v_a_24400_);
+lean_dec_ref(v_a_24399_);
+lean_dec(v_a_24398_);
+lean_dec_ref(v_a_24397_);
 return v_res_24402_;
 }
 }

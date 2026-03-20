@@ -699,6 +699,10 @@ _start:
 {
 lean_object* v___x_127_; lean_object* v___x_128_; 
 v___x_127_ = lean_st_mk_ref(v_s_121_);
+lean_inc(v_a_125_);
+lean_inc_ref(v_a_124_);
+lean_inc(v_a_123_);
+lean_inc_ref(v_a_122_);
 lean_inc(v___x_127_);
 v___x_128_ = lean_apply_6(v_x_120_, v___x_127_, v_a_122_, v_a_123_, v_a_124_, v_a_125_, lean_box(0));
 if (lean_obj_tag(v___x_128_) == 0)
@@ -797,6 +801,10 @@ _start:
 {
 lean_object* v_res_154_; 
 v_res_154_ = l_Lean_Elab_Structural_run___redArg(v_x_147_, v_s_148_, v_a_149_, v_a_150_, v_a_151_, v_a_152_);
+lean_dec(v_a_152_);
+lean_dec_ref(v_a_151_);
+lean_dec(v_a_150_);
+lean_dec_ref(v_a_149_);
 return v_res_154_;
 }
 }
@@ -813,6 +821,10 @@ _start:
 {
 lean_object* v_res_172_; 
 v_res_172_ = l_Lean_Elab_Structural_run(v_00_u03b1_164_, v_x_165_, v_s_166_, v_a_167_, v_a_168_, v_a_169_, v_a_170_);
+lean_dec(v_a_170_);
+lean_dec_ref(v_a_169_);
+lean_dec(v_a_168_);
+lean_dec_ref(v_a_167_);
 return v_res_172_;
 }
 }

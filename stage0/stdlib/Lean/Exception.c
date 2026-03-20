@@ -51,8 +51,8 @@ uint8_t l_Lean_Syntax_isOfKind(lean_object*, lean_object*);
 lean_object* l_Lean_Syntax_getArg(lean_object*, lean_object*);
 lean_object* l_Lean_SourceInfo_fromRef(lean_object*, uint8_t);
 lean_object* l_Lean_addMacroScope(lean_object*, lean_object*, lean_object*);
-lean_object* l_Lean_Syntax_node2(lean_object*, lean_object*, lean_object*, lean_object*);
 lean_object* l_Lean_Syntax_node1(lean_object*, lean_object*, lean_object*);
+lean_object* l_Lean_Syntax_node2(lean_object*, lean_object*, lean_object*, lean_object*);
 lean_object* l_Lean_Syntax_node3(lean_object*, lean_object*, lean_object*, lean_object*, lean_object*);
 uint8_t l_Lean_MessageData_hasSyntheticSorry(lean_object*);
 LEAN_EXPORT lean_object* l_Lean_Exception_ctorIdx(lean_object*);
@@ -358,6 +358,7 @@ static const lean_object* l_Lean___aux__Lean__Exception______macroRules__Lean__t
 static const lean_string_object l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__29_value = {.m_header = {.m_rc = 0, .m_cs_sz = 0, .m_other = 0, .m_tag = 249}, .m_size = 2, .m_capacity = 2, .m_length = 1, .m_data = ")"};
 static const lean_object* l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__29 = (const lean_object*)&l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__29_value;
 LEAN_EXPORT lean_object* l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1(lean_object*, lean_object*, lean_object*);
+LEAN_EXPORT lean_object* l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___boxed(lean_object*, lean_object*, lean_object*);
 static const lean_string_object l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__0_value = {.m_header = {.m_rc = 0, .m_cs_sz = 0, .m_other = 0, .m_tag = 249}, .m_size = 18, .m_capacity = 18, .m_length = 17, .m_data = "Lean.throwErrorAt"};
 static const lean_object* l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__0 = (const lean_object*)&l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__0_value;
 static lean_once_cell_t l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__1_once = LEAN_ONCE_CELL_INITIALIZER;
@@ -372,6 +373,7 @@ static const lean_object* l_Lean___aux__Lean__Exception______macroRules__Lean__t
 static const lean_ctor_object l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__5_value = {.m_header = {.m_rc = 0, .m_cs_sz = sizeof(lean_ctor_object) + sizeof(void*)*2 + 0, .m_other = 2, .m_tag = 1}, .m_objs = {((lean_object*)&l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__4_value),((lean_object*)(((size_t)(0) << 1) | 1))}};
 static const lean_object* l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__5 = (const lean_object*)&l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__5_value;
 LEAN_EXPORT lean_object* l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1(lean_object*, lean_object*, lean_object*);
+LEAN_EXPORT lean_object* l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___boxed(lean_object*, lean_object*, lean_object*);
 LEAN_EXPORT lean_object* l_Lean_Exception_ctorIdx(lean_object* v_x_1_){
 _start:
 {
@@ -2006,7 +2008,6 @@ v___x_829_ = l_Lean_Syntax_isOfKind(v_x_825_, v___x_828_);
 if (v___x_829_ == 0)
 {
 lean_object* v___x_830_; lean_object* v___x_831_; 
-lean_dec_ref(v_a_826_);
 lean_dec(v_x_825_);
 v___x_830_ = lean_box(1);
 v___x_831_ = lean_alloc_ctor(1, 2, 0);
@@ -2027,17 +2028,14 @@ if (v___x_835_ == 0)
 {
 lean_object* v_quotContext_836_; lean_object* v_currMacroScope_837_; lean_object* v_ref_838_; lean_object* v___x_839_; lean_object* v___x_840_; lean_object* v___x_841_; lean_object* v___x_842_; lean_object* v___x_843_; lean_object* v___x_844_; lean_object* v___x_845_; lean_object* v___x_846_; lean_object* v___x_847_; lean_object* v___x_848_; lean_object* v___x_849_; 
 v_quotContext_836_ = lean_ctor_get(v_a_826_, 1);
-lean_inc(v_quotContext_836_);
 v_currMacroScope_837_ = lean_ctor_get(v_a_826_, 2);
-lean_inc(v_currMacroScope_837_);
 v_ref_838_ = lean_ctor_get(v_a_826_, 5);
-lean_inc(v_ref_838_);
-lean_dec_ref(v_a_826_);
 v___x_839_ = l_Lean_SourceInfo_fromRef(v_ref_838_, v___x_835_);
-lean_dec(v_ref_838_);
 v___x_840_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__5));
 v___x_841_ = lean_obj_once(&l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__7, &l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__7_once, _init_l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__7);
 v___x_842_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__9));
+lean_inc(v_currMacroScope_837_);
+lean_inc(v_quotContext_836_);
 v___x_843_ = l_Lean_addMacroScope(v_quotContext_836_, v___x_842_, v_currMacroScope_837_);
 v___x_844_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__11));
 lean_inc(v___x_839_);
@@ -2059,15 +2057,10 @@ else
 {
 lean_object* v_quotContext_850_; lean_object* v_currMacroScope_851_; lean_object* v_ref_852_; uint8_t v___x_853_; lean_object* v___x_854_; lean_object* v___x_855_; lean_object* v___x_856_; lean_object* v___x_857_; lean_object* v___x_858_; lean_object* v___x_859_; lean_object* v___x_860_; lean_object* v___x_861_; lean_object* v___x_862_; lean_object* v___x_863_; lean_object* v___x_864_; lean_object* v___x_865_; lean_object* v___x_866_; lean_object* v___x_867_; lean_object* v___x_868_; lean_object* v___x_869_; lean_object* v___x_870_; lean_object* v___x_871_; lean_object* v___x_872_; lean_object* v___x_873_; lean_object* v___x_874_; lean_object* v___x_875_; lean_object* v___x_876_; lean_object* v___x_877_; lean_object* v___x_878_; lean_object* v___x_879_; lean_object* v___x_880_; lean_object* v___x_881_; lean_object* v___x_882_; lean_object* v___x_883_; 
 v_quotContext_850_ = lean_ctor_get(v_a_826_, 1);
-lean_inc(v_quotContext_850_);
 v_currMacroScope_851_ = lean_ctor_get(v_a_826_, 2);
-lean_inc(v_currMacroScope_851_);
 v_ref_852_ = lean_ctor_get(v_a_826_, 5);
-lean_inc(v_ref_852_);
-lean_dec_ref(v_a_826_);
 v___x_853_ = 0;
 v___x_854_ = l_Lean_SourceInfo_fromRef(v_ref_852_, v___x_853_);
-lean_dec(v_ref_852_);
 v___x_855_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__5));
 v___x_856_ = lean_obj_once(&l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__7, &l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__7_once, _init_l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__7);
 v___x_857_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__9));
@@ -2092,6 +2085,8 @@ lean_ctor_set(v___x_865_, 1, v___x_864_);
 v___x_866_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__20));
 v___x_867_ = lean_obj_once(&l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__22, &l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__22_once, _init_l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__22);
 v___x_868_ = lean_box(0);
+lean_inc(v_currMacroScope_851_);
+lean_inc(v_quotContext_850_);
 v___x_869_ = l_Lean_addMacroScope(v_quotContext_850_, v___x_868_, v_currMacroScope_851_);
 v___x_870_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__25));
 lean_inc(v___x_854_);
@@ -2130,149 +2125,160 @@ return v___x_883_;
 }
 }
 }
+LEAN_EXPORT lean_object* l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___boxed(lean_object* v_x_884_, lean_object* v_a_885_, lean_object* v_a_886_){
+_start:
+{
+lean_object* v_res_887_; 
+v_res_887_ = l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1(v_x_884_, v_a_885_, v_a_886_);
+lean_dec_ref(v_a_885_);
+return v_res_887_;
+}
+}
 static lean_object* _init_l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__1(void){
 _start:
 {
-lean_object* v___x_885_; lean_object* v___x_886_; 
-v___x_885_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__0));
-v___x_886_ = l_String_toRawSubstring_x27(v___x_885_);
-return v___x_886_;
+lean_object* v___x_889_; lean_object* v___x_890_; 
+v___x_889_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__0));
+v___x_890_ = l_String_toRawSubstring_x27(v___x_889_);
+return v___x_890_;
 }
 }
-LEAN_EXPORT lean_object* l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1(lean_object* v_x_897_, lean_object* v_a_898_, lean_object* v_a_899_){
+LEAN_EXPORT lean_object* l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1(lean_object* v_x_901_, lean_object* v_a_902_, lean_object* v_a_903_){
 _start:
 {
-lean_object* v___x_900_; uint8_t v___x_901_; 
-v___x_900_ = ((lean_object*)(l_Lean_termThrowErrorAt_________00__closed__1));
-lean_inc(v_x_897_);
-v___x_901_ = l_Lean_Syntax_isOfKind(v_x_897_, v___x_900_);
-if (v___x_901_ == 0)
+lean_object* v___x_904_; uint8_t v___x_905_; 
+v___x_904_ = ((lean_object*)(l_Lean_termThrowErrorAt_________00__closed__1));
+lean_inc(v_x_901_);
+v___x_905_ = l_Lean_Syntax_isOfKind(v_x_901_, v___x_904_);
+if (v___x_905_ == 0)
 {
-lean_object* v___x_902_; lean_object* v___x_903_; 
-lean_dec_ref(v_a_898_);
-lean_dec(v_x_897_);
-v___x_902_ = lean_box(1);
-v___x_903_ = lean_alloc_ctor(1, 2, 0);
-lean_ctor_set(v___x_903_, 0, v___x_902_);
-lean_ctor_set(v___x_903_, 1, v_a_899_);
-return v___x_903_;
+lean_object* v___x_906_; lean_object* v___x_907_; 
+lean_dec(v_x_901_);
+v___x_906_ = lean_box(1);
+v___x_907_ = lean_alloc_ctor(1, 2, 0);
+lean_ctor_set(v___x_907_, 0, v___x_906_);
+lean_ctor_set(v___x_907_, 1, v_a_903_);
+return v___x_907_;
 }
 else
 {
-lean_object* v___x_904_; lean_object* v___x_905_; lean_object* v___x_906_; lean_object* v___x_907_; lean_object* v___x_908_; uint8_t v___x_909_; 
-v___x_904_ = lean_unsigned_to_nat(1u);
-v___x_905_ = l_Lean_Syntax_getArg(v_x_897_, v___x_904_);
-v___x_906_ = lean_unsigned_to_nat(2u);
-v___x_907_ = l_Lean_Syntax_getArg(v_x_897_, v___x_906_);
-lean_dec(v_x_897_);
-v___x_908_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__1));
-lean_inc(v___x_907_);
-v___x_909_ = l_Lean_Syntax_isOfKind(v___x_907_, v___x_908_);
-if (v___x_909_ == 0)
+lean_object* v___x_908_; lean_object* v___x_909_; lean_object* v___x_910_; lean_object* v___x_911_; lean_object* v___x_912_; uint8_t v___x_913_; 
+v___x_908_ = lean_unsigned_to_nat(1u);
+v___x_909_ = l_Lean_Syntax_getArg(v_x_901_, v___x_908_);
+v___x_910_ = lean_unsigned_to_nat(2u);
+v___x_911_ = l_Lean_Syntax_getArg(v_x_901_, v___x_910_);
+lean_dec(v_x_901_);
+v___x_912_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__1));
+lean_inc(v___x_911_);
+v___x_913_ = l_Lean_Syntax_isOfKind(v___x_911_, v___x_912_);
+if (v___x_913_ == 0)
 {
-lean_object* v_quotContext_910_; lean_object* v_currMacroScope_911_; lean_object* v_ref_912_; lean_object* v___x_913_; lean_object* v___x_914_; lean_object* v___x_915_; lean_object* v___x_916_; lean_object* v___x_917_; lean_object* v___x_918_; lean_object* v___x_919_; lean_object* v___x_920_; lean_object* v___x_921_; lean_object* v___x_922_; lean_object* v___x_923_; 
-v_quotContext_910_ = lean_ctor_get(v_a_898_, 1);
-lean_inc(v_quotContext_910_);
-v_currMacroScope_911_ = lean_ctor_get(v_a_898_, 2);
-lean_inc(v_currMacroScope_911_);
-v_ref_912_ = lean_ctor_get(v_a_898_, 5);
-lean_inc(v_ref_912_);
-lean_dec_ref(v_a_898_);
-v___x_913_ = l_Lean_SourceInfo_fromRef(v_ref_912_, v___x_909_);
-lean_dec(v_ref_912_);
-v___x_914_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__5));
-v___x_915_ = lean_obj_once(&l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__1, &l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__1_once, _init_l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__1);
-v___x_916_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__3));
-v___x_917_ = l_Lean_addMacroScope(v_quotContext_910_, v___x_916_, v_currMacroScope_911_);
-v___x_918_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__5));
-lean_inc(v___x_913_);
-v___x_919_ = lean_alloc_ctor(3, 4, 0);
-lean_ctor_set(v___x_919_, 0, v___x_913_);
-lean_ctor_set(v___x_919_, 1, v___x_915_);
-lean_ctor_set(v___x_919_, 2, v___x_917_);
-lean_ctor_set(v___x_919_, 3, v___x_918_);
-v___x_920_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__13));
-lean_inc(v___x_913_);
-v___x_921_ = l_Lean_Syntax_node2(v___x_913_, v___x_920_, v___x_905_, v___x_907_);
-v___x_922_ = l_Lean_Syntax_node2(v___x_913_, v___x_914_, v___x_919_, v___x_921_);
-v___x_923_ = lean_alloc_ctor(0, 2, 0);
-lean_ctor_set(v___x_923_, 0, v___x_922_);
-lean_ctor_set(v___x_923_, 1, v_a_899_);
-return v___x_923_;
+lean_object* v_quotContext_914_; lean_object* v_currMacroScope_915_; lean_object* v_ref_916_; lean_object* v___x_917_; lean_object* v___x_918_; lean_object* v___x_919_; lean_object* v___x_920_; lean_object* v___x_921_; lean_object* v___x_922_; lean_object* v___x_923_; lean_object* v___x_924_; lean_object* v___x_925_; lean_object* v___x_926_; lean_object* v___x_927_; 
+v_quotContext_914_ = lean_ctor_get(v_a_902_, 1);
+v_currMacroScope_915_ = lean_ctor_get(v_a_902_, 2);
+v_ref_916_ = lean_ctor_get(v_a_902_, 5);
+v___x_917_ = l_Lean_SourceInfo_fromRef(v_ref_916_, v___x_913_);
+v___x_918_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__5));
+v___x_919_ = lean_obj_once(&l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__1, &l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__1_once, _init_l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__1);
+v___x_920_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__3));
+lean_inc(v_currMacroScope_915_);
+lean_inc(v_quotContext_914_);
+v___x_921_ = l_Lean_addMacroScope(v_quotContext_914_, v___x_920_, v_currMacroScope_915_);
+v___x_922_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__5));
+lean_inc(v___x_917_);
+v___x_923_ = lean_alloc_ctor(3, 4, 0);
+lean_ctor_set(v___x_923_, 0, v___x_917_);
+lean_ctor_set(v___x_923_, 1, v___x_919_);
+lean_ctor_set(v___x_923_, 2, v___x_921_);
+lean_ctor_set(v___x_923_, 3, v___x_922_);
+v___x_924_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__13));
+lean_inc(v___x_917_);
+v___x_925_ = l_Lean_Syntax_node2(v___x_917_, v___x_924_, v___x_909_, v___x_911_);
+v___x_926_ = l_Lean_Syntax_node2(v___x_917_, v___x_918_, v___x_923_, v___x_925_);
+v___x_927_ = lean_alloc_ctor(0, 2, 0);
+lean_ctor_set(v___x_927_, 0, v___x_926_);
+lean_ctor_set(v___x_927_, 1, v_a_903_);
+return v___x_927_;
 }
 else
 {
-lean_object* v_quotContext_924_; lean_object* v_currMacroScope_925_; lean_object* v_ref_926_; uint8_t v___x_927_; lean_object* v___x_928_; lean_object* v___x_929_; lean_object* v___x_930_; lean_object* v___x_931_; lean_object* v___x_932_; lean_object* v___x_933_; lean_object* v___x_934_; lean_object* v___x_935_; lean_object* v___x_936_; lean_object* v___x_937_; lean_object* v___x_938_; lean_object* v___x_939_; lean_object* v___x_940_; lean_object* v___x_941_; lean_object* v___x_942_; lean_object* v___x_943_; lean_object* v___x_944_; lean_object* v___x_945_; lean_object* v___x_946_; lean_object* v___x_947_; lean_object* v___x_948_; lean_object* v___x_949_; lean_object* v___x_950_; lean_object* v___x_951_; lean_object* v___x_952_; lean_object* v___x_953_; lean_object* v___x_954_; lean_object* v___x_955_; lean_object* v___x_956_; lean_object* v___x_957_; 
-v_quotContext_924_ = lean_ctor_get(v_a_898_, 1);
-lean_inc(v_quotContext_924_);
-v_currMacroScope_925_ = lean_ctor_get(v_a_898_, 2);
-lean_inc(v_currMacroScope_925_);
-v_ref_926_ = lean_ctor_get(v_a_898_, 5);
-lean_inc(v_ref_926_);
-lean_dec_ref(v_a_898_);
-v___x_927_ = 0;
-v___x_928_ = l_Lean_SourceInfo_fromRef(v_ref_926_, v___x_927_);
-lean_dec(v_ref_926_);
-v___x_929_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__5));
-v___x_930_ = lean_obj_once(&l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__1, &l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__1_once, _init_l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__1);
-v___x_931_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__3));
-lean_inc(v_currMacroScope_925_);
-lean_inc(v_quotContext_924_);
-v___x_932_ = l_Lean_addMacroScope(v_quotContext_924_, v___x_931_, v_currMacroScope_925_);
-v___x_933_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__5));
-lean_inc(v___x_928_);
-v___x_934_ = lean_alloc_ctor(3, 4, 0);
-lean_ctor_set(v___x_934_, 0, v___x_928_);
-lean_ctor_set(v___x_934_, 1, v___x_930_);
-lean_ctor_set(v___x_934_, 2, v___x_932_);
-lean_ctor_set(v___x_934_, 3, v___x_933_);
-v___x_935_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__13));
-v___x_936_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__15));
-v___x_937_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__17));
-v___x_938_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__18));
-lean_inc(v___x_928_);
-v___x_939_ = lean_alloc_ctor(2, 2, 0);
-lean_ctor_set(v___x_939_, 0, v___x_928_);
-lean_ctor_set(v___x_939_, 1, v___x_938_);
-v___x_940_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__20));
-v___x_941_ = lean_obj_once(&l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__22, &l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__22_once, _init_l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__22);
-v___x_942_ = lean_box(0);
-v___x_943_ = l_Lean_addMacroScope(v_quotContext_924_, v___x_942_, v_currMacroScope_925_);
-v___x_944_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__25));
-lean_inc(v___x_928_);
-v___x_945_ = lean_alloc_ctor(3, 4, 0);
-lean_ctor_set(v___x_945_, 0, v___x_928_);
-lean_ctor_set(v___x_945_, 1, v___x_941_);
-lean_ctor_set(v___x_945_, 2, v___x_943_);
-lean_ctor_set(v___x_945_, 3, v___x_944_);
-lean_inc(v___x_928_);
-v___x_946_ = l_Lean_Syntax_node1(v___x_928_, v___x_940_, v___x_945_);
-lean_inc(v___x_928_);
-v___x_947_ = l_Lean_Syntax_node2(v___x_928_, v___x_937_, v___x_939_, v___x_946_);
-v___x_948_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__27));
-v___x_949_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__28));
-lean_inc(v___x_928_);
-v___x_950_ = lean_alloc_ctor(2, 2, 0);
-lean_ctor_set(v___x_950_, 0, v___x_928_);
-lean_ctor_set(v___x_950_, 1, v___x_949_);
-lean_inc(v___x_928_);
-v___x_951_ = l_Lean_Syntax_node2(v___x_928_, v___x_948_, v___x_950_, v___x_907_);
-v___x_952_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__29));
-lean_inc(v___x_928_);
-v___x_953_ = lean_alloc_ctor(2, 2, 0);
-lean_ctor_set(v___x_953_, 0, v___x_928_);
-lean_ctor_set(v___x_953_, 1, v___x_952_);
-lean_inc(v___x_928_);
-v___x_954_ = l_Lean_Syntax_node3(v___x_928_, v___x_936_, v___x_947_, v___x_951_, v___x_953_);
-lean_inc(v___x_928_);
-v___x_955_ = l_Lean_Syntax_node2(v___x_928_, v___x_935_, v___x_905_, v___x_954_);
-v___x_956_ = l_Lean_Syntax_node2(v___x_928_, v___x_929_, v___x_934_, v___x_955_);
-v___x_957_ = lean_alloc_ctor(0, 2, 0);
-lean_ctor_set(v___x_957_, 0, v___x_956_);
-lean_ctor_set(v___x_957_, 1, v_a_899_);
-return v___x_957_;
+lean_object* v_quotContext_928_; lean_object* v_currMacroScope_929_; lean_object* v_ref_930_; uint8_t v___x_931_; lean_object* v___x_932_; lean_object* v___x_933_; lean_object* v___x_934_; lean_object* v___x_935_; lean_object* v___x_936_; lean_object* v___x_937_; lean_object* v___x_938_; lean_object* v___x_939_; lean_object* v___x_940_; lean_object* v___x_941_; lean_object* v___x_942_; lean_object* v___x_943_; lean_object* v___x_944_; lean_object* v___x_945_; lean_object* v___x_946_; lean_object* v___x_947_; lean_object* v___x_948_; lean_object* v___x_949_; lean_object* v___x_950_; lean_object* v___x_951_; lean_object* v___x_952_; lean_object* v___x_953_; lean_object* v___x_954_; lean_object* v___x_955_; lean_object* v___x_956_; lean_object* v___x_957_; lean_object* v___x_958_; lean_object* v___x_959_; lean_object* v___x_960_; lean_object* v___x_961_; 
+v_quotContext_928_ = lean_ctor_get(v_a_902_, 1);
+v_currMacroScope_929_ = lean_ctor_get(v_a_902_, 2);
+v_ref_930_ = lean_ctor_get(v_a_902_, 5);
+v___x_931_ = 0;
+v___x_932_ = l_Lean_SourceInfo_fromRef(v_ref_930_, v___x_931_);
+v___x_933_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__5));
+v___x_934_ = lean_obj_once(&l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__1, &l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__1_once, _init_l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__1);
+v___x_935_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__3));
+lean_inc(v_currMacroScope_929_);
+lean_inc(v_quotContext_928_);
+v___x_936_ = l_Lean_addMacroScope(v_quotContext_928_, v___x_935_, v_currMacroScope_929_);
+v___x_937_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___closed__5));
+lean_inc(v___x_932_);
+v___x_938_ = lean_alloc_ctor(3, 4, 0);
+lean_ctor_set(v___x_938_, 0, v___x_932_);
+lean_ctor_set(v___x_938_, 1, v___x_934_);
+lean_ctor_set(v___x_938_, 2, v___x_936_);
+lean_ctor_set(v___x_938_, 3, v___x_937_);
+v___x_939_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__13));
+v___x_940_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__15));
+v___x_941_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__17));
+v___x_942_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__18));
+lean_inc(v___x_932_);
+v___x_943_ = lean_alloc_ctor(2, 2, 0);
+lean_ctor_set(v___x_943_, 0, v___x_932_);
+lean_ctor_set(v___x_943_, 1, v___x_942_);
+v___x_944_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__20));
+v___x_945_ = lean_obj_once(&l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__22, &l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__22_once, _init_l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__22);
+v___x_946_ = lean_box(0);
+lean_inc(v_currMacroScope_929_);
+lean_inc(v_quotContext_928_);
+v___x_947_ = l_Lean_addMacroScope(v_quotContext_928_, v___x_946_, v_currMacroScope_929_);
+v___x_948_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__25));
+lean_inc(v___x_932_);
+v___x_949_ = lean_alloc_ctor(3, 4, 0);
+lean_ctor_set(v___x_949_, 0, v___x_932_);
+lean_ctor_set(v___x_949_, 1, v___x_945_);
+lean_ctor_set(v___x_949_, 2, v___x_947_);
+lean_ctor_set(v___x_949_, 3, v___x_948_);
+lean_inc(v___x_932_);
+v___x_950_ = l_Lean_Syntax_node1(v___x_932_, v___x_944_, v___x_949_);
+lean_inc(v___x_932_);
+v___x_951_ = l_Lean_Syntax_node2(v___x_932_, v___x_941_, v___x_943_, v___x_950_);
+v___x_952_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__27));
+v___x_953_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__28));
+lean_inc(v___x_932_);
+v___x_954_ = lean_alloc_ctor(2, 2, 0);
+lean_ctor_set(v___x_954_, 0, v___x_932_);
+lean_ctor_set(v___x_954_, 1, v___x_953_);
+lean_inc(v___x_932_);
+v___x_955_ = l_Lean_Syntax_node2(v___x_932_, v___x_952_, v___x_954_, v___x_911_);
+v___x_956_ = ((lean_object*)(l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowError______1___closed__29));
+lean_inc(v___x_932_);
+v___x_957_ = lean_alloc_ctor(2, 2, 0);
+lean_ctor_set(v___x_957_, 0, v___x_932_);
+lean_ctor_set(v___x_957_, 1, v___x_956_);
+lean_inc(v___x_932_);
+v___x_958_ = l_Lean_Syntax_node3(v___x_932_, v___x_940_, v___x_951_, v___x_955_, v___x_957_);
+lean_inc(v___x_932_);
+v___x_959_ = l_Lean_Syntax_node2(v___x_932_, v___x_939_, v___x_909_, v___x_958_);
+v___x_960_ = l_Lean_Syntax_node2(v___x_932_, v___x_933_, v___x_938_, v___x_959_);
+v___x_961_ = lean_alloc_ctor(0, 2, 0);
+lean_ctor_set(v___x_961_, 0, v___x_960_);
+lean_ctor_set(v___x_961_, 1, v_a_903_);
+return v___x_961_;
 }
 }
+}
+}
+LEAN_EXPORT lean_object* l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1___boxed(lean_object* v_x_962_, lean_object* v_a_963_, lean_object* v_a_964_){
+_start:
+{
+lean_object* v_res_965_; 
+v_res_965_ = l_Lean___aux__Lean__Exception______macroRules__Lean__termThrowErrorAt__________1(v_x_962_, v_a_963_, v_a_964_);
+lean_dec_ref(v_a_963_);
+return v_res_965_;
 }
 }
 lean_object* runtime_initialize_Lean_InternalExceptionId(uint8_t builtin);

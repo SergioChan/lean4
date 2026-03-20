@@ -2855,7 +2855,6 @@ v___x_865_ = lean_usize_dec_lt(v_i_856_, v_sz_855_);
 if (v___x_865_ == 0)
 {
 lean_object* v___x_866_; 
-lean_dec_ref(v___y_858_);
 lean_dec_ref(v_descr_853_);
 v___x_866_ = lean_alloc_ctor(0, 1, 0);
 lean_ctor_set(v___x_866_, 0, v_b_857_);
@@ -2932,7 +2931,6 @@ lean_object* v_a_882_; lean_object* v___x_884_; uint8_t v_isShared_885_; uint8_t
 lean_del_object(v___x_870_);
 lean_dec(v_snd_868_);
 lean_dec(v_fst_867_);
-lean_dec_ref(v___y_858_);
 lean_dec_ref(v_descr_853_);
 v_a_882_ = lean_ctor_get(v___x_876_, 0);
 v_isSharedCheck_889_ = !lean_is_exclusive(v___x_876_);
@@ -3019,7 +3017,6 @@ lean_object* v_a_899_; lean_object* v___x_901_; uint8_t v_isShared_902_; uint8_t
 lean_del_object(v___x_870_);
 lean_dec(v_snd_868_);
 lean_dec(v_fst_867_);
-lean_dec_ref(v___y_858_);
 lean_dec_ref(v_descr_853_);
 v_a_899_ = lean_ctor_get(v___x_893_, 0);
 v_isSharedCheck_906_ = !lean_is_exclusive(v___x_893_);
@@ -3082,6 +3079,7 @@ lean_dec(v_sz_910_);
 v_i_boxed_916_ = lean_unbox_usize(v_i_911_);
 lean_dec(v_i_911_);
 v_res_917_ = l___private_Init_Data_Array_Basic_0__Array_forIn_x27Unsafe_loop___at___00Lean_ScopedEnvExtension_addImportedFn_spec__0___redArg(v_descr_908_, v_as_909_, v_sz_boxed_915_, v_i_boxed_916_, v_b_912_, v___y_913_);
+lean_dec_ref(v___y_913_);
 lean_dec_ref(v_as_909_);
 return v_res_917_;
 }
@@ -3094,7 +3092,6 @@ v___x_925_ = lean_usize_dec_lt(v_i_921_, v_sz_920_);
 if (v___x_925_ == 0)
 {
 lean_object* v___x_926_; 
-lean_dec_ref(v___y_923_);
 lean_dec_ref(v_descr_918_);
 v___x_926_ = lean_alloc_ctor(0, 1, 0);
 lean_ctor_set(v___x_926_, 0, v_b_922_);
@@ -3144,7 +3141,6 @@ v_reusejp_933_:
 size_t v_sz_935_; size_t v___x_936_; lean_object* v___x_937_; 
 v_sz_935_ = lean_array_size(v_a_932_);
 v___x_936_ = ((size_t)0ULL);
-lean_inc_ref(v___y_923_);
 lean_inc_ref(v_descr_918_);
 v___x_937_ = l___private_Init_Data_Array_Basic_0__Array_forIn_x27Unsafe_loop___at___00Lean_ScopedEnvExtension_addImportedFn_spec__0___redArg(v_descr_918_, v_a_932_, v_sz_935_, v___x_936_, v___x_934_, v___y_923_);
 if (lean_obj_tag(v___x_937_) == 0)
@@ -3201,7 +3197,6 @@ goto _start;
 }
 else
 {
-lean_dec_ref(v___y_923_);
 lean_dec_ref(v_descr_918_);
 return v___x_937_;
 }
@@ -3219,6 +3214,7 @@ lean_dec(v_sz_955_);
 v_i_boxed_961_ = lean_unbox_usize(v_i_956_);
 lean_dec(v_i_956_);
 v_res_962_ = l___private_Init_Data_Array_Basic_0__Array_forIn_x27Unsafe_loop___at___00Lean_ScopedEnvExtension_addImportedFn_spec__1___redArg(v_descr_953_, v_as_954_, v_sz_boxed_960_, v_i_boxed_961_, v_b_957_, v___y_958_);
+lean_dec_ref(v___y_958_);
 lean_dec_ref(v_as_954_);
 return v_res_962_;
 }
@@ -3389,7 +3385,6 @@ else
 {
 lean_object* v_a_1007_; lean_object* v___x_1009_; uint8_t v_isShared_1010_; uint8_t v_isSharedCheck_1014_; 
 lean_dec(v_finalizeImport_968_);
-lean_dec_ref(v_a_965_);
 lean_dec_ref(v_descr_963_);
 v_a_1007_ = lean_ctor_get(v___x_969_, 0);
 v_isSharedCheck_1014_ = !lean_is_exclusive(v___x_969_);
@@ -3436,6 +3431,7 @@ _start:
 {
 lean_object* v_res_1019_; 
 v_res_1019_ = l_Lean_ScopedEnvExtension_addImportedFn___redArg(v_descr_1015_, v_as_1016_, v_a_1017_);
+lean_dec_ref(v_a_1017_);
 lean_dec_ref(v_as_1016_);
 return v_res_1019_;
 }
@@ -3453,6 +3449,7 @@ _start:
 {
 lean_object* v_res_1035_; 
 v_res_1035_ = l_Lean_ScopedEnvExtension_addImportedFn(v_00_u03b1_1028_, v_00_u03b2_1029_, v_00_u03c3_1030_, v_descr_1031_, v_as_1032_, v_a_1033_);
+lean_dec_ref(v_a_1033_);
 lean_dec_ref(v_as_1032_);
 return v_res_1035_;
 }
@@ -3474,6 +3471,7 @@ lean_dec(v_sz_1052_);
 v_i_boxed_1058_ = lean_unbox_usize(v_i_1053_);
 lean_dec(v_i_1053_);
 v_res_1059_ = l___private_Init_Data_Array_Basic_0__Array_forIn_x27Unsafe_loop___at___00Lean_ScopedEnvExtension_addImportedFn_spec__0(v_00_u03b1_1047_, v_00_u03c3_1048_, v_00_u03b2_1049_, v_descr_1050_, v_as_1051_, v_sz_boxed_1057_, v_i_boxed_1058_, v_b_1054_, v___y_1055_);
+lean_dec_ref(v___y_1055_);
 lean_dec_ref(v_as_1051_);
 return v_res_1059_;
 }
@@ -3495,6 +3493,7 @@ lean_dec(v_sz_1076_);
 v_i_boxed_1082_ = lean_unbox_usize(v_i_1077_);
 lean_dec(v_i_1077_);
 v_res_1083_ = l___private_Init_Data_Array_Basic_0__Array_forIn_x27Unsafe_loop___at___00Lean_ScopedEnvExtension_addImportedFn_spec__1(v_00_u03b1_1071_, v_00_u03c3_1072_, v_00_u03b2_1073_, v_descr_1074_, v_as_1075_, v_sz_boxed_1081_, v_i_boxed_1082_, v_b_1078_, v___y_1079_);
+lean_dec_ref(v___y_1079_);
 lean_dec_ref(v_as_1075_);
 return v_res_1083_;
 }

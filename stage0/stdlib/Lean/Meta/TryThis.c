@@ -1569,8 +1569,6 @@ return v___x_534_;
 else
 {
 lean_object* v_a_535_; lean_object* v___x_537_; uint8_t v_isShared_538_; uint8_t v_isSharedCheck_543_; 
-lean_dec(v_a_530_);
-lean_dec_ref(v_a_529_);
 v_a_535_ = lean_ctor_get(v_x_528_, 0);
 v_isSharedCheck_543_ = !lean_is_exclusive(v_x_528_);
 if (v_isSharedCheck_543_ == 0)
@@ -1620,6 +1618,8 @@ _start:
 {
 lean_object* v_res_548_; 
 v_res_548_ = l_Lean_Meta_Tactic_TryThis_SuggestionText_pretty(v_x_544_, v_a_545_, v_a_546_);
+lean_dec(v_a_546_);
+lean_dec_ref(v_a_545_);
 return v_res_548_;
 }
 }
@@ -1752,8 +1752,6 @@ return v___x_577_;
 else
 {
 lean_object* v_a_583_; lean_object* v___x_585_; uint8_t v_isShared_586_; uint8_t v_isSharedCheck_590_; 
-lean_dec(v_a_554_);
-lean_dec_ref(v_a_553_);
 lean_dec(v_column_552_);
 lean_dec(v_indent_551_);
 lean_dec(v_w_550_);
@@ -1803,6 +1801,8 @@ _start:
 {
 lean_object* v_res_598_; 
 v_res_598_ = l_Lean_Meta_Tactic_TryThis_SuggestionText_prettyExtra(v_s_591_, v_w_592_, v_indent_593_, v_column_594_, v_a_595_, v_a_596_);
+lean_dec(v_a_596_);
+lean_dec_ref(v_a_595_);
 return v_res_598_;
 }
 }
@@ -1822,6 +1822,8 @@ _start:
 {
 lean_object* v_res_615_; 
 v_res_615_ = l_Lean_Meta_Tactic_TryThis_Suggestion_pretty(v_s_608_, v_w_609_, v_indent_610_, v_column_611_, v_a_612_, v_a_613_);
+lean_dec(v_a_613_);
+lean_dec_ref(v_a_612_);
 return v_res_615_;
 }
 }
@@ -1830,7 +1832,6 @@ _start:
 {
 lean_object* v_fileMap_621_; lean_object* v___x_622_; lean_object* v_fst_623_; lean_object* v_snd_624_; lean_object* v___x_625_; lean_object* v___x_626_; 
 v_fileMap_621_ = lean_ctor_get(v_a_618_, 1);
-lean_inc_ref(v_fileMap_621_);
 lean_inc_ref(v_range_617_);
 lean_inc_ref(v_fileMap_621_);
 v___x_622_ = l_Lean_Meta_Tactic_TryThis_getIndentAndColumn(v_fileMap_621_, v_range_617_);
@@ -1863,6 +1864,7 @@ goto v_resetjp_628_;
 v_resetjp_628_:
 {
 lean_object* v___x_631_; lean_object* v___x_632_; lean_object* v___x_634_; 
+lean_inc_ref(v_fileMap_621_);
 v___x_631_ = l_Lean_FileMap_utf8RangeToLspRange(v_fileMap_621_, v_range_617_);
 v___x_632_ = lean_alloc_ctor(0, 4, 0);
 lean_ctor_set(v___x_632_, 0, v___x_631_);
@@ -1892,7 +1894,6 @@ return v___x_634_;
 else
 {
 lean_object* v_a_637_; lean_object* v___x_639_; uint8_t v_isShared_640_; uint8_t v_isSharedCheck_644_; 
-lean_dec_ref(v_fileMap_621_);
 lean_dec_ref(v_range_617_);
 v_a_637_ = lean_ctor_get(v___x_626_, 0);
 v_isSharedCheck_644_ = !lean_is_exclusive(v___x_626_);
@@ -1939,6 +1940,8 @@ _start:
 {
 lean_object* v_res_650_; 
 v_res_650_ = l_Lean_Meta_Tactic_TryThis_Suggestion_processEdit(v_s_645_, v_range_646_, v_a_647_, v_a_648_);
+lean_dec(v_a_648_);
+lean_dec_ref(v_a_647_);
 return v_res_650_;
 }
 }
