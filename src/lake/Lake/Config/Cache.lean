@@ -718,7 +718,7 @@ private structure TransferState where
   numSuccesses : Nat := 0
 
 private partial def monitorTransferLoop
-  (cfg : TransferConfig) (h : IO.FS.Handle) (s : TransferState)
+  (cfg : TransferConfig) (h hOut : IO.FS.Handle) (s : TransferState)
 : LoggerIO TransferState := do
   let line ← h.getLine
   if line.trimAscii.isEmpty then
@@ -746,8 +746,7 @@ private partial def monitorTransferLoop
           else
             modify fun s => {s with numSuccesses := s.numSuccesses + 1}
         | code? =>
-          let msg? := res.getAs String "errormsg"
-          logError (mkFailureMsg info code? msg? line)
+          logFailure info code? res line
           if cfg.kind matches .get then
             -- `curl --remove-on-error` can already do this, but only from 7.83 onwards
             removeFileIfExists path
@@ -755,24 +754,26 @@ private partial def monitorTransferLoop
       | .error e =>
         logError s!"curl produced invalid JSON: {e}; received: {line.trimAscii}"
         modify ({· with didError := true})
-    monitorTransferLoop cfg h s
+    monitorTransferLoop cfg h hOut s
 where
   getInfo? res :=
     match res.getAs Nat "urlnum" with
     | .ok i => cfg.infos[i]?
     | _ => none
-  mkFailureMsg info code? msg? line : String := Id.run do
+  logFailure info code? res line : LoggerIO Unit := do
     let action := match cfg.kind with | .get => "download" | .put => "upload"
     let mut msg := s!"{cfg.scope}: failed to {action} artifact {info.descr.hash}"
     if let .ok code := code? then
       msg := s!"{msg} (status code: {code})"
-     if let .ok errMsg := msg? then
+    if let .ok errMsg := res.getAs String "errormsg" then
       msg := s!"{msg}\n  curl error: {errMsg}"
     msg := s!"{msg}\
       \n  local path: {info.path}\
       \n  remote URL: {info.url}"
-    msg := msg ++ line.trimAsciiEnd.copy
-    return msg
+    if let .ok size := res.getAs Nat "size_download" then
+      msg := s!"{msg}\nunexpected response:\n{String.fromUTF8! (← hOut.read size.toUSize)}"
+    msg := s!"{msg}\ncurl JSON:\n{line.trimAsciiEnd}"
+    logError msg
 
 private def monitorTransfer
   (cfg : TransferConfig) (args : Array String)
@@ -781,7 +782,7 @@ private def monitorTransfer
     cmd := "curl", args
     stdout := .piped, stderr := .piped
   }
-  let s ← monitorTransferLoop cfg child.stderr {}
+  let s ← monitorTransferLoop cfg child.stderr child.stdout {}
   let rc ← child.wait
   let stdout ← child.stdout.readToEnd
   let mut didError := s.didError
