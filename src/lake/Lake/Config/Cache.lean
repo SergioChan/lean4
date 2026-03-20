@@ -727,7 +727,7 @@ private partial def monitorTransferLoop
     let s ← (·.2) <$> StateT.run (s := s) do
       match Json.parse line >>= fromJson? with
       | .ok (res : JsonObject) =>
-        let some {url, path, descr} := getInfo? res
+        let some info@{url, path, descr} := getInfo? res
           | logError s!"{cfg.scope}: unidentifiable transfer completed: {line.trimAscii}"
             modify ({· with didError := true})
             return
@@ -747,7 +747,7 @@ private partial def monitorTransferLoop
             modify fun s => {s with numSuccesses := s.numSuccesses + 1}
         | code? =>
           let msg? := res.getAs String "errormsg"
-          logError (mkFailureMsg descr.hash code? msg?)
+          logError (mkFailureMsg info code? msg?)
           if cfg.kind matches .get then
             -- `curl --remove-on-error` can already do this, but only from 7.83 onwards
             removeFileIfExists path
@@ -761,13 +761,16 @@ where
     match res.getAs Nat "urlnum" with
     | .ok i => cfg.infos[i]?
     | _ => none
-  mkFailureMsg hash code?  msg? : String := Id.run do
+  mkFailureMsg info code? msg? : String := Id.run do
     let action := match cfg.kind with | .get => "download" | .put => "upload"
-    let mut msg := s!"{cfg.scope}: failed to {action} artifact {hash}"
+    let mut msg := s!"{cfg.scope}: failed to {action} artifact {info.descr.hash}"
     if let .ok code := code? then
       msg := s!"{msg} (status code: {code})"
-    if let .ok errMsg := msg? then
-      msg := s!"{msg}: {errMsg}"
+     if let .ok errMsg := msg? then
+      msg := s!"{msg}\n  curl error: {errMsg}"
+    msg := s!"{msg}\
+      \n  local path: {info.path}\
+      \n  remote URL: {info.url}"
     return msg
 
 private def monitorTransfer
